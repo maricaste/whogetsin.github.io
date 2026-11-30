@@ -1,925 +1,4720 @@
 iso3,country,month,arrivals
+AFG,Afghanistan,2025-01,347
+AFG,Afghanistan,2025-02,303
+AFG,Afghanistan,2025-03,366
+AFG,Afghanistan,2025-04,308
+AFG,Afghanistan,2025-05,326
 AFG,Afghanistan,2025-06,348
 AFG,Afghanistan,2025-07,424
+AFG,Afghanistan,2025-08,464
+AFG,Afghanistan,2025-09,312
+AFG,Afghanistan,2025-10,310
+AFG,Afghanistan,2025-11,263
+AFG,Afghanistan,2025-12,426
+AFG,Afghanistan,2026-01,273
+AFG,Afghanistan,2026-02,200
+AFG,Afghanistan,2026-03,313
+AFG,Afghanistan,2026-04,282
+AFG,Afghanistan,2026-05,347
 AFG,Afghanistan,2026-06,329
 AFG,Afghanistan,2026-07,360
+AFG,Afghanistan,2026-08,408
+ALB,Albania,2025-01,1979
+ALB,Albania,2025-02,1557
+ALB,Albania,2025-03,2452
+ALB,Albania,2025-04,2371
+ALB,Albania,2025-05,2812
 ALB,Albania,2025-06,2768
 ALB,Albania,2025-07,2295
+ALB,Albania,2025-08,2221
+ALB,Albania,2025-09,2310
+ALB,Albania,2025-10,2384
+ALB,Albania,2025-11,2466
+ALB,Albania,2025-12,3791
+ALB,Albania,2026-01,1652
+ALB,Albania,2026-02,1387
+ALB,Albania,2026-03,2163
+ALB,Albania,2026-04,2223
+ALB,Albania,2026-05,2385
 ALB,Albania,2026-06,2580
 ALB,Albania,2026-07,2397
+ALB,Albania,2026-08,1986
+DZA,Algeria,2025-01,1233
+DZA,Algeria,2025-02,1048
+DZA,Algeria,2025-03,719
+DZA,Algeria,2025-04,1581
+DZA,Algeria,2025-05,1704
 DZA,Algeria,2025-06,1818
 DZA,Algeria,2025-07,2527
+DZA,Algeria,2025-08,2258
+DZA,Algeria,2025-09,1768
+DZA,Algeria,2025-10,1547
+DZA,Algeria,2025-11,1483
+DZA,Algeria,2025-12,1678
+DZA,Algeria,2026-01,985
+DZA,Algeria,2026-02,643
+DZA,Algeria,2026-03,905
+DZA,Algeria,2026-04,1197
+DZA,Algeria,2026-05,1110
 DZA,Algeria,2026-06,2023
 DZA,Algeria,2026-07,1716
+DZA,Algeria,2026-08,1494
+AND,Andorra,2025-01,169
+AND,Andorra,2025-02,163
+AND,Andorra,2025-03,194
+AND,Andorra,2025-04,361
+AND,Andorra,2025-05,209
 AND,Andorra,2025-06,145
 AND,Andorra,2025-07,238
+AND,Andorra,2025-08,318
+AND,Andorra,2025-09,209
+AND,Andorra,2025-10,227
+AND,Andorra,2025-11,212
+AND,Andorra,2025-12,267
+AND,Andorra,2026-01,169
+AND,Andorra,2026-02,173
+AND,Andorra,2026-03,232
+AND,Andorra,2026-04,245
+AND,Andorra,2026-05,269
 AND,Andorra,2026-06,163
 AND,Andorra,2026-07,306
+AND,Andorra,2026-08,358
+AGO,Angola,2025-01,407
+AGO,Angola,2025-02,269
+AGO,Angola,2025-03,365
+AGO,Angola,2025-04,433
+AGO,Angola,2025-05,419
 AGO,Angola,2025-06,371
 AGO,Angola,2025-07,643
+AGO,Angola,2025-08,478
+AGO,Angola,2025-09,361
+AGO,Angola,2025-10,311
+AGO,Angola,2025-11,327
+AGO,Angola,2025-12,405
+AGO,Angola,2026-01,238
+AGO,Angola,2026-02,149
+AGO,Angola,2026-03,175
+AGO,Angola,2026-04,143
+AGO,Angola,2026-05,202
 AGO,Angola,2026-06,154
 AGO,Angola,2026-07,196
+AGO,Angola,2026-08,214
+AIA,Anguilla,2025-01,83
+AIA,Anguilla,2025-02,83
+AIA,Anguilla,2025-03,109
+AIA,Anguilla,2025-04,142
+AIA,Anguilla,2025-05,151
 AIA,Anguilla,2025-06,146
 AIA,Anguilla,2025-07,247
+AIA,Anguilla,2025-08,443
+AIA,Anguilla,2025-09,201
+AIA,Anguilla,2025-10,150
+AIA,Anguilla,2025-11,127
+AIA,Anguilla,2025-12,162
+AIA,Anguilla,2026-01,83
+AIA,Anguilla,2026-02,100
+AIA,Anguilla,2026-03,99
+AIA,Anguilla,2026-04,176
+AIA,Anguilla,2026-05,165
 AIA,Anguilla,2026-06,148
 AIA,Anguilla,2026-07,247
+AIA,Anguilla,2026-08,534
+ATG,Antigua and Barbuda,2025-01,1030
+ATG,Antigua and Barbuda,2025-02,968
+ATG,Antigua and Barbuda,2025-03,987
+ATG,Antigua and Barbuda,2025-04,1468
+ATG,Antigua and Barbuda,2025-05,1570
 ATG,Antigua and Barbuda,2025-06,1812
 ATG,Antigua and Barbuda,2025-07,2301
+ATG,Antigua and Barbuda,2025-08,3225
+ATG,Antigua and Barbuda,2025-09,1077
+ATG,Antigua and Barbuda,2025-10,1485
+ATG,Antigua and Barbuda,2025-11,1388
+ATG,Antigua and Barbuda,2025-12,1969
+ATG,Antigua and Barbuda,2026-01,680
+ATG,Antigua and Barbuda,2026-02,674
+ATG,Antigua and Barbuda,2026-03,879
+ATG,Antigua and Barbuda,2026-04,1068
+ATG,Antigua and Barbuda,2026-05,1282
 ATG,Antigua and Barbuda,2026-06,1300
 ATG,Antigua and Barbuda,2026-07,1621
+ATG,Antigua and Barbuda,2026-08,2158
+ATG,Antigua and Barbuda,2026-09,1018
+ARG,Argentina,2025-01,78645
+ARG,Argentina,2025-02,72465
+ARG,Argentina,2025-03,55568
+ARG,Argentina,2025-04,63125
+ARG,Argentina,2025-05,68945
 ARG,Argentina,2025-06,74867
 ARG,Argentina,2025-07,83816
+ARG,Argentina,2025-08,56938
+ARG,Argentina,2025-09,59551
+ARG,Argentina,2025-10,58704
+ARG,Argentina,2025-11,50813
+ARG,Argentina,2025-12,66505
+ARG,Argentina,2026-01,93829
+ARG,Argentina,2026-02,76599
+ARG,Argentina,2026-03,60292
+ARG,Argentina,2026-04,59847
+ARG,Argentina,2026-05,67745
 ARG,Argentina,2026-06,63154
 ARG,Argentina,2026-07,88731
+ARG,Argentina,2026-08,51289
+ARG,Argentina,2026-09,58462
+ARM,Armenia,2025-01,1490
+ARM,Armenia,2025-02,1130
+ARM,Armenia,2025-03,1646
+ARM,Armenia,2025-04,1485
+ARM,Armenia,2025-05,1894
 ARM,Armenia,2025-06,1944
 ARM,Armenia,2025-07,2264
+ARM,Armenia,2025-08,1636
+ARM,Armenia,2025-09,1541
+ARM,Armenia,2025-10,1599
+ARM,Armenia,2025-11,1420
+ARM,Armenia,2025-12,2708
+ARM,Armenia,2026-01,1328
+ARM,Armenia,2026-02,996
+ARM,Armenia,2026-03,1064
+ARM,Armenia,2026-04,1260
+ARM,Armenia,2026-05,1729
 ARM,Armenia,2026-06,1968
 ARM,Armenia,2026-07,2163
+ARM,Armenia,2026-08,1755
+ABW,Aruba,2025-01,809
+ABW,Aruba,2025-02,801
+ABW,Aruba,2025-03,924
+ABW,Aruba,2025-04,1736
+ABW,Aruba,2025-05,1164
 ABW,Aruba,2025-06,830
 ABW,Aruba,2025-07,2519
+ABW,Aruba,2025-08,1742
+ABW,Aruba,2025-09,936
+ABW,Aruba,2025-10,2306
+ABW,Aruba,2025-11,1431
+ABW,Aruba,2025-12,2249
+ABW,Aruba,2026-01,745
+ABW,Aruba,2026-02,1177
+ABW,Aruba,2026-03,1068
+ABW,Aruba,2026-04,1805
+ABW,Aruba,2026-05,1523
 ABW,Aruba,2026-06,1368
 ABW,Aruba,2026-07,3354
+ABW,Aruba,2026-08,1841
+ABW,Aruba,2026-09,1245
+AUS,Australia,2025-01,80738
+AUS,Australia,2025-02,61270
+AUS,Australia,2025-03,59859
+AUS,Australia,2025-04,89363
+AUS,Australia,2025-05,91191
 AUS,Australia,2025-06,86053
 AUS,Australia,2025-07,83874
+AUS,Australia,2025-08,78264
+AUS,Australia,2025-09,100750
+AUS,Australia,2025-10,78895
+AUS,Australia,2025-11,57478
+AUS,Australia,2025-12,90839
+AUS,Australia,2026-01,71334
+AUS,Australia,2026-02,59822
+AUS,Australia,2026-03,57637
+AUS,Australia,2026-04,76773
+AUS,Australia,2026-05,81616
 AUS,Australia,2026-06,90870
 AUS,Australia,2026-07,78351
+AUS,Australia,2026-08,69860
+AUS,Australia,2026-09,92979
+AUT,Austria,2025-01,10080
+AUT,Austria,2025-02,11909
+AUT,Austria,2025-03,12720
+AUT,Austria,2025-04,19401
+AUT,Austria,2025-05,15956
 AUT,Austria,2025-06,12559
 AUT,Austria,2025-07,21933
+AUT,Austria,2025-08,18265
+AUT,Austria,2025-09,14602
+AUT,Austria,2025-10,17474
+AUT,Austria,2025-11,11785
+AUT,Austria,2025-12,14689
+AUT,Austria,2026-01,10218
+AUT,Austria,2026-02,10281
+AUT,Austria,2026-03,14665
+AUT,Austria,2026-04,12402
+AUT,Austria,2026-05,13363
 AUT,Austria,2026-06,15632
 AUT,Austria,2026-07,17917
+AUT,Austria,2026-08,16046
+AUT,Austria,2026-09,13269
+AZE,Azerbaijan,2025-01,907
+AZE,Azerbaijan,2025-02,389
+AZE,Azerbaijan,2025-03,1014
+AZE,Azerbaijan,2025-04,590
+AZE,Azerbaijan,2025-05,804
 AZE,Azerbaijan,2025-06,991
 AZE,Azerbaijan,2025-07,1222
+AZE,Azerbaijan,2025-08,1350
+AZE,Azerbaijan,2025-09,682
+AZE,Azerbaijan,2025-10,617
+AZE,Azerbaijan,2025-11,656
+AZE,Azerbaijan,2025-12,919
+AZE,Azerbaijan,2026-01,903
+AZE,Azerbaijan,2026-02,479
+AZE,Azerbaijan,2026-03,1058
+AZE,Azerbaijan,2026-04,647
+AZE,Azerbaijan,2026-05,898
 AZE,Azerbaijan,2026-06,830
 AZE,Azerbaijan,2026-07,1503
+AZE,Azerbaijan,2026-08,1550
+BHS,"Bahamas, the",2025-01,17734
+BHS,"Bahamas, the",2025-02,16508
+BHS,"Bahamas, the",2025-03,16849
+BHS,"Bahamas, the",2025-04,22717
+BHS,"Bahamas, the",2025-05,23910
 BHS,"Bahamas, the",2025-06,21998
 BHS,"Bahamas, the",2025-07,36844
+BHS,"Bahamas, the",2025-08,49707
+BHS,"Bahamas, the",2025-09,17951
+BHS,"Bahamas, the",2025-10,23897
+BHS,"Bahamas, the",2025-11,23258
+BHS,"Bahamas, the",2025-12,33365
+BHS,"Bahamas, the",2026-01,17048
+BHS,"Bahamas, the",2026-02,15796
+BHS,"Bahamas, the",2026-03,19089
+BHS,"Bahamas, the",2026-04,20651
+BHS,"Bahamas, the",2026-05,23687
 BHS,"Bahamas, the",2026-06,21085
 BHS,"Bahamas, the",2026-07,36953
+BHS,"Bahamas, the",2026-08,44425
+BHS,"Bahamas, the",2026-09,18292
+BHR,Bahrain,2025-01,512
+BHR,Bahrain,2025-02,283
+BHR,Bahrain,2025-03,347
+BHR,Bahrain,2025-04,455
+BHR,Bahrain,2025-05,662
 BHR,Bahrain,2025-06,640
 BHR,Bahrain,2025-07,1300
+BHR,Bahrain,2025-08,932
+BHR,Bahrain,2025-09,407
+BHR,Bahrain,2025-10,573
+BHR,Bahrain,2025-11,426
+BHR,Bahrain,2025-12,573
+BHR,Bahrain,2026-01,450
+BHR,Bahrain,2026-02,218
+BHR,Bahrain,2026-03,269
+BHR,Bahrain,2026-04,204
+BHR,Bahrain,2026-05,569
 BHR,Bahrain,2026-06,610
 BHR,Bahrain,2026-07,1148
+BHR,Bahrain,2026-08,803
+BHR,Bahrain,2026-09,485
+BGD,Bangladesh,2025-01,6135
+BGD,Bangladesh,2025-02,2355
+BGD,Bangladesh,2025-03,3268
+BGD,Bangladesh,2025-04,3591
+BGD,Bangladesh,2025-05,4551
 BGD,Bangladesh,2025-06,6679
 BGD,Bangladesh,2025-07,6422
+BGD,Bangladesh,2025-08,8549
+BGD,Bangladesh,2025-09,4688
+BGD,Bangladesh,2025-10,3874
+BGD,Bangladesh,2025-11,2602
+BGD,Bangladesh,2025-12,4135
+BGD,Bangladesh,2026-01,5178
+BGD,Bangladesh,2026-02,1903
+BGD,Bangladesh,2026-03,1980
+BGD,Bangladesh,2026-04,2440
+BGD,Bangladesh,2026-05,4346
 BGD,Bangladesh,2026-06,5448
 BGD,Bangladesh,2026-07,6290
+BGD,Bangladesh,2026-08,7702
+BRB,Barbados,2025-01,2966
+BRB,Barbados,2025-02,2440
+BRB,Barbados,2025-03,2983
+BRB,Barbados,2025-04,4960
+BRB,Barbados,2025-05,4192
 BRB,Barbados,2025-06,4126
 BRB,Barbados,2025-07,5792
+BRB,Barbados,2025-08,8829
+BRB,Barbados,2025-09,4471
+BRB,Barbados,2025-10,4436
+BRB,Barbados,2025-11,4877
+BRB,Barbados,2025-12,6359
+BRB,Barbados,2026-01,2776
+BRB,Barbados,2026-02,2265
+BRB,Barbados,2026-03,2883
+BRB,Barbados,2026-04,4268
+BRB,Barbados,2026-05,3882
 BRB,Barbados,2026-06,3666
 BRB,Barbados,2026-07,5148
+BRB,Barbados,2026-08,6981
+BRB,Barbados,2026-09,3789
+BLR,Belarus,2025-01,727
+BLR,Belarus,2025-02,571
+BLR,Belarus,2025-03,750
+BLR,Belarus,2025-04,783
+BLR,Belarus,2025-05,843
 BLR,Belarus,2025-06,974
 BLR,Belarus,2025-07,732
+BLR,Belarus,2025-08,757
+BLR,Belarus,2025-09,838
+BLR,Belarus,2025-10,819
+BLR,Belarus,2025-11,642
+BLR,Belarus,2025-12,825
+BLR,Belarus,2026-01,615
+BLR,Belarus,2026-02,514
+BLR,Belarus,2026-03,687
+BLR,Belarus,2026-04,637
+BLR,Belarus,2026-05,655
 BLR,Belarus,2026-06,735
 BLR,Belarus,2026-07,643
+BLR,Belarus,2026-08,697
+BEL,Belgium,2025-01,13986
+BEL,Belgium,2025-02,17195
+BEL,Belgium,2025-03,18824
+BEL,Belgium,2025-04,33101
+BEL,Belgium,2025-05,21658
 BEL,Belgium,2025-06,17725
 BEL,Belgium,2025-07,35706
+BEL,Belgium,2025-08,23660
+BEL,Belgium,2025-09,21265
+BEL,Belgium,2025-10,24859
+BEL,Belgium,2025-11,15382
+BEL,Belgium,2025-12,17319
+BEL,Belgium,2026-01,13542
+BEL,Belgium,2026-02,16643
+BEL,Belgium,2026-03,15188
+BEL,Belgium,2026-04,27053
+BEL,Belgium,2026-05,18108
 BEL,Belgium,2026-06,15621
 BEL,Belgium,2026-07,28588
+BEL,Belgium,2026-08,19173
+BEL,Belgium,2026-09,17910
+BLZ,Belize,2025-01,2357
+BLZ,Belize,2025-02,1953
+BLZ,Belize,2025-03,2242
+BLZ,Belize,2025-04,2749
+BLZ,Belize,2025-05,3032
 BLZ,Belize,2025-06,3380
 BLZ,Belize,2025-07,5021
+BLZ,Belize,2025-08,4073
+BLZ,Belize,2025-09,2422
+BLZ,Belize,2025-10,2864
+BLZ,Belize,2025-11,3117
+BLZ,Belize,2025-12,4427
+BLZ,Belize,2026-01,2178
+BLZ,Belize,2026-02,1840
+BLZ,Belize,2026-03,2532
+BLZ,Belize,2026-04,2718
+BLZ,Belize,2026-05,2777
 BLZ,Belize,2026-06,3309
 BLZ,Belize,2026-07,4366
+BLZ,Belize,2026-08,3512
+BLZ,Belize,2026-09,2309
+BEN,Benin,2025-01,172
+BEN,Benin,2025-02,165
+BEN,Benin,2025-03,197
+BEN,Benin,2025-04,198
+BEN,Benin,2025-05,216
 BEN,Benin,2025-06,249
 BEN,Benin,2025-07,284
+BEN,Benin,2025-08,338
+BEN,Benin,2025-09,226
+BEN,Benin,2025-10,313
+BEN,Benin,2025-11,196
+BEN,Benin,2025-12,220
+BEN,Benin,2026-01,130
+BEN,Benin,2026-02,83
+BEN,Benin,2026-03,103
+BEN,Benin,2026-04,105
+BEN,Benin,2026-05,130
 BEN,Benin,2026-06,121
 BEN,Benin,2026-07,140
+BEN,Benin,2026-08,173
+BMU,Bermuda,2025-01,4292
+BMU,Bermuda,2025-02,4858
+BMU,Bermuda,2025-03,5337
+BMU,Bermuda,2025-04,4633
+BMU,Bermuda,2025-05,5496
 BMU,Bermuda,2025-06,4374
 BMU,Bermuda,2025-07,5993
+BMU,Bermuda,2025-08,7422
+BMU,Bermuda,2025-09,3966
+BMU,Bermuda,2025-10,5768
+BMU,Bermuda,2025-11,5386
+BMU,Bermuda,2025-12,6300
+BMU,Bermuda,2026-01,3831
+BMU,Bermuda,2026-02,4611
+BMU,Bermuda,2026-03,5039
+BMU,Bermuda,2026-04,5203
+BMU,Bermuda,2026-05,5934
 BMU,Bermuda,2026-06,5412
 BMU,Bermuda,2026-07,6997
+BMU,Bermuda,2026-08,7810
+BMU,Bermuda,2026-09,5322
+BTN,Bhutan,2025-01,88
+BTN,Bhutan,2025-02,57
+BTN,Bhutan,2025-03,81
+BTN,Bhutan,2025-04,66
+BTN,Bhutan,2025-05,84
 BTN,Bhutan,2025-06,77
 BTN,Bhutan,2025-07,92
+BTN,Bhutan,2025-08,104
+BTN,Bhutan,2025-09,34
+BTN,Bhutan,2025-10,103
+BTN,Bhutan,2025-11,37
+BTN,Bhutan,2025-12,66
+BTN,Bhutan,2026-01,43
+BTN,Bhutan,2026-02,39
+BTN,Bhutan,2026-03,46
+BTN,Bhutan,2026-04,46
+BTN,Bhutan,2026-05,46
 BTN,Bhutan,2026-06,65
 BTN,Bhutan,2026-07,77
+BTN,Bhutan,2026-08,92
+BOL,Bolivia,2025-01,5530
+BOL,Bolivia,2025-02,3225
+BOL,Bolivia,2025-03,4206
+BOL,Bolivia,2025-04,4935
+BOL,Bolivia,2025-05,6048
 BOL,Bolivia,2025-06,6498
 BOL,Bolivia,2025-07,7130
+BOL,Bolivia,2025-08,5422
+BOL,Bolivia,2025-09,4841
+BOL,Bolivia,2025-10,4823
+BOL,Bolivia,2025-11,5333
+BOL,Bolivia,2025-12,8099
+BOL,Bolivia,2026-01,5296
+BOL,Bolivia,2026-02,3407
+BOL,Bolivia,2026-03,4308
+BOL,Bolivia,2026-04,5283
+BOL,Bolivia,2026-05,6446
 BOL,Bolivia,2026-06,6788
 BOL,Bolivia,2026-07,7359
+BOL,Bolivia,2026-08,5082
+BOL,Bolivia,2026-09,4871
+BIH,Bosnia and Herzegovina,2025-01,806
+BIH,Bosnia and Herzegovina,2025-02,529
+BIH,Bosnia and Herzegovina,2025-03,563
+BIH,Bosnia and Herzegovina,2025-04,858
+BIH,Bosnia and Herzegovina,2025-05,841
 BIH,Bosnia and Herzegovina,2025-06,901
 BIH,Bosnia and Herzegovina,2025-07,873
+BIH,Bosnia and Herzegovina,2025-08,836
+BIH,Bosnia and Herzegovina,2025-09,776
+BIH,Bosnia and Herzegovina,2025-10,749
+BIH,Bosnia and Herzegovina,2025-11,643
+BIH,Bosnia and Herzegovina,2025-12,779
+BIH,Bosnia and Herzegovina,2026-01,733
+BIH,Bosnia and Herzegovina,2026-02,477
+BIH,Bosnia and Herzegovina,2026-03,603
+BIH,Bosnia and Herzegovina,2026-04,801
+BIH,Bosnia and Herzegovina,2026-05,774
 BIH,Bosnia and Herzegovina,2026-06,2147
 BIH,Bosnia and Herzegovina,2026-07,831
+BIH,Bosnia and Herzegovina,2026-08,764
+BWA,Botswana,2025-01,219
+BWA,Botswana,2025-02,84
+BWA,Botswana,2025-03,148
+BWA,Botswana,2025-04,160
+BWA,Botswana,2025-05,205
 BWA,Botswana,2025-06,182
 BWA,Botswana,2025-07,158
+BWA,Botswana,2025-08,231
+BWA,Botswana,2025-09,186
+BWA,Botswana,2025-10,128
+BWA,Botswana,2025-11,122
+BWA,Botswana,2025-12,327
+BWA,Botswana,2026-01,192
+BWA,Botswana,2026-02,130
+BWA,Botswana,2026-03,76
+BWA,Botswana,2026-04,115
+BWA,Botswana,2026-05,155
 BWA,Botswana,2026-06,137
 BWA,Botswana,2026-07,177
+BWA,Botswana,2026-08,181
+BRA,Brazil,2025-01,191646
+BRA,Brazil,2025-02,145325
+BRA,Brazil,2025-03,141564
+BRA,Brazil,2025-04,151008
+BRA,Brazil,2025-05,159149
 BRA,Brazil,2025-06,163416
 BRA,Brazil,2025-07,160420
+BRA,Brazil,2025-08,131121
+BRA,Brazil,2025-09,135345
+BRA,Brazil,2025-10,161725
+BRA,Brazil,2025-11,148573
+BRA,Brazil,2025-12,227273
+BRA,Brazil,2026-01,199123
+BRA,Brazil,2026-02,152869
+BRA,Brazil,2026-03,147224
+BRA,Brazil,2026-04,151738
+BRA,Brazil,2026-05,162556
 BRA,Brazil,2026-06,146536
 BRA,Brazil,2026-07,160825
+BRA,Brazil,2026-08,130923
+BRA,Brazil,2026-09,144881
+VGB,British Virgin Islands,2025-01,1106
+VGB,British Virgin Islands,2025-02,1185
+VGB,British Virgin Islands,2025-03,1344
+VGB,British Virgin Islands,2025-04,1533
+VGB,British Virgin Islands,2025-05,1437
 VGB,British Virgin Islands,2025-06,1292
 VGB,British Virgin Islands,2025-07,1493
+VGB,British Virgin Islands,2025-08,2050
+VGB,British Virgin Islands,2025-09,824
+VGB,British Virgin Islands,2025-10,1158
+VGB,British Virgin Islands,2025-11,1227
+VGB,British Virgin Islands,2025-12,1491
+VGB,British Virgin Islands,2026-01,1137
+VGB,British Virgin Islands,2026-02,1096
+VGB,British Virgin Islands,2026-03,1195
+VGB,British Virgin Islands,2026-04,1385
+VGB,British Virgin Islands,2026-05,1293
 VGB,British Virgin Islands,2026-06,1115
 VGB,British Virgin Islands,2026-07,1317
+VGB,British Virgin Islands,2026-08,1566
+VGB,British Virgin Islands,2026-09,737
+BRN,Brunei,2025-01,57
+BRN,Brunei,2025-02,45
+BRN,Brunei,2025-03,72
+BRN,Brunei,2025-04,72
+BRN,Brunei,2025-05,87
 BRN,Brunei,2025-06,71
 BRN,Brunei,2025-07,58
+BRN,Brunei,2025-08,81
+BRN,Brunei,2025-09,59
+BRN,Brunei,2025-10,79
+BRN,Brunei,2025-11,81
+BRN,Brunei,2025-12,115
+BRN,Brunei,2026-01,55
+BRN,Brunei,2026-02,26
+BRN,Brunei,2026-03,90
+BRN,Brunei,2026-04,61
+BRN,Brunei,2026-05,75
 BRN,Brunei,2026-06,57
 BRN,Brunei,2026-07,73
+BRN,Brunei,2026-08,74
+BGR,Bulgaria,2025-01,2766
+BGR,Bulgaria,2025-02,2142
+BGR,Bulgaria,2025-03,2865
+BGR,Bulgaria,2025-04,2883
+BGR,Bulgaria,2025-05,2905
 BGR,Bulgaria,2025-06,2696
 BGR,Bulgaria,2025-07,2702
+BGR,Bulgaria,2025-08,3175
+BGR,Bulgaria,2025-09,2635
+BGR,Bulgaria,2025-10,2717
+BGR,Bulgaria,2025-11,2606
+BGR,Bulgaria,2025-12,3664
+BGR,Bulgaria,2026-01,2638
+BGR,Bulgaria,2026-02,2055
+BGR,Bulgaria,2026-03,2596
+BGR,Bulgaria,2026-04,3069
+BGR,Bulgaria,2026-05,3153
 BGR,Bulgaria,2026-06,2744
 BGR,Bulgaria,2026-07,2791
+BGR,Bulgaria,2026-08,3131
+BGR,Bulgaria,2026-09,2924
+BFA,Burkina Faso,2025-01,191
+BFA,Burkina Faso,2025-02,132
+BFA,Burkina Faso,2025-03,190
+BFA,Burkina Faso,2025-04,190
+BFA,Burkina Faso,2025-05,236
 BFA,Burkina Faso,2025-06,335
 BFA,Burkina Faso,2025-07,508
+BFA,Burkina Faso,2025-08,412
+BFA,Burkina Faso,2025-09,289
+BFA,Burkina Faso,2025-10,245
+BFA,Burkina Faso,2025-11,174
+BFA,Burkina Faso,2025-12,249
+BFA,Burkina Faso,2026-01,71
+BFA,Burkina Faso,2026-02,66
+BFA,Burkina Faso,2026-03,87
+BFA,Burkina Faso,2026-04,132
+BFA,Burkina Faso,2026-05,148
 BFA,Burkina Faso,2026-06,214
 BFA,Burkina Faso,2026-07,217
+BFA,Burkina Faso,2026-08,224
+MMR,Burma (Myanmar),2025-01,723
+MMR,Burma (Myanmar),2025-02,228
+MMR,Burma (Myanmar),2025-03,381
+MMR,Burma (Myanmar),2025-04,409
+MMR,Burma (Myanmar),2025-05,501
 MMR,Burma (Myanmar),2025-06,347
 MMR,Burma (Myanmar),2025-07,247
+MMR,Burma (Myanmar),2025-08,166
+MMR,Burma (Myanmar),2025-09,63
+MMR,Burma (Myanmar),2025-10,39
+MMR,Burma (Myanmar),2025-11,32
+MMR,Burma (Myanmar),2025-12,53
+MMR,Burma (Myanmar),2026-01,44
+MMR,Burma (Myanmar),2026-02,39
+MMR,Burma (Myanmar),2026-03,31
+MMR,Burma (Myanmar),2026-04,35
+MMR,Burma (Myanmar),2026-05,44
 MMR,Burma (Myanmar),2026-06,58
 MMR,Burma (Myanmar),2026-07,43
+MMR,Burma (Myanmar),2026-08,39
+BDI,Burundi,2025-01,100
+BDI,Burundi,2025-02,47
+BDI,Burundi,2025-03,78
+BDI,Burundi,2025-04,102
+BDI,Burundi,2025-05,132
 BDI,Burundi,2025-06,96
 BDI,Burundi,2025-07,69
+BDI,Burundi,2025-08,68
+BDI,Burundi,2025-09,43
+BDI,Burundi,2025-10,39
+BDI,Burundi,2025-11,52
+BDI,Burundi,2025-12,53
+BDI,Burundi,2026-01,37
+BDI,Burundi,2026-02,39
+BDI,Burundi,2026-03,40
+BDI,Burundi,2026-04,44
+BDI,Burundi,2026-05,49
 BDI,Burundi,2026-06,64
 BDI,Burundi,2026-07,75
+BDI,Burundi,2026-08,46
+CMR,Cameroon,2025-01,704
+CMR,Cameroon,2025-02,540
+CMR,Cameroon,2025-03,734
+CMR,Cameroon,2025-04,760
+CMR,Cameroon,2025-05,1125
 CMR,Cameroon,2025-06,988
 CMR,Cameroon,2025-07,1377
+CMR,Cameroon,2025-08,1236
+CMR,Cameroon,2025-09,642
+CMR,Cameroon,2025-10,653
+CMR,Cameroon,2025-11,494
+CMR,Cameroon,2025-12,651
+CMR,Cameroon,2026-01,378
+CMR,Cameroon,2026-02,335
+CMR,Cameroon,2026-03,417
+CMR,Cameroon,2026-04,444
+CMR,Cameroon,2026-05,576
 CMR,Cameroon,2026-06,382
 CMR,Cameroon,2026-07,591
+CMR,Cameroon,2026-08,629
+CAN,Canada,2025-01,1429541
+CAN,Canada,2025-02,1271619
+CAN,Canada,2025-03,1738612
+CAN,Canada,2025-04,1452406
+CAN,Canada,2025-05,1299399
 CAN,Canada,2025-06,1116600
 CAN,Canada,2025-07,1362334
+CAN,Canada,2025-08,1576807
+CAN,Canada,2025-09,1145527
+CAN,Canada,2025-10,1222112
+CAN,Canada,2025-11,1202985
+CAN,Canada,2025-12,1200583
+CAN,Canada,2026-01,1187286
+CAN,Canada,2026-02,1103159
+CAN,Canada,2026-03,1533003
+CAN,Canada,2026-04,1363690
+CAN,Canada,2026-05,1334774
 CAN,Canada,2026-06,1124176
 CAN,Canada,2026-07,1465644
+CPV,Cape Verde,2025-01,166
+CPV,Cape Verde,2025-02,169
+CPV,Cape Verde,2025-03,243
+CPV,Cape Verde,2025-04,381
+CPV,Cape Verde,2025-05,371
 CPV,Cape Verde,2025-06,497
 CPV,Cape Verde,2025-07,723
+CPV,Cape Verde,2025-08,412
+CPV,Cape Verde,2025-09,366
+CPV,Cape Verde,2025-10,255
+CPV,Cape Verde,2025-11,203
+CPV,Cape Verde,2025-12,280
+CPV,Cape Verde,2026-01,123
+CPV,Cape Verde,2026-02,141
+CPV,Cape Verde,2026-03,197
+CPV,Cape Verde,2026-04,191
+CPV,Cape Verde,2026-05,238
 CPV,Cape Verde,2026-06,672
 CPV,Cape Verde,2026-07,591
+CPV,Cape Verde,2026-08,318
+CYM,Cayman Islands,2025-01,3008
+CYM,Cayman Islands,2025-02,2847
+CYM,Cayman Islands,2025-03,3377
+CYM,Cayman Islands,2025-04,4227
+CYM,Cayman Islands,2025-05,3626
 CYM,Cayman Islands,2025-06,3164
 CYM,Cayman Islands,2025-07,4735
+CYM,Cayman Islands,2025-08,5535
+CYM,Cayman Islands,2025-09,3121
+CYM,Cayman Islands,2025-10,4707
+CYM,Cayman Islands,2025-11,3723
+CYM,Cayman Islands,2025-12,5049
+CYM,Cayman Islands,2026-01,2914
+CYM,Cayman Islands,2026-02,3238
+CYM,Cayman Islands,2026-03,2842
+CYM,Cayman Islands,2026-04,4302
+CYM,Cayman Islands,2026-05,4285
 CYM,Cayman Islands,2026-06,4066
 CYM,Cayman Islands,2026-07,5575
+CYM,Cayman Islands,2026-08,6043
+CYM,Cayman Islands,2026-09,3547
+CAF,Central African Republic,2025-01,180
+CAF,Central African Republic,2025-02,200
+CAF,Central African Republic,2025-03,210
+CAF,Central African Republic,2025-04,176
+CAF,Central African Republic,2025-05,180
 CAF,Central African Republic,2025-06,164
 CAF,Central African Republic,2025-07,173
+CAF,Central African Republic,2025-08,230
+CAF,Central African Republic,2025-09,178
+CAF,Central African Republic,2025-10,188
+CAF,Central African Republic,2025-11,167
+CAF,Central African Republic,2025-12,210
+CAF,Central African Republic,2026-01,164
+CAF,Central African Republic,2026-02,133
+CAF,Central African Republic,2026-03,199
+CAF,Central African Republic,2026-04,161
+CAF,Central African Republic,2026-05,182
 CAF,Central African Republic,2026-06,149
 CAF,Central African Republic,2026-07,183
+CAF,Central African Republic,2026-08,184
+TCD,Chad,2025-01,60
+TCD,Chad,2025-02,100
+TCD,Chad,2025-03,60
+TCD,Chad,2025-04,77
+TCD,Chad,2025-05,26
 TCD,Chad,2025-06,24
 TCD,Chad,2025-07,31
+TCD,Chad,2025-08,22
+TCD,Chad,2025-09,15
+TCD,Chad,2025-10,19
+TCD,Chad,2025-11,15
+TCD,Chad,2025-12,18
+TCD,Chad,2026-01,19
+TCD,Chad,2026-02,15
+TCD,Chad,2026-03,11
+TCD,Chad,2026-04,16
+TCD,Chad,2026-05,19
 TCD,Chad,2026-06,19
 TCD,Chad,2026-07,28
+TCD,Chad,2026-08,25
+CHL,Chile,2025-01,31286
+CHL,Chile,2025-02,38113
+CHL,Chile,2025-03,25132
+CHL,Chile,2025-04,24597
+CHL,Chile,2025-05,29984
 CHL,Chile,2025-06,28731
 CHL,Chile,2025-07,23851
+CHL,Chile,2025-08,22874
+CHL,Chile,2025-09,27259
+CHL,Chile,2025-10,22486
+CHL,Chile,2025-11,18267
+CHL,Chile,2025-12,26239
+CHL,Chile,2026-01,27523
+CHL,Chile,2026-02,33705
+CHL,Chile,2026-03,23052
+CHL,Chile,2026-04,22111
+CHL,Chile,2026-05,28390
 CHL,Chile,2026-06,23382
 CHL,Chile,2026-07,23962
+CHL,Chile,2026-08,20091
+CHL,Chile,2026-09,25289
+CHN,China,2025-01,198537
+CHN,China,2025-02,92018
+CHN,China,2025-03,115151
+CHN,China,2025-04,99382
+CHN,China,2025-05,131528
 CHN,China,2025-06,118608
 CHN,China,2025-07,144213
+CHN,China,2025-08,199901
+CHN,China,2025-09,146586
+CHN,China,2025-10,109129
+CHN,China,2025-11,93614
+CHN,China,2025-12,113791
+CHN,China,2026-01,159391
+CHN,China,2026-02,124963
+CHN,China,2026-03,115820
+CHN,China,2026-04,98575
+CHN,China,2026-05,128397
 CHN,China,2026-06,121779
 CHN,China,2026-07,143912
+CHN,China,2026-08,183120
+CHN,China,2026-09,168465
+CXR,Christmas Island,2025-01,7
+CXR,Christmas Island,2025-02,3
+CXR,Christmas Island,2025-03,4
+CXR,Christmas Island,2025-04,7
+CXR,Christmas Island,2025-05,4
 CXR,Christmas Island,2025-06,11
 CXR,Christmas Island,2025-07,4
+CXR,Christmas Island,2025-08,4
+CXR,Christmas Island,2025-09,3
+CXR,Christmas Island,2025-10,6
+CXR,Christmas Island,2025-11,6
+CXR,Christmas Island,2025-12,4
+CXR,Christmas Island,2026-01,6
+CXR,Christmas Island,2026-02,1
+CXR,Christmas Island,2026-03,4
+CXR,Christmas Island,2026-04,10
+CXR,Christmas Island,2026-05,4
 CXR,Christmas Island,2026-06,5
 CXR,Christmas Island,2026-07,4
+CXR,Christmas Island,2026-08,3
+CCK,Cocos Islands,2025-01,10
+CCK,Cocos Islands,2025-02,4
+CCK,Cocos Islands,2025-03,2
+CCK,Cocos Islands,2025-04,5
+CCK,Cocos Islands,2025-05,6
 CCK,Cocos Islands,2025-06,12
 CCK,Cocos Islands,2025-07,15
+CCK,Cocos Islands,2025-08,15
+CCK,Cocos Islands,2025-09,6
+CCK,Cocos Islands,2025-10,14
+CCK,Cocos Islands,2025-11,6
+CCK,Cocos Islands,2025-12,10
+CCK,Cocos Islands,2026-01,5
+CCK,Cocos Islands,2026-02,4
+CCK,Cocos Islands,2026-03,10
+CCK,Cocos Islands,2026-04,9
+CCK,Cocos Islands,2026-05,11
 CCK,Cocos Islands,2026-06,6
 CCK,Cocos Islands,2026-07,11
+CCK,Cocos Islands,2026-08,9
+COL,Colombia,2025-01,76719
+COL,Colombia,2025-02,45590
+COL,Colombia,2025-03,59224
+COL,Colombia,2025-04,91999
+COL,Colombia,2025-05,86043
 COL,Colombia,2025-06,122654
 COL,Colombia,2025-07,94316
+COL,Colombia,2025-08,90672
+COL,Colombia,2025-09,78881
+COL,Colombia,2025-10,112269
+COL,Colombia,2025-11,98622
+COL,Colombia,2025-12,163009
+COL,Colombia,2026-01,85981
+COL,Colombia,2026-02,54457
+COL,Colombia,2026-03,99001
+COL,Colombia,2026-04,84452
+COL,Colombia,2026-05,93329
 COL,Colombia,2026-06,148942
 COL,Colombia,2026-07,105460
+COL,Colombia,2026-08,89491
+COL,Colombia,2026-09,90554
+COM,Comoros,2025-01,13
+COM,Comoros,2025-02,3
+COM,Comoros,2025-03,5
+COM,Comoros,2025-04,6
+COM,Comoros,2025-05,8
 COM,Comoros,2025-06,8
 COM,Comoros,2025-07,9
+COM,Comoros,2025-08,6
+COM,Comoros,2025-09,12
+COM,Comoros,2025-10,13
+COM,Comoros,2025-11,13
+COM,Comoros,2025-12,8
+COM,Comoros,2026-01,13
+COM,Comoros,2026-02,9
+COM,Comoros,2026-03,10
+COM,Comoros,2026-04,11
+COM,Comoros,2026-05,7
 COM,Comoros,2026-06,25
 COM,Comoros,2026-07,19
+COM,Comoros,2026-08,11
+COG,Congo,2025-01,135
+COG,Congo,2025-02,101
+COG,Congo,2025-03,125
+COG,Congo,2025-04,151
+COG,Congo,2025-05,156
 COG,Congo,2025-06,138
 COG,Congo,2025-07,176
+COG,Congo,2025-08,148
+COG,Congo,2025-09,113
+COG,Congo,2025-10,98
+COG,Congo,2025-11,80
+COG,Congo,2025-12,142
+COG,Congo,2026-01,67
+COG,Congo,2026-02,48
+COG,Congo,2026-03,48
+COG,Congo,2026-04,64
+COG,Congo,2026-05,69
 COG,Congo,2026-06,81
 COG,Congo,2026-07,70
+COG,Congo,2026-08,69
+COD,"Congo, Dem. Rep. (DR Congo)",2025-01,656
+COD,"Congo, Dem. Rep. (DR Congo)",2025-02,435
+COD,"Congo, Dem. Rep. (DR Congo)",2025-03,607
+COD,"Congo, Dem. Rep. (DR Congo)",2025-04,777
+COD,"Congo, Dem. Rep. (DR Congo)",2025-05,887
 COD,"Congo, Dem. Rep. (DR Congo)",2025-06,757
 COD,"Congo, Dem. Rep. (DR Congo)",2025-07,1281
+COD,"Congo, Dem. Rep. (DR Congo)",2025-08,1296
+COD,"Congo, Dem. Rep. (DR Congo)",2025-09,833
+COD,"Congo, Dem. Rep. (DR Congo)",2025-10,918
+COD,"Congo, Dem. Rep. (DR Congo)",2025-11,600
+COD,"Congo, Dem. Rep. (DR Congo)",2025-12,1080
+COD,"Congo, Dem. Rep. (DR Congo)",2026-01,497
+COD,"Congo, Dem. Rep. (DR Congo)",2026-02,375
+COD,"Congo, Dem. Rep. (DR Congo)",2026-03,472
+COD,"Congo, Dem. Rep. (DR Congo)",2026-04,552
+COD,"Congo, Dem. Rep. (DR Congo)",2026-05,524
 COD,"Congo, Dem. Rep. (DR Congo)",2026-06,449
 COD,"Congo, Dem. Rep. (DR Congo)",2026-07,327
+COD,"Congo, Dem. Rep. (DR Congo)",2026-08,297
+COK,Cook Islands,2025-01,15
+COK,Cook Islands,2025-02,9
+COK,Cook Islands,2025-03,17
+COK,Cook Islands,2025-04,11
+COK,Cook Islands,2025-05,18
 COK,Cook Islands,2025-06,6
 COK,Cook Islands,2025-07,14
+COK,Cook Islands,2025-08,14
+COK,Cook Islands,2025-09,10
+COK,Cook Islands,2025-10,20
+COK,Cook Islands,2025-11,3
+COK,Cook Islands,2025-12,17
+COK,Cook Islands,2026-01,19
+COK,Cook Islands,2026-02,7
+COK,Cook Islands,2026-03,9
+COK,Cook Islands,2026-04,8
+COK,Cook Islands,2026-05,33
 COK,Cook Islands,2026-06,17
 COK,Cook Islands,2026-07,12
+COK,Cook Islands,2026-08,25
+CRI,Costa Rica,2025-01,40677
+CRI,Costa Rica,2025-02,20015
+CRI,Costa Rica,2025-03,19408
+CRI,Costa Rica,2025-04,32633
+CRI,Costa Rica,2025-05,26089
 CRI,Costa Rica,2025-06,25145
 CRI,Costa Rica,2025-07,34504
+CRI,Costa Rica,2025-08,23631
+CRI,Costa Rica,2025-09,35183
+CRI,Costa Rica,2025-10,32943
+CRI,Costa Rica,2025-11,35745
+CRI,Costa Rica,2025-12,56409
+CRI,Costa Rica,2026-01,45200
+CRI,Costa Rica,2026-02,23521
+CRI,Costa Rica,2026-03,26803
+CRI,Costa Rica,2026-04,26494
+CRI,Costa Rica,2026-05,26285
 CRI,Costa Rica,2026-06,24825
 CRI,Costa Rica,2026-07,28291
+CRI,Costa Rica,2026-08,19449
+CRI,Costa Rica,2026-09,28486
+HRV,Croatia,2025-01,3336
+HRV,Croatia,2025-02,3148
+HRV,Croatia,2025-03,3241
+HRV,Croatia,2025-04,3571
+HRV,Croatia,2025-05,3271
 HRV,Croatia,2025-06,3067
 HRV,Croatia,2025-07,3199
+HRV,Croatia,2025-08,3594
+HRV,Croatia,2025-09,3051
+HRV,Croatia,2025-10,3673
+HRV,Croatia,2025-11,3283
+HRV,Croatia,2025-12,4430
+HRV,Croatia,2026-01,3699
+HRV,Croatia,2026-02,2429
+HRV,Croatia,2026-03,3646
+HRV,Croatia,2026-04,3083
+HRV,Croatia,2026-05,2946
 HRV,Croatia,2026-06,8826
 HRV,Croatia,2026-07,3206
+HRV,Croatia,2026-08,3259
+HRV,Croatia,2026-09,2825
+CUB,Cuba,2025-01,1849
+CUB,Cuba,2025-02,1893
+CUB,Cuba,2025-03,2567
+CUB,Cuba,2025-04,2004
+CUB,Cuba,2025-05,1846
 CUB,Cuba,2025-06,1979
 CUB,Cuba,2025-07,1586
+CUB,Cuba,2025-08,1739
+CUB,Cuba,2025-09,1392
+CUB,Cuba,2025-10,1559
+CUB,Cuba,2025-11,1708
+CUB,Cuba,2025-12,2397
+CUB,Cuba,2026-01,1136
+CUB,Cuba,2026-02,1173
+CUB,Cuba,2026-03,1380
+CUB,Cuba,2026-04,1435
+CUB,Cuba,2026-05,1534
 CUB,Cuba,2026-06,1524
 CUB,Cuba,2026-07,1825
+CUB,Cuba,2026-08,1589
+CUW,Curacao,2025-01,662
+CUW,Curacao,2025-02,616
+CUW,Curacao,2025-03,611
+CUW,Curacao,2025-04,1674
+CUW,Curacao,2025-05,920
 CUW,Curacao,2025-06,655
 CUW,Curacao,2025-07,1821
+CUW,Curacao,2025-08,1391
+CUW,Curacao,2025-09,705
+CUW,Curacao,2025-10,1454
+CUW,Curacao,2025-11,883
+CUW,Curacao,2025-12,1215
+CUW,Curacao,2026-01,490
+CUW,Curacao,2026-02,662
+CUW,Curacao,2026-03,687
+CUW,Curacao,2026-04,1181
+CUW,Curacao,2026-05,951
 CUW,Curacao,2026-06,2724
 CUW,Curacao,2026-07,1530
+CUW,Curacao,2026-08,1140
+CYP,Cyprus,2025-01,902
+CYP,Cyprus,2025-02,631
+CYP,Cyprus,2025-03,861
+CYP,Cyprus,2025-04,1219
+CYP,Cyprus,2025-05,1024
 CYP,Cyprus,2025-06,1056
 CYP,Cyprus,2025-07,1435
+CYP,Cyprus,2025-08,2043
+CYP,Cyprus,2025-09,812
+CYP,Cyprus,2025-10,922
+CYP,Cyprus,2025-11,872
+CYP,Cyprus,2025-12,1244
+CYP,Cyprus,2026-01,913
+CYP,Cyprus,2026-02,502
+CYP,Cyprus,2026-03,780
+CYP,Cyprus,2026-04,1180
+CYP,Cyprus,2026-05,1032
 CYP,Cyprus,2026-06,1179
 CYP,Cyprus,2026-07,1507
+CYP,Cyprus,2026-08,1990
+CYP,Cyprus,2026-09,873
+CZE,Czech Republic,2025-01,7315
+CZE,Czech Republic,2025-02,7831
+CZE,Czech Republic,2025-03,8641
+CZE,Czech Republic,2025-04,10407
+CZE,Czech Republic,2025-05,11124
 CZE,Czech Republic,2025-06,11023
 CZE,Czech Republic,2025-07,12537
+CZE,Czech Republic,2025-08,11200
+CZE,Czech Republic,2025-09,9475
+CZE,Czech Republic,2025-10,11144
+CZE,Czech Republic,2025-11,7976
+CZE,Czech Republic,2025-12,8660
+CZE,Czech Republic,2026-01,7052
+CZE,Czech Republic,2026-02,8127
+CZE,Czech Republic,2026-03,8489
+CZE,Czech Republic,2026-04,10529
+CZE,Czech Republic,2026-05,9486
 CZE,Czech Republic,2026-06,10333
 CZE,Czech Republic,2026-07,12153
+CZE,Czech Republic,2026-08,10649
+CZE,Czech Republic,2026-09,9340
+CIV,Côte d'Ivoire,2025-01,702
+CIV,Côte d'Ivoire,2025-02,527
+CIV,Côte d'Ivoire,2025-03,548
+CIV,Côte d'Ivoire,2025-04,669
+CIV,Côte d'Ivoire,2025-05,825
 CIV,Côte d'Ivoire,2025-06,737
 CIV,Côte d'Ivoire,2025-07,1276
+CIV,Côte d'Ivoire,2025-08,1098
+CIV,Côte d'Ivoire,2025-09,652
+CIV,Côte d'Ivoire,2025-10,507
+CIV,Côte d'Ivoire,2025-11,462
+CIV,Côte d'Ivoire,2025-12,619
+CIV,Côte d'Ivoire,2026-01,405
+CIV,Côte d'Ivoire,2026-02,229
+CIV,Côte d'Ivoire,2026-03,220
+CIV,Côte d'Ivoire,2026-04,206
+CIV,Côte d'Ivoire,2026-05,201
 CIV,Côte d'Ivoire,2026-06,395
 CIV,Côte d'Ivoire,2026-07,234
+CIV,Côte d'Ivoire,2026-08,279
+CIV,Côte d'Ivoire,2026-09,109
+DNK,Denmark,2025-01,13350
+DNK,Denmark,2025-02,16519
+DNK,Denmark,2025-03,15730
+DNK,Denmark,2025-04,19259
+DNK,Denmark,2025-05,13389
 DNK,Denmark,2025-06,13844
 DNK,Denmark,2025-07,22330
+DNK,Denmark,2025-08,10799
+DNK,Denmark,2025-09,13401
+DNK,Denmark,2025-10,19420
+DNK,Denmark,2025-11,11362
+DNK,Denmark,2025-12,11168
+DNK,Denmark,2026-01,10354
+DNK,Denmark,2026-02,11251
+DNK,Denmark,2026-03,14884
+DNK,Denmark,2026-04,11252
+DNK,Denmark,2026-05,10764
 DNK,Denmark,2026-06,10397
 DNK,Denmark,2026-07,14828
+DNK,Denmark,2026-08,9562
+DNK,Denmark,2026-09,12292
+DJI,Djibouti,2025-01,26
+DJI,Djibouti,2025-02,8
+DJI,Djibouti,2025-03,19
+DJI,Djibouti,2025-04,26
+DJI,Djibouti,2025-05,20
 DJI,Djibouti,2025-06,27
 DJI,Djibouti,2025-07,23
+DJI,Djibouti,2025-08,31
+DJI,Djibouti,2025-09,20
+DJI,Djibouti,2025-10,14
+DJI,Djibouti,2025-11,9
+DJI,Djibouti,2025-12,24
+DJI,Djibouti,2026-01,8
+DJI,Djibouti,2026-02,10
+DJI,Djibouti,2026-03,10
+DJI,Djibouti,2026-04,14
+DJI,Djibouti,2026-05,13
 DJI,Djibouti,2026-06,29
 DJI,Djibouti,2026-07,16
+DJI,Djibouti,2026-08,24
+DMA,Dominica,2025-01,491
+DMA,Dominica,2025-02,369
+DMA,Dominica,2025-03,540
+DMA,Dominica,2025-04,540
+DMA,Dominica,2025-05,680
 DMA,Dominica,2025-06,666
 DMA,Dominica,2025-07,1037
+DMA,Dominica,2025-08,928
+DMA,Dominica,2025-09,460
+DMA,Dominica,2025-10,510
+DMA,Dominica,2025-11,603
+DMA,Dominica,2025-12,953
+DMA,Dominica,2026-01,346
+DMA,Dominica,2026-02,277
+DMA,Dominica,2026-03,394
+DMA,Dominica,2026-04,444
+DMA,Dominica,2026-05,497
 DMA,Dominica,2026-06,494
 DMA,Dominica,2026-07,618
+DMA,Dominica,2026-08,607
+DMA,Dominica,2026-09,429
+DOM,Dominican Republic,2025-01,26801
+DOM,Dominican Republic,2025-02,28968
+DOM,Dominican Republic,2025-03,28620
+DOM,Dominican Republic,2025-04,45057
+DOM,Dominican Republic,2025-05,43392
 DOM,Dominican Republic,2025-06,53538
 DOM,Dominican Republic,2025-07,67786
+DOM,Dominican Republic,2025-08,50410
+DOM,Dominican Republic,2025-09,41344
+DOM,Dominican Republic,2025-10,43752
+DOM,Dominican Republic,2025-11,49672
+DOM,Dominican Republic,2025-12,75531
+DOM,Dominican Republic,2026-01,28238
+DOM,Dominican Republic,2026-02,27862
+DOM,Dominican Republic,2026-03,45705
+DOM,Dominican Republic,2026-04,37643
+DOM,Dominican Republic,2026-05,40772
 DOM,Dominican Republic,2026-06,48281
 DOM,Dominican Republic,2026-07,63849
+DOM,Dominican Republic,2026-08,42431
+DOM,Dominican Republic,2026-09,37242
+TLS,East Timor,2025-01,10
+TLS,East Timor,2025-02,7
+TLS,East Timor,2025-03,7
+TLS,East Timor,2025-04,8
+TLS,East Timor,2025-05,13
 TLS,East Timor,2025-06,9
 TLS,East Timor,2025-07,8
+TLS,East Timor,2025-08,18
+TLS,East Timor,2025-09,7
+TLS,East Timor,2025-10,9
+TLS,East Timor,2025-11,6
+TLS,East Timor,2025-12,4
+TLS,East Timor,2026-01,11
+TLS,East Timor,2026-02,4
+TLS,East Timor,2026-03,6
+TLS,East Timor,2026-04,5
+TLS,East Timor,2026-05,8
 TLS,East Timor,2026-06,4
 TLS,East Timor,2026-07,9
+TLS,East Timor,2026-08,13
+ECU,Ecuador,2025-01,20276
+ECU,Ecuador,2025-02,25470
+ECU,Ecuador,2025-03,37519
+ECU,Ecuador,2025-04,40100
+ECU,Ecuador,2025-05,42581
 ECU,Ecuador,2025-06,33261
 ECU,Ecuador,2025-07,41602
+ECU,Ecuador,2025-08,52199
+ECU,Ecuador,2025-09,39885
+ECU,Ecuador,2025-10,42056
+ECU,Ecuador,2025-11,40364
+ECU,Ecuador,2025-12,43486
+ECU,Ecuador,2026-01,22171
+ECU,Ecuador,2026-02,31868
+ECU,Ecuador,2026-03,47725
+ECU,Ecuador,2026-04,53158
+ECU,Ecuador,2026-05,45549
 ECU,Ecuador,2026-06,51518
 ECU,Ecuador,2026-07,41010
+ECU,Ecuador,2026-08,48363
+ECU,Ecuador,2026-09,40991
+EGY,Egypt,2025-01,5335
+EGY,Egypt,2025-02,4163
+EGY,Egypt,2025-03,3878
+EGY,Egypt,2025-04,4608
+EGY,Egypt,2025-05,5881
 EGY,Egypt,2025-06,9654
 EGY,Egypt,2025-07,7077
+EGY,Egypt,2025-08,6493
+EGY,Egypt,2025-09,5170
+EGY,Egypt,2025-10,5419
+EGY,Egypt,2025-11,5065
+EGY,Egypt,2025-12,6165
+EGY,Egypt,2026-01,5193
+EGY,Egypt,2026-02,3121
+EGY,Egypt,2026-03,3618
+EGY,Egypt,2026-04,4651
+EGY,Egypt,2026-05,6079
 EGY,Egypt,2026-06,8628
 EGY,Egypt,2026-07,8162
+EGY,Egypt,2026-08,6194
+EGY,Egypt,2026-09,5539
+SLV,El Salvador,2025-01,12657
+SLV,El Salvador,2025-02,13580
+SLV,El Salvador,2025-03,15805
+SLV,El Salvador,2025-04,25431
+SLV,El Salvador,2025-05,27627
 SLV,El Salvador,2025-06,24844
 SLV,El Salvador,2025-07,24089
+SLV,El Salvador,2025-08,25609
+SLV,El Salvador,2025-09,20912
+SLV,El Salvador,2025-10,21769
+SLV,El Salvador,2025-11,23267
+SLV,El Salvador,2025-12,35120
+SLV,El Salvador,2026-01,12513
+SLV,El Salvador,2026-02,12281
+SLV,El Salvador,2026-03,18240
+SLV,El Salvador,2026-04,17293
+SLV,El Salvador,2026-05,20728
 SLV,El Salvador,2026-06,20340
 SLV,El Salvador,2026-07,19913
+SLV,El Salvador,2026-08,17443
+SLV,El Salvador,2026-09,15610
+GNQ,Equatorial Guinea,2025-01,77
+GNQ,Equatorial Guinea,2025-02,30
+GNQ,Equatorial Guinea,2025-03,59
+GNQ,Equatorial Guinea,2025-04,53
+GNQ,Equatorial Guinea,2025-05,83
 GNQ,Equatorial Guinea,2025-06,57
 GNQ,Equatorial Guinea,2025-07,61
+GNQ,Equatorial Guinea,2025-08,43
+GNQ,Equatorial Guinea,2025-09,47
+GNQ,Equatorial Guinea,2025-10,25
+GNQ,Equatorial Guinea,2025-11,35
+GNQ,Equatorial Guinea,2025-12,61
+GNQ,Equatorial Guinea,2026-01,21
+GNQ,Equatorial Guinea,2026-02,13
+GNQ,Equatorial Guinea,2026-03,29
+GNQ,Equatorial Guinea,2026-04,37
+GNQ,Equatorial Guinea,2026-05,56
 GNQ,Equatorial Guinea,2026-06,28
 GNQ,Equatorial Guinea,2026-07,80
+GNQ,Equatorial Guinea,2026-08,50
+ERI,Eritrea,2025-01,150
+ERI,Eritrea,2025-02,173
+ERI,Eritrea,2025-03,152
+ERI,Eritrea,2025-04,134
+ERI,Eritrea,2025-05,135
 ERI,Eritrea,2025-06,107
 ERI,Eritrea,2025-07,81
+ERI,Eritrea,2025-08,100
+ERI,Eritrea,2025-09,61
+ERI,Eritrea,2025-10,60
+ERI,Eritrea,2025-11,55
+ERI,Eritrea,2025-12,67
+ERI,Eritrea,2026-01,39
+ERI,Eritrea,2026-02,36
+ERI,Eritrea,2026-03,64
+ERI,Eritrea,2026-04,67
+ERI,Eritrea,2026-05,69
 ERI,Eritrea,2026-06,63
 ERI,Eritrea,2026-07,73
+ERI,Eritrea,2026-08,81
+EST,Estonia,2025-01,1773
+EST,Estonia,2025-02,2004
+EST,Estonia,2025-03,1941
+EST,Estonia,2025-04,1994
+EST,Estonia,2025-05,1486
 EST,Estonia,2025-06,1372
 EST,Estonia,2025-07,1393
+EST,Estonia,2025-08,1693
+EST,Estonia,2025-09,1380
+EST,Estonia,2025-10,2509
+EST,Estonia,2025-11,1569
+EST,Estonia,2025-12,1918
+EST,Estonia,2026-01,1675
+EST,Estonia,2026-02,1964
+EST,Estonia,2026-03,1692
+EST,Estonia,2026-04,2226
+EST,Estonia,2026-05,1474
 EST,Estonia,2026-06,1552
 EST,Estonia,2026-07,1411
+EST,Estonia,2026-08,1714
+EST,Estonia,2026-09,1511
+ETH,Ethiopia,2025-01,1669
+ETH,Ethiopia,2025-02,1361
+ETH,Ethiopia,2025-03,1465
+ETH,Ethiopia,2025-04,1852
+ETH,Ethiopia,2025-05,2941
 ETH,Ethiopia,2025-06,2479
 ETH,Ethiopia,2025-07,4609
+ETH,Ethiopia,2025-08,3548
+ETH,Ethiopia,2025-09,2074
+ETH,Ethiopia,2025-10,1766
+ETH,Ethiopia,2025-11,1341
+ETH,Ethiopia,2025-12,2066
+ETH,Ethiopia,2026-01,1141
+ETH,Ethiopia,2026-02,862
+ETH,Ethiopia,2026-03,1034
+ETH,Ethiopia,2026-04,1407
+ETH,Ethiopia,2026-05,1936
 ETH,Ethiopia,2026-06,1567
 ETH,Ethiopia,2026-07,2321
+ETH,Ethiopia,2026-08,2017
+ETH,Ethiopia,2026-09,1123
+FLK,Falkland Islands,2025-01,13
+FLK,Falkland Islands,2025-02,13
+FLK,Falkland Islands,2025-03,13
+FLK,Falkland Islands,2025-04,11
+FLK,Falkland Islands,2025-05,17
 FLK,Falkland Islands,2025-06,14
 FLK,Falkland Islands,2025-07,10
+FLK,Falkland Islands,2025-08,19
+FLK,Falkland Islands,2025-09,18
+FLK,Falkland Islands,2025-10,23
+FLK,Falkland Islands,2025-11,10
+FLK,Falkland Islands,2025-12,19
+FLK,Falkland Islands,2026-01,11
+FLK,Falkland Islands,2026-02,9
+FLK,Falkland Islands,2026-03,18
+FLK,Falkland Islands,2026-04,18
+FLK,Falkland Islands,2026-05,18
 FLK,Falkland Islands,2026-06,14
 FLK,Falkland Islands,2026-07,20
+FLK,Falkland Islands,2026-08,12
+FRO,Faroe Islands,2025-01,20
+FRO,Faroe Islands,2025-02,12
+FRO,Faroe Islands,2025-03,32
+FRO,Faroe Islands,2025-04,62
+FRO,Faroe Islands,2025-05,47
 FRO,Faroe Islands,2025-06,23
 FRO,Faroe Islands,2025-07,52
+FRO,Faroe Islands,2025-08,21
+FRO,Faroe Islands,2025-09,39
+FRO,Faroe Islands,2025-10,46
+FRO,Faroe Islands,2025-11,21
+FRO,Faroe Islands,2025-12,10
+FRO,Faroe Islands,2026-01,10
+FRO,Faroe Islands,2026-02,24
+FRO,Faroe Islands,2026-03,24
+FRO,Faroe Islands,2026-04,19
+FRO,Faroe Islands,2026-05,31
 FRO,Faroe Islands,2026-06,35
 FRO,Faroe Islands,2026-07,21
+FRO,Faroe Islands,2026-08,31
+FJI,Fiji,2025-01,560
+FJI,Fiji,2025-02,468
+FJI,Fiji,2025-03,546
+FJI,Fiji,2025-04,660
+FJI,Fiji,2025-05,742
 FJI,Fiji,2025-06,658
 FJI,Fiji,2025-07,773
+FJI,Fiji,2025-08,799
+FJI,Fiji,2025-09,624
+FJI,Fiji,2025-10,564
+FJI,Fiji,2025-11,574
+FJI,Fiji,2025-12,1031
+FJI,Fiji,2026-01,527
+FJI,Fiji,2026-02,379
+FJI,Fiji,2026-03,520
+FJI,Fiji,2026-04,493
+FJI,Fiji,2026-05,609
 FJI,Fiji,2026-06,506
 FJI,Fiji,2026-07,546
+FJI,Fiji,2026-08,601
+FJI,Fiji,2026-09,513
+FIN,Finland,2025-01,8337
+FIN,Finland,2025-02,10370
+FIN,Finland,2025-03,9161
+FIN,Finland,2025-04,8914
+FIN,Finland,2025-05,7943
 FIN,Finland,2025-06,8541
 FIN,Finland,2025-07,6018
+FIN,Finland,2025-08,5395
+FIN,Finland,2025-09,6188
+FIN,Finland,2025-10,9973
+FIN,Finland,2025-11,7384
+FIN,Finland,2025-12,9181
+FIN,Finland,2026-01,7921
+FIN,Finland,2026-02,8463
+FIN,Finland,2026-03,8459
+FIN,Finland,2026-04,8071
+FIN,Finland,2026-05,6987
 FIN,Finland,2026-06,6905
 FIN,Finland,2026-07,5475
+FIN,Finland,2026-08,4781
+FIN,Finland,2026-09,6021
+FRA,France,2025-01,87127
+FRA,France,2025-02,126351
+FRA,France,2025-03,106531
+FRA,France,2025-04,182700
+FRA,France,2025-05,130157
 FRA,France,2025-06,98832
 FRA,France,2025-07,176222
+FRA,France,2025-08,185096
+FRA,France,2025-09,103004
+FRA,France,2025-10,166288
+FRA,France,2025-11,96028
+FRA,France,2025-12,131340
+FRA,France,2026-01,82796
+FRA,France,2026-02,115183
+FRA,France,2026-03,96085
+FRA,France,2026-04,161811
+FRA,France,2026-05,108297
 FRA,France,2026-06,83730
 FRA,France,2026-07,134478
+FRA,France,2026-08,143242
+FRA,France,2026-09,87076
+GUF,French Guiana,2025-01,55
+GUF,French Guiana,2025-02,76
+GUF,French Guiana,2025-03,76
+GUF,French Guiana,2025-04,143
+GUF,French Guiana,2025-05,116
 GUF,French Guiana,2025-06,70
 GUF,French Guiana,2025-07,299
+GUF,French Guiana,2025-08,285
+GUF,French Guiana,2025-09,76
+GUF,French Guiana,2025-10,112
+GUF,French Guiana,2025-11,112
+GUF,French Guiana,2025-12,187
+GUF,French Guiana,2026-01,79
+GUF,French Guiana,2026-02,197
+GUF,French Guiana,2026-03,96
+GUF,French Guiana,2026-04,93
+GUF,French Guiana,2026-05,83
 GUF,French Guiana,2026-06,68
 GUF,French Guiana,2026-07,288
+GUF,French Guiana,2026-08,172
+PYF,French Polynesia,2025-01,708
+PYF,French Polynesia,2025-02,622
+PYF,French Polynesia,2025-03,614
+PYF,French Polynesia,2025-04,777
+PYF,French Polynesia,2025-05,920
 PYF,French Polynesia,2025-06,783
 PYF,French Polynesia,2025-07,1180
+PYF,French Polynesia,2025-08,788
+PYF,French Polynesia,2025-09,922
+PYF,French Polynesia,2025-10,703
+PYF,French Polynesia,2025-11,834
+PYF,French Polynesia,2025-12,1486
+PYF,French Polynesia,2026-01,824
+PYF,French Polynesia,2026-02,614
+PYF,French Polynesia,2026-03,809
+PYF,French Polynesia,2026-04,978
+PYF,French Polynesia,2026-05,1291
 PYF,French Polynesia,2026-06,952
 PYF,French Polynesia,2026-07,1534
+PYF,French Polynesia,2026-08,994
+GAB,Gabon,2025-01,128
+GAB,Gabon,2025-02,101
+GAB,Gabon,2025-03,118
+GAB,Gabon,2025-04,132
+GAB,Gabon,2025-05,115
 GAB,Gabon,2025-06,119
 GAB,Gabon,2025-07,191
+GAB,Gabon,2025-08,209
+GAB,Gabon,2025-09,114
+GAB,Gabon,2025-10,113
+GAB,Gabon,2025-11,101
+GAB,Gabon,2025-12,159
+GAB,Gabon,2026-01,91
+GAB,Gabon,2026-02,53
+GAB,Gabon,2026-03,95
+GAB,Gabon,2026-04,92
+GAB,Gabon,2026-05,91
 GAB,Gabon,2026-06,112
 GAB,Gabon,2026-07,157
+GAB,Gabon,2026-08,152
+GMB,Gambia,2025-01,121
+GMB,Gambia,2025-02,88
+GMB,Gambia,2025-03,121
+GMB,Gambia,2025-04,126
+GMB,Gambia,2025-05,146
 GMB,Gambia,2025-06,138
 GMB,Gambia,2025-07,192
+GMB,Gambia,2025-08,216
+GMB,Gambia,2025-09,147
+GMB,Gambia,2025-10,92
+GMB,Gambia,2025-11,77
+GMB,Gambia,2025-12,103
+GMB,Gambia,2026-01,57
+GMB,Gambia,2026-02,43
+GMB,Gambia,2026-03,67
+GMB,Gambia,2026-04,74
+GMB,Gambia,2026-05,91
 GMB,Gambia,2026-06,77
 GMB,Gambia,2026-07,112
+GMB,Gambia,2026-08,117
+GEO,Georgia,2025-01,1292
+GEO,Georgia,2025-02,778
+GEO,Georgia,2025-03,1102
+GEO,Georgia,2025-04,1096
+GEO,Georgia,2025-05,1425
 GEO,Georgia,2025-06,1393
 GEO,Georgia,2025-07,1396
+GEO,Georgia,2025-08,1678
+GEO,Georgia,2025-09,1160
+GEO,Georgia,2025-10,1026
+GEO,Georgia,2025-11,1067
+GEO,Georgia,2025-12,1262
+GEO,Georgia,2026-01,1063
+GEO,Georgia,2026-02,688
+GEO,Georgia,2026-03,982
+GEO,Georgia,2026-04,1059
+GEO,Georgia,2026-05,1159
 GEO,Georgia,2026-06,1011
 GEO,Georgia,2026-07,1142
+GEO,Georgia,2026-08,1383
+DEU,Germany,2025-01,94886
+DEU,Germany,2025-02,96975
+DEU,Germany,2025-03,138757
+DEU,Germany,2025-04,193226
+DEU,Germany,2025-05,154171
 DEU,Germany,2025-06,130046
 DEU,Germany,2025-07,163003
+DEU,Germany,2025-08,192874
+DEU,Germany,2025-09,162435
+DEU,Germany,2025-10,192236
+DEU,Germany,2025-11,116781
+DEU,Germany,2025-12,134722
+DEU,Germany,2026-01,86797
+DEU,Germany,2026-02,89205
+DEU,Germany,2026-03,148281
+DEU,Germany,2026-04,125813
+DEU,Germany,2026-05,138324
 DEU,Germany,2026-06,104264
 DEU,Germany,2026-07,139794
+DEU,Germany,2026-08,150818
+DEU,Germany,2026-09,145798
+GHA,Ghana,2025-01,3075
+GHA,Ghana,2025-02,1613
+GHA,Ghana,2025-03,2330
+GHA,Ghana,2025-04,2888
+GHA,Ghana,2025-05,3730
 GHA,Ghana,2025-06,3419
 GHA,Ghana,2025-07,4978
+GHA,Ghana,2025-08,5502
+GHA,Ghana,2025-09,3402
+GHA,Ghana,2025-10,3149
+GHA,Ghana,2025-11,2402
+GHA,Ghana,2025-12,3557
+GHA,Ghana,2026-01,2415
+GHA,Ghana,2026-02,1480
+GHA,Ghana,2026-03,2189
+GHA,Ghana,2026-04,2619
+GHA,Ghana,2026-05,4215
 GHA,Ghana,2026-06,6701
 GHA,Ghana,2026-07,5430
+GHA,Ghana,2026-08,6096
+GHA,Ghana,2026-09,3463
+GIB,Gibraltar,2025-01,96
+GIB,Gibraltar,2025-02,90
+GIB,Gibraltar,2025-03,55
+GIB,Gibraltar,2025-04,105
+GIB,Gibraltar,2025-05,93
 GIB,Gibraltar,2025-06,72
 GIB,Gibraltar,2025-07,240
+GIB,Gibraltar,2025-08,187
+GIB,Gibraltar,2025-09,95
+GIB,Gibraltar,2025-10,223
+GIB,Gibraltar,2025-11,83
+GIB,Gibraltar,2025-12,156
+GIB,Gibraltar,2026-01,71
+GIB,Gibraltar,2026-02,72
+GIB,Gibraltar,2026-03,80
+GIB,Gibraltar,2026-04,133
+GIB,Gibraltar,2026-05,65
 GIB,Gibraltar,2026-06,101
 GIB,Gibraltar,2026-07,201
+GIB,Gibraltar,2026-08,164
+GRC,Greece,2025-01,6442
+GRC,Greece,2025-02,5075
+GRC,Greece,2025-03,7188
+GRC,Greece,2025-04,10544
+GRC,Greece,2025-05,7213
 GRC,Greece,2025-06,6128
 GRC,Greece,2025-07,6279
+GRC,Greece,2025-08,10404
+GRC,Greece,2025-09,6022
+GRC,Greece,2025-10,8161
+GRC,Greece,2025-11,8142
+GRC,Greece,2025-12,11432
+GRC,Greece,2026-01,6739
+GRC,Greece,2026-02,4857
+GRC,Greece,2026-03,6630
+GRC,Greece,2026-04,10661
+GRC,Greece,2026-05,6574
 GRC,Greece,2026-06,5556
 GRC,Greece,2026-07,6055
+GRC,Greece,2026-08,10095
+GRC,Greece,2026-09,5888
+GRD,Grenada,2025-01,849
+GRD,Grenada,2025-02,701
+GRD,Grenada,2025-03,920
+GRD,Grenada,2025-04,1113
+GRD,Grenada,2025-05,1178
 GRD,Grenada,2025-06,1434
 GRD,Grenada,2025-07,1970
+GRD,Grenada,2025-08,1899
+GRD,Grenada,2025-09,1249
+GRD,Grenada,2025-10,1280
+GRD,Grenada,2025-11,1222
+GRD,Grenada,2025-12,1608
+GRD,Grenada,2026-01,743
+GRD,Grenada,2026-02,627
+GRD,Grenada,2026-03,963
+GRD,Grenada,2026-04,995
+GRD,Grenada,2026-05,1183
 GRD,Grenada,2026-06,1119
 GRD,Grenada,2026-07,1479
+GRD,Grenada,2026-08,1593
+GLP,Guadeloupe,2025-01,232
+GLP,Guadeloupe,2025-02,462
+GLP,Guadeloupe,2025-03,407
+GLP,Guadeloupe,2025-04,546
+GLP,Guadeloupe,2025-05,657
 GLP,Guadeloupe,2025-06,385
 GLP,Guadeloupe,2025-07,1037
+GLP,Guadeloupe,2025-08,1153
+GLP,Guadeloupe,2025-09,274
+GLP,Guadeloupe,2025-10,634
+GLP,Guadeloupe,2025-11,502
+GLP,Guadeloupe,2025-12,827
+GLP,Guadeloupe,2026-01,387
+GLP,Guadeloupe,2026-02,486
+GLP,Guadeloupe,2026-03,275
+GLP,Guadeloupe,2026-04,620
+GLP,Guadeloupe,2026-05,538
 GLP,Guadeloupe,2026-06,275
 GLP,Guadeloupe,2026-07,975
+GLP,Guadeloupe,2026-08,1225
+GTM,Guatemala,2025-01,20989
+GTM,Guatemala,2025-02,18884
+GTM,Guatemala,2025-03,22413
+GTM,Guatemala,2025-04,32839
+GTM,Guatemala,2025-05,35167
 GTM,Guatemala,2025-06,49514
 GTM,Guatemala,2025-07,30306
+GTM,Guatemala,2025-08,30391
+GTM,Guatemala,2025-09,31533
+GTM,Guatemala,2025-10,38879
+GTM,Guatemala,2025-11,47179
+GTM,Guatemala,2025-12,64907
+GTM,Guatemala,2026-01,25402
+GTM,Guatemala,2026-02,20787
+GTM,Guatemala,2026-03,30811
+GTM,Guatemala,2026-04,28281
+GTM,Guatemala,2026-05,31946
 GTM,Guatemala,2026-06,45234
 GTM,Guatemala,2026-07,29731
+GTM,Guatemala,2026-08,25286
+GTM,Guatemala,2026-09,28165
+GIN,Guinea,2025-01,257
+GIN,Guinea,2025-02,201
+GIN,Guinea,2025-03,232
+GIN,Guinea,2025-04,282
+GIN,Guinea,2025-05,299
 GIN,Guinea,2025-06,313
 GIN,Guinea,2025-07,481
+GIN,Guinea,2025-08,605
+GIN,Guinea,2025-09,406
+GIN,Guinea,2025-10,314
+GIN,Guinea,2025-11,305
+GIN,Guinea,2025-12,346
+GIN,Guinea,2026-01,215
+GIN,Guinea,2026-02,135
+GIN,Guinea,2026-03,182
+GIN,Guinea,2026-04,210
+GIN,Guinea,2026-05,252
 GIN,Guinea,2026-06,287
 GIN,Guinea,2026-07,452
+GIN,Guinea,2026-08,412
+GNB,Guinea-Bissau,2025-01,6
+GNB,Guinea-Bissau,2025-02,6
+GNB,Guinea-Bissau,2025-03,11
+GNB,Guinea-Bissau,2025-04,11
+GNB,Guinea-Bissau,2025-05,17
 GNB,Guinea-Bissau,2025-06,17
 GNB,Guinea-Bissau,2025-07,21
+GNB,Guinea-Bissau,2025-08,19
+GNB,Guinea-Bissau,2025-09,15
+GNB,Guinea-Bissau,2025-10,11
+GNB,Guinea-Bissau,2025-11,14
+GNB,Guinea-Bissau,2025-12,13
+GNB,Guinea-Bissau,2026-01,10
+GNB,Guinea-Bissau,2026-02,5
+GNB,Guinea-Bissau,2026-03,12
+GNB,Guinea-Bissau,2026-04,10
+GNB,Guinea-Bissau,2026-05,8
 GNB,Guinea-Bissau,2026-06,19
 GNB,Guinea-Bissau,2026-07,15
+GNB,Guinea-Bissau,2026-08,16
+GUY,Guyana,2025-01,3496
+GUY,Guyana,2025-02,3033
+GUY,Guyana,2025-03,3475
+GUY,Guyana,2025-04,5581
+GUY,Guyana,2025-05,5707
 GUY,Guyana,2025-06,7094
 GUY,Guyana,2025-07,12987
+GUY,Guyana,2025-08,11299
+GUY,Guyana,2025-09,5350
+GUY,Guyana,2025-10,5749
+GUY,Guyana,2025-11,5192
+GUY,Guyana,2025-12,7596
+GUY,Guyana,2026-01,3324
+GUY,Guyana,2026-02,2944
+GUY,Guyana,2026-03,3908
+GUY,Guyana,2026-04,4349
+GUY,Guyana,2026-05,5063
 GUY,Guyana,2026-06,6284
 GUY,Guyana,2026-07,10563
+GUY,Guyana,2026-08,8762
+GUY,Guyana,2026-09,5460
+HTI,Haiti,2025-01,1859
+HTI,Haiti,2025-02,1617
+HTI,Haiti,2025-03,2033
+HTI,Haiti,2025-04,2047
+HTI,Haiti,2025-05,2546
 HTI,Haiti,2025-06,2298
 HTI,Haiti,2025-07,3109
+HTI,Haiti,2025-08,3147
+HTI,Haiti,2025-09,1918
+HTI,Haiti,2025-10,2134
+HTI,Haiti,2025-11,2268
+HTI,Haiti,2025-12,3159
+HTI,Haiti,2026-01,1623
+HTI,Haiti,2026-02,1461
+HTI,Haiti,2026-03,1739
+HTI,Haiti,2026-04,2016
+HTI,Haiti,2026-05,2351
 HTI,Haiti,2026-06,2636
 HTI,Haiti,2026-07,3011
+HTI,Haiti,2026-08,2719
+HTI,Haiti,2026-09,1741
+HMD,Heard Island and McDonald Islands,2025-01,2
+HMD,Heard Island and McDonald Islands,2025-02,2
+HMD,Heard Island and McDonald Islands,2025-03,3
+HMD,Heard Island and McDonald Islands,2025-04,4
+HMD,Heard Island and McDonald Islands,2025-05,3
 HMD,Heard Island and McDonald Islands,2025-06,5
 HMD,Heard Island and McDonald Islands,2025-07,10
+HMD,Heard Island and McDonald Islands,2025-08,7
+HMD,Heard Island and McDonald Islands,2025-09,1
+HMD,Heard Island and McDonald Islands,2025-10,1
+HMD,Heard Island and McDonald Islands,2025-11,3
+HMD,Heard Island and McDonald Islands,2025-12,6
+HMD,Heard Island and McDonald Islands,2026-01,0
+HMD,Heard Island and McDonald Islands,2026-02,0
+HMD,Heard Island and McDonald Islands,2026-03,2
+HMD,Heard Island and McDonald Islands,2026-04,1
+HMD,Heard Island and McDonald Islands,2026-05,0
 HMD,Heard Island and McDonald Islands,2026-06,0
 HMD,Heard Island and McDonald Islands,2026-07,0
+HMD,Heard Island and McDonald Islands,2026-08,1
+VAT,Holy See/Vatican,2025-01,14
+VAT,Holy See/Vatican,2025-02,10
+VAT,Holy See/Vatican,2025-03,11
+VAT,Holy See/Vatican,2025-04,12
+VAT,Holy See/Vatican,2025-05,18
 VAT,Holy See/Vatican,2025-06,12
 VAT,Holy See/Vatican,2025-07,14
+VAT,Holy See/Vatican,2025-08,10
+VAT,Holy See/Vatican,2025-09,11
+VAT,Holy See/Vatican,2025-10,15
+VAT,Holy See/Vatican,2025-11,10
+VAT,Holy See/Vatican,2025-12,18
+VAT,Holy See/Vatican,2026-01,13
+VAT,Holy See/Vatican,2026-02,13
+VAT,Holy See/Vatican,2026-03,15
+VAT,Holy See/Vatican,2026-04,10
+VAT,Holy See/Vatican,2026-05,10
 VAT,Holy See/Vatican,2026-06,9
 VAT,Holy See/Vatican,2026-07,11
+VAT,Holy See/Vatican,2026-08,18
+HND,Honduras,2025-01,19843
+HND,Honduras,2025-02,14088
+HND,Honduras,2025-03,16734
+HND,Honduras,2025-04,27975
+HND,Honduras,2025-05,28358
 HND,Honduras,2025-06,31751
 HND,Honduras,2025-07,34602
+HND,Honduras,2025-08,28238
+HND,Honduras,2025-09,30547
+HND,Honduras,2025-10,24262
+HND,Honduras,2025-11,24654
+HND,Honduras,2025-12,51489
+HND,Honduras,2026-01,21103
+HND,Honduras,2026-02,14484
+HND,Honduras,2026-03,22856
+HND,Honduras,2026-04,22467
+HND,Honduras,2026-05,24672
 HND,Honduras,2026-06,25462
 HND,Honduras,2026-07,27083
+HND,Honduras,2026-08,20960
+HND,Honduras,2026-09,19816
+HKG,Hong Kong,2025-01,7654
+HKG,Hong Kong,2025-02,4767
+HKG,Hong Kong,2025-03,6493
+HKG,Hong Kong,2025-04,7300
+HKG,Hong Kong,2025-05,8392
 HKG,Hong Kong,2025-06,8639
 HKG,Hong Kong,2025-07,9719
+HKG,Hong Kong,2025-08,8398
+HKG,Hong Kong,2025-09,6743
+HKG,Hong Kong,2025-10,6760
+HKG,Hong Kong,2025-11,5327
+HKG,Hong Kong,2025-12,6500
+HKG,Hong Kong,2026-01,5575
+HKG,Hong Kong,2026-02,4846
+HKG,Hong Kong,2026-03,6073
+HKG,Hong Kong,2026-04,6436
+HKG,Hong Kong,2026-05,8554
 HKG,Hong Kong,2026-06,9144
 HKG,Hong Kong,2026-07,10080
+HKG,Hong Kong,2026-08,8370
+HKG,Hong Kong,2026-09,7695
+HUN,Hungary,2025-01,6433
+HUN,Hungary,2025-02,4871
+HUN,Hungary,2025-03,6172
+HUN,Hungary,2025-04,9347
+HUN,Hungary,2025-05,6898
 HUN,Hungary,2025-06,7682
 HUN,Hungary,2025-07,8700
+HUN,Hungary,2025-08,7890
+HUN,Hungary,2025-09,6583
+HUN,Hungary,2025-10,10508
+HUN,Hungary,2025-11,6310
+HUN,Hungary,2025-12,8835
+HUN,Hungary,2026-01,7098
+HUN,Hungary,2026-02,6756
+HUN,Hungary,2026-03,8800
+HUN,Hungary,2026-04,9337
+HUN,Hungary,2026-05,7923
 HUN,Hungary,2026-06,7701
 HUN,Hungary,2026-07,10626
+HUN,Hungary,2026-08,10222
+HUN,Hungary,2026-09,7212
+ISL,Iceland,2025-01,2687
+ISL,Iceland,2025-02,2774
+ISL,Iceland,2025-03,3172
+ISL,Iceland,2025-04,5335
+ISL,Iceland,2025-05,3415
 ISL,Iceland,2025-06,3354
 ISL,Iceland,2025-07,4191
+ISL,Iceland,2025-08,3227
+ISL,Iceland,2025-09,3027
+ISL,Iceland,2025-10,4731
+ISL,Iceland,2025-11,4026
+ISL,Iceland,2025-12,4975
+ISL,Iceland,2026-01,2788
+ISL,Iceland,2026-02,2886
+ISL,Iceland,2026-03,4467
+ISL,Iceland,2026-04,3333
+ISL,Iceland,2026-05,3131
 ISL,Iceland,2026-06,2900
 ISL,Iceland,2026-07,3955
+ISL,Iceland,2026-08,2703
+ISL,Iceland,2026-09,3135
+IND,India,2025-01,173934
+IND,India,2025-02,115006
+IND,India,2025-03,152105
+IND,India,2025-04,176535
+IND,India,2025-05,263108
 IND,India,2025-06,214345
 IND,India,2025-07,187219
+IND,India,2025-08,204692
+IND,India,2025-09,160718
+IND,India,2025-10,143640
+IND,India,2025-11,124954
+IND,India,2025-12,144470
+IND,India,2026-01,146394
+IND,India,2026-02,106453
+IND,India,2026-03,117184
+IND,India,2026-04,156279
+IND,India,2026-05,242630
 IND,India,2026-06,202831
 IND,India,2026-07,182146
+IND,India,2026-08,180983
+IND,India,2026-09,164036
+IOT,Indian Ocean Territory,2025-01,37
+IOT,Indian Ocean Territory,2025-02,29
+IOT,Indian Ocean Territory,2025-03,39
+IOT,Indian Ocean Territory,2025-04,42
+IOT,Indian Ocean Territory,2025-05,48
 IOT,Indian Ocean Territory,2025-06,38
 IOT,Indian Ocean Territory,2025-07,42
+IOT,Indian Ocean Territory,2025-08,34
+IOT,Indian Ocean Territory,2025-09,28
+IOT,Indian Ocean Territory,2025-10,39
+IOT,Indian Ocean Territory,2025-11,35
+IOT,Indian Ocean Territory,2025-12,42
+IOT,Indian Ocean Territory,2026-01,34
+IOT,Indian Ocean Territory,2026-02,17
+IOT,Indian Ocean Territory,2026-03,18
+IOT,Indian Ocean Territory,2026-04,26
+IOT,Indian Ocean Territory,2026-05,27
 IOT,Indian Ocean Territory,2026-06,29
 IOT,Indian Ocean Territory,2026-07,37
+IOT,Indian Ocean Territory,2026-08,26
+IDN,Indonesia,2025-01,6327
+IDN,Indonesia,2025-02,3760
+IDN,Indonesia,2025-03,7375
+IDN,Indonesia,2025-04,5853
+IDN,Indonesia,2025-05,8011
 IDN,Indonesia,2025-06,9156
 IDN,Indonesia,2025-07,5595
+IDN,Indonesia,2025-08,6757
+IDN,Indonesia,2025-09,5919
+IDN,Indonesia,2025-10,5709
+IDN,Indonesia,2025-11,4551
+IDN,Indonesia,2025-12,10603
+IDN,Indonesia,2026-01,5239
+IDN,Indonesia,2026-02,3280
+IDN,Indonesia,2026-03,6339
+IDN,Indonesia,2026-04,4544
+IDN,Indonesia,2026-05,7300
 IDN,Indonesia,2026-06,8534
 IDN,Indonesia,2026-07,5162
+IDN,Indonesia,2026-08,6717
+IDN,Indonesia,2026-09,5820
+IRN,Iran,2025-01,1763
+IRN,Iran,2025-02,705
+IRN,Iran,2025-03,1389
+IRN,Iran,2025-04,698
+IRN,Iran,2025-05,796
 IRN,Iran,2025-06,680
 IRN,Iran,2025-07,563
+IRN,Iran,2025-08,661
+IRN,Iran,2025-09,305
+IRN,Iran,2025-10,313
+IRN,Iran,2025-11,274
+IRN,Iran,2025-12,430
+IRN,Iran,2026-01,272
+IRN,Iran,2026-02,199
+IRN,Iran,2026-03,338
+IRN,Iran,2026-04,275
+IRN,Iran,2026-05,319
 IRN,Iran,2026-06,530
 IRN,Iran,2026-07,360
+IRN,Iran,2026-08,396
+IRN,Iran,2026-09,312
+IRQ,Iraq,2025-01,1048
+IRQ,Iraq,2025-02,916
+IRQ,Iraq,2025-03,1140
+IRQ,Iraq,2025-04,1251
+IRQ,Iraq,2025-05,1658
 IRQ,Iraq,2025-06,1514
 IRQ,Iraq,2025-07,1808
+IRQ,Iraq,2025-08,1568
+IRQ,Iraq,2025-09,1312
+IRQ,Iraq,2025-10,1204
+IRQ,Iraq,2025-11,1186
+IRQ,Iraq,2025-12,1470
+IRQ,Iraq,2026-01,946
+IRQ,Iraq,2026-02,904
+IRQ,Iraq,2026-03,792
+IRQ,Iraq,2026-04,998
+IRQ,Iraq,2026-05,1251
 IRQ,Iraq,2026-06,1672
 IRQ,Iraq,2026-07,1601
+IRQ,Iraq,2026-08,1357
+IRL,Ireland,2025-01,31076
+IRL,Ireland,2025-02,35184
+IRL,Ireland,2025-03,38852
+IRL,Ireland,2025-04,50009
+IRL,Ireland,2025-05,39683
 IRL,Ireland,2025-06,41670
 IRL,Ireland,2025-07,41814
+IRL,Ireland,2025-08,36118
+IRL,Ireland,2025-09,39742
+IRL,Ireland,2025-10,57469
+IRL,Ireland,2025-11,39626
+IRL,Ireland,2025-12,39389
+IRL,Ireland,2026-01,29285
+IRL,Ireland,2026-02,31746
+IRL,Ireland,2026-03,46459
+IRL,Ireland,2026-04,39775
+IRL,Ireland,2026-05,34898
 IRL,Ireland,2026-06,37479
 IRL,Ireland,2026-07,36328
+IRL,Ireland,2026-08,30276
+IRL,Ireland,2026-09,34781
+ISR,Israel,2025-01,25464
+ISR,Israel,2025-02,27777
+ISR,Israel,2025-03,33227
+ISR,Israel,2025-04,46878
+ISR,Israel,2025-05,37118
 ISR,Israel,2025-06,24015
 ISR,Israel,2025-07,49507
+ISR,Israel,2025-08,48071
+ISR,Israel,2025-09,61128
+ISR,Israel,2025-10,50067
+ISR,Israel,2025-11,40921
+ISR,Israel,2025-12,38132
+ISR,Israel,2026-01,29914
+ISR,Israel,2026-02,29155
+ISR,Israel,2026-03,16290
+ISR,Israel,2026-04,26954
+ISR,Israel,2026-05,38388
 ISR,Israel,2026-06,45989
 ISR,Israel,2026-07,57540
+ISR,Israel,2026-08,50560
+ISR,Israel,2026-09,61072
+ITA,Italy,2025-01,69462
+ITA,Italy,2025-02,58337
+ITA,Italy,2025-03,80277
+ITA,Italy,2025-04,131575
+ITA,Italy,2025-05,80197
 ITA,Italy,2025-06,82830
 ITA,Italy,2025-07,110485
+ITA,Italy,2025-08,199824
+ITA,Italy,2025-09,82301
+ITA,Italy,2025-10,88295
+ITA,Italy,2025-11,81252
+ITA,Italy,2025-12,118042
+ITA,Italy,2026-01,70468
+ITA,Italy,2026-02,59276
+ITA,Italy,2026-03,78685
+ITA,Italy,2026-04,92672
+ITA,Italy,2026-05,75630
 ITA,Italy,2026-06,67314
 ITA,Italy,2026-07,94711
+ITA,Italy,2026-08,173621
+ITA,Italy,2026-09,73747
+JAM,Jamaica,2025-01,15137
+JAM,Jamaica,2025-02,12958
+JAM,Jamaica,2025-03,15448
+JAM,Jamaica,2025-04,21704
+JAM,Jamaica,2025-05,22448
 JAM,Jamaica,2025-06,22188
 JAM,Jamaica,2025-07,45248
+JAM,Jamaica,2025-08,33920
+JAM,Jamaica,2025-09,15614
+JAM,Jamaica,2025-10,17412
+JAM,Jamaica,2025-11,20321
+JAM,Jamaica,2025-12,32229
+JAM,Jamaica,2026-01,12272
+JAM,Jamaica,2026-02,12313
+JAM,Jamaica,2026-03,13801
+JAM,Jamaica,2026-04,17574
+JAM,Jamaica,2026-05,19515
 JAM,Jamaica,2026-06,18806
 JAM,Jamaica,2026-07,35174
+JAM,Jamaica,2026-08,25885
+JAM,Jamaica,2026-09,13785
+JPN,Japan,2025-01,134109
+JPN,Japan,2025-02,152344
+JPN,Japan,2025-03,164846
+JPN,Japan,2025-04,124363
+JPN,Japan,2025-05,138389
 JPN,Japan,2025-06,141791
 JPN,Japan,2025-07,172329
+JPN,Japan,2025-08,244402
+JPN,Japan,2025-09,194092
+JPN,Japan,2025-10,162363
+JPN,Japan,2025-11,157643
+JPN,Japan,2025-12,180627
+JPN,Japan,2026-01,143699
+JPN,Japan,2026-02,160409
+JPN,Japan,2026-03,175226
+JPN,Japan,2026-04,131224
+JPN,Japan,2026-05,142127
 JPN,Japan,2026-06,149200
 JPN,Japan,2026-07,166902
+JPN,Japan,2026-08,226912
+JPN,Japan,2026-09,196024
+JOR,Jordan,2025-01,2497
+JOR,Jordan,2025-02,1785
+JOR,Jordan,2025-03,1744
+JOR,Jordan,2025-04,2321
+JOR,Jordan,2025-05,3097
 JOR,Jordan,2025-06,3226
 JOR,Jordan,2025-07,3176
+JOR,Jordan,2025-08,3053
+JOR,Jordan,2025-09,2776
+JOR,Jordan,2025-10,2334
+JOR,Jordan,2025-11,2031
+JOR,Jordan,2025-12,2680
+JOR,Jordan,2026-01,2284
+JOR,Jordan,2026-02,1162
+JOR,Jordan,2026-03,1359
+JOR,Jordan,2026-04,1430
+JOR,Jordan,2026-05,2687
 JOR,Jordan,2026-06,3703
 JOR,Jordan,2026-07,2959
+JOR,Jordan,2026-08,2790
+JOR,Jordan,2026-09,2590
+KHM,Kampuchea,2025-01,705
+KHM,Kampuchea,2025-02,495
+KHM,Kampuchea,2025-03,614
+KHM,Kampuchea,2025-04,1035
+KHM,Kampuchea,2025-05,1255
 KHM,Kampuchea,2025-06,1118
 KHM,Kampuchea,2025-07,1070
+KHM,Kampuchea,2025-08,899
+KHM,Kampuchea,2025-09,583
+KHM,Kampuchea,2025-10,394
+KHM,Kampuchea,2025-11,344
+KHM,Kampuchea,2025-12,676
+KHM,Kampuchea,2026-01,390
+KHM,Kampuchea,2026-02,277
+KHM,Kampuchea,2026-03,290
+KHM,Kampuchea,2026-04,453
+KHM,Kampuchea,2026-05,488
 KHM,Kampuchea,2026-06,478
 KHM,Kampuchea,2026-07,568
+KHM,Kampuchea,2026-08,737
+KAZ,Kazakhstan,2025-01,3492
+KAZ,Kazakhstan,2025-02,1674
+KAZ,Kazakhstan,2025-03,2871
+KAZ,Kazakhstan,2025-04,2556
+KAZ,Kazakhstan,2025-05,3152
 KAZ,Kazakhstan,2025-06,3970
 KAZ,Kazakhstan,2025-07,4657
+KAZ,Kazakhstan,2025-08,4741
+KAZ,Kazakhstan,2025-09,2514
+KAZ,Kazakhstan,2025-10,2469
+KAZ,Kazakhstan,2025-11,2092
+KAZ,Kazakhstan,2025-12,3292
+KAZ,Kazakhstan,2026-01,3230
+KAZ,Kazakhstan,2026-02,1571
+KAZ,Kazakhstan,2026-03,2320
+KAZ,Kazakhstan,2026-04,2286
+KAZ,Kazakhstan,2026-05,3025
 KAZ,Kazakhstan,2026-06,4454
 KAZ,Kazakhstan,2026-07,4442
+KAZ,Kazakhstan,2026-08,4403
+KEN,Kenya,2025-01,2373
+KEN,Kenya,2025-02,1124
+KEN,Kenya,2025-03,1912
+KEN,Kenya,2025-04,2094
+KEN,Kenya,2025-05,3079
 KEN,Kenya,2025-06,2539
 KEN,Kenya,2025-07,3006
+KEN,Kenya,2025-08,3537
+KEN,Kenya,2025-09,2373
+KEN,Kenya,2025-10,2101
+KEN,Kenya,2025-11,2642
+KEN,Kenya,2025-12,2640
+KEN,Kenya,2026-01,2227
+KEN,Kenya,2026-02,1089
+KEN,Kenya,2026-03,1516
+KEN,Kenya,2026-04,1885
+KEN,Kenya,2026-05,2886
 KEN,Kenya,2026-06,2513
 KEN,Kenya,2026-07,2988
+KEN,Kenya,2026-08,3564
+KEN,Kenya,2026-09,2738
+KIR,Kiribati,2025-01,82
+KIR,Kiribati,2025-02,6
+KIR,Kiribati,2025-03,11
+KIR,Kiribati,2025-04,10
+KIR,Kiribati,2025-05,7
 KIR,Kiribati,2025-06,8
 KIR,Kiribati,2025-07,1
+KIR,Kiribati,2025-08,11
+KIR,Kiribati,2025-09,16
+KIR,Kiribati,2025-10,12
+KIR,Kiribati,2025-11,4
+KIR,Kiribati,2025-12,12
+KIR,Kiribati,2026-01,27
+KIR,Kiribati,2026-02,4
+KIR,Kiribati,2026-03,9
+KIR,Kiribati,2026-04,16
+KIR,Kiribati,2026-05,11
 KIR,Kiribati,2026-06,110
 KIR,Kiribati,2026-07,20
+KIR,Kiribati,2026-08,6
+XKX,Kosovo,2025-01,0
+XKX,Kosovo,2025-02,0
+XKX,Kosovo,2025-03,0
+XKX,Kosovo,2025-04,0
+XKX,Kosovo,2025-05,0
 XKX,Kosovo,2025-06,0
 XKX,Kosovo,2025-07,0
+XKX,Kosovo,2025-08,0
+XKX,Kosovo,2025-09,0
+XKX,Kosovo,2025-10,0
+XKX,Kosovo,2025-11,0
+XKX,Kosovo,2025-12,0
+XKX,Kosovo,2026-01,0
+XKX,Kosovo,2026-02,0
+XKX,Kosovo,2026-03,0
+XKX,Kosovo,2026-04,0
+XKX,Kosovo,2026-05,0
 XKX,Kosovo,2026-06,0
 XKX,Kosovo,2026-07,0
+XKX,Kosovo,2026-08,0
+KWT,Kuwait,2025-01,4709
+KWT,Kuwait,2025-02,1305
+KWT,Kuwait,2025-03,1890
+KWT,Kuwait,2025-04,1612
+KWT,Kuwait,2025-05,2716
 KWT,Kuwait,2025-06,3017
 KWT,Kuwait,2025-07,3363
+KWT,Kuwait,2025-08,5249
+KWT,Kuwait,2025-09,1625
+KWT,Kuwait,2025-10,1529
+KWT,Kuwait,2025-11,1410
+KWT,Kuwait,2025-12,2006
+KWT,Kuwait,2026-01,3834
+KWT,Kuwait,2026-02,743
+KWT,Kuwait,2026-03,557
+KWT,Kuwait,2026-04,450
+KWT,Kuwait,2026-05,1055
 KWT,Kuwait,2026-06,1271
 KWT,Kuwait,2026-07,1568
+KWT,Kuwait,2026-08,3016
+KWT,Kuwait,2026-09,1204
+KGZ,Kyrgyzstan,2025-01,963
+KGZ,Kyrgyzstan,2025-02,551
+KGZ,Kyrgyzstan,2025-03,847
+KGZ,Kyrgyzstan,2025-04,950
+KGZ,Kyrgyzstan,2025-05,1016
 KGZ,Kyrgyzstan,2025-06,1269
 KGZ,Kyrgyzstan,2025-07,1424
+KGZ,Kyrgyzstan,2025-08,1097
+KGZ,Kyrgyzstan,2025-09,999
+KGZ,Kyrgyzstan,2025-10,710
+KGZ,Kyrgyzstan,2025-11,573
+KGZ,Kyrgyzstan,2025-12,953
+KGZ,Kyrgyzstan,2026-01,638
+KGZ,Kyrgyzstan,2026-02,405
+KGZ,Kyrgyzstan,2026-03,443
+KGZ,Kyrgyzstan,2026-04,563
+KGZ,Kyrgyzstan,2026-05,727
 KGZ,Kyrgyzstan,2026-06,1003
 KGZ,Kyrgyzstan,2026-07,824
+KGZ,Kyrgyzstan,2026-08,838
+LAO,Laos,2025-01,37
+LAO,Laos,2025-02,23
+LAO,Laos,2025-03,34
+LAO,Laos,2025-04,37
+LAO,Laos,2025-05,39
 LAO,Laos,2025-06,48
 LAO,Laos,2025-07,37
+LAO,Laos,2025-08,30
+LAO,Laos,2025-09,16
+LAO,Laos,2025-10,19
+LAO,Laos,2025-11,12
+LAO,Laos,2025-12,18
+LAO,Laos,2026-01,16
+LAO,Laos,2026-02,7
+LAO,Laos,2026-03,13
+LAO,Laos,2026-04,13
+LAO,Laos,2026-05,12
 LAO,Laos,2026-06,26
 LAO,Laos,2026-07,25
+LAO,Laos,2026-08,33
+LVA,Latvia,2025-01,1851
+LVA,Latvia,2025-02,1435
+LVA,Latvia,2025-03,2160
+LVA,Latvia,2025-04,2083
+LVA,Latvia,2025-05,1695
 LVA,Latvia,2025-06,1619
 LVA,Latvia,2025-07,1574
+LVA,Latvia,2025-08,2001
+LVA,Latvia,2025-09,1792
+LVA,Latvia,2025-10,2251
+LVA,Latvia,2025-11,1617
+LVA,Latvia,2025-12,2179
+LVA,Latvia,2026-01,1759
+LVA,Latvia,2026-02,1405
+LVA,Latvia,2026-03,2234
+LVA,Latvia,2026-04,1774
+LVA,Latvia,2026-05,1672
 LVA,Latvia,2026-06,2128
 LVA,Latvia,2026-07,1776
+LVA,Latvia,2026-08,1970
+LVA,Latvia,2026-09,1889
+LBN,Lebanon,2025-01,1881
+LBN,Lebanon,2025-02,1385
+LBN,Lebanon,2025-03,1849
+LBN,Lebanon,2025-04,2060
+LBN,Lebanon,2025-05,2384
 LBN,Lebanon,2025-06,2155
 LBN,Lebanon,2025-07,2058
+LBN,Lebanon,2025-08,2222
+LBN,Lebanon,2025-09,1886
+LBN,Lebanon,2025-10,2061
+LBN,Lebanon,2025-11,1951
+LBN,Lebanon,2025-12,2567
+LBN,Lebanon,2026-01,1891
+LBN,Lebanon,2026-02,1386
+LBN,Lebanon,2026-03,1600
+LBN,Lebanon,2026-04,1507
+LBN,Lebanon,2026-05,2314
 LBN,Lebanon,2026-06,2058
 LBN,Lebanon,2026-07,2291
+LBN,Lebanon,2026-08,2049
+LBN,Lebanon,2026-09,1824
+LSO,Lesotho,2025-01,22
+LSO,Lesotho,2025-02,14
+LSO,Lesotho,2025-03,19
+LSO,Lesotho,2025-04,24
+LSO,Lesotho,2025-05,30
 LSO,Lesotho,2025-06,36
 LSO,Lesotho,2025-07,35
+LSO,Lesotho,2025-08,32
+LSO,Lesotho,2025-09,14
+LSO,Lesotho,2025-10,13
+LSO,Lesotho,2025-11,20
+LSO,Lesotho,2025-12,20
+LSO,Lesotho,2026-01,28
+LSO,Lesotho,2026-02,6
+LSO,Lesotho,2026-03,13
+LSO,Lesotho,2026-04,16
+LSO,Lesotho,2026-05,23
 LSO,Lesotho,2026-06,19
 LSO,Lesotho,2026-07,20
+LSO,Lesotho,2026-08,37
+LBR,Liberia,2025-01,97
+LBR,Liberia,2025-02,64
+LBR,Liberia,2025-03,89
+LBR,Liberia,2025-04,129
+LBR,Liberia,2025-05,173
 LBR,Liberia,2025-06,134
 LBR,Liberia,2025-07,175
+LBR,Liberia,2025-08,192
+LBR,Liberia,2025-09,138
+LBR,Liberia,2025-10,83
+LBR,Liberia,2025-11,67
+LBR,Liberia,2025-12,99
+LBR,Liberia,2026-01,68
+LBR,Liberia,2026-02,65
+LBR,Liberia,2026-03,63
+LBR,Liberia,2026-04,70
+LBR,Liberia,2026-05,77
 LBR,Liberia,2026-06,104
 LBR,Liberia,2026-07,90
+LBR,Liberia,2026-08,97
+LBY,Libya,2025-01,195
+LBY,Libya,2025-02,159
+LBY,Libya,2025-03,171
+LBY,Libya,2025-04,342
+LBY,Libya,2025-05,222
 LBY,Libya,2025-06,148
 LBY,Libya,2025-07,140
+LBY,Libya,2025-08,96
+LBY,Libya,2025-09,112
+LBY,Libya,2025-10,91
+LBY,Libya,2025-11,67
+LBY,Libya,2025-12,80
+LBY,Libya,2026-01,39
+LBY,Libya,2026-02,27
+LBY,Libya,2026-03,54
+LBY,Libya,2026-04,31
+LBY,Libya,2026-05,23
 LBY,Libya,2026-06,43
 LBY,Libya,2026-07,32
+LBY,Libya,2026-08,22
+LIE,Liechtenstein,2025-01,87
+LIE,Liechtenstein,2025-02,68
+LIE,Liechtenstein,2025-03,113
+LIE,Liechtenstein,2025-04,232
+LIE,Liechtenstein,2025-05,139
 LIE,Liechtenstein,2025-06,107
 LIE,Liechtenstein,2025-07,343
+LIE,Liechtenstein,2025-08,136
+LIE,Liechtenstein,2025-09,167
+LIE,Liechtenstein,2025-10,133
+LIE,Liechtenstein,2025-11,98
+LIE,Liechtenstein,2025-12,198
+LIE,Liechtenstein,2026-01,74
+LIE,Liechtenstein,2026-02,82
+LIE,Liechtenstein,2026-03,111
+LIE,Liechtenstein,2026-04,215
+LIE,Liechtenstein,2026-05,149
 LIE,Liechtenstein,2026-06,104
 LIE,Liechtenstein,2026-07,290
+LIE,Liechtenstein,2026-08,118
+LTU,Lithuania,2025-01,3044
+LTU,Lithuania,2025-02,3005
+LTU,Lithuania,2025-03,3369
+LTU,Lithuania,2025-04,3830
+LTU,Lithuania,2025-05,3344
 LTU,Lithuania,2025-06,3815
 LTU,Lithuania,2025-07,3285
+LTU,Lithuania,2025-08,3307
+LTU,Lithuania,2025-09,3206
+LTU,Lithuania,2025-10,3704
+LTU,Lithuania,2025-11,2921
+LTU,Lithuania,2025-12,3413
+LTU,Lithuania,2026-01,2783
+LTU,Lithuania,2026-02,2865
+LTU,Lithuania,2026-03,3473
+LTU,Lithuania,2026-04,3522
+LTU,Lithuania,2026-05,3022
 LTU,Lithuania,2026-06,3332
 LTU,Lithuania,2026-07,3741
+LTU,Lithuania,2026-08,3318
+LTU,Lithuania,2026-09,3159
+LUX,Luxembourg,2025-01,968
+LUX,Luxembourg,2025-02,1196
+LUX,Luxembourg,2025-03,1248
+LUX,Luxembourg,2025-04,3084
+LUX,Luxembourg,2025-05,1782
 LUX,Luxembourg,2025-06,1049
 LUX,Luxembourg,2025-07,1941
+LUX,Luxembourg,2025-08,2840
+LUX,Luxembourg,2025-09,1328
+LUX,Luxembourg,2025-10,1673
+LUX,Luxembourg,2025-11,1480
+LUX,Luxembourg,2025-12,1654
+LUX,Luxembourg,2026-01,873
+LUX,Luxembourg,2026-02,1101
+LUX,Luxembourg,2026-03,1864
+LUX,Luxembourg,2026-04,1536
+LUX,Luxembourg,2026-05,1665
 LUX,Luxembourg,2026-06,1151
 LUX,Luxembourg,2026-07,1909
+LUX,Luxembourg,2026-08,2343
+LUX,Luxembourg,2026-09,1456
+MAC,Macao SAR,2025-01,297
+MAC,Macao SAR,2025-02,183
+MAC,Macao SAR,2025-03,242
+MAC,Macao SAR,2025-04,250
+MAC,Macao SAR,2025-05,410
 MAC,Macao SAR,2025-06,295
 MAC,Macao SAR,2025-07,413
+MAC,Macao SAR,2025-08,362
+MAC,Macao SAR,2025-09,228
+MAC,Macao SAR,2025-10,259
+MAC,Macao SAR,2025-11,195
+MAC,Macao SAR,2025-12,275
+MAC,Macao SAR,2026-01,199
+MAC,Macao SAR,2026-02,212
+MAC,Macao SAR,2026-03,230
+MAC,Macao SAR,2026-04,282
+MAC,Macao SAR,2026-05,360
 MAC,Macao SAR,2026-06,343
 MAC,Macao SAR,2026-07,383
+MAC,Macao SAR,2026-08,357
+MKD,Macedonia,2025-01,808
+MKD,Macedonia,2025-02,557
+MKD,Macedonia,2025-03,820
+MKD,Macedonia,2025-04,896
+MKD,Macedonia,2025-05,950
 MKD,Macedonia,2025-06,1032
 MKD,Macedonia,2025-07,800
+MKD,Macedonia,2025-08,837
+MKD,Macedonia,2025-09,780
+MKD,Macedonia,2025-10,839
+MKD,Macedonia,2025-11,808
+MKD,Macedonia,2025-12,1154
+MKD,Macedonia,2026-01,743
+MKD,Macedonia,2026-02,499
+MKD,Macedonia,2026-03,739
+MKD,Macedonia,2026-04,859
+MKD,Macedonia,2026-05,842
 MKD,Macedonia,2026-06,900
 MKD,Macedonia,2026-07,776
+MKD,Macedonia,2026-08,684
+MDG,Madagascar,2025-01,152
+MDG,Madagascar,2025-02,84
+MDG,Madagascar,2025-03,112
+MDG,Madagascar,2025-04,163
+MDG,Madagascar,2025-05,159
 MDG,Madagascar,2025-06,100
 MDG,Madagascar,2025-07,239
+MDG,Madagascar,2025-08,214
+MDG,Madagascar,2025-09,121
+MDG,Madagascar,2025-10,92
+MDG,Madagascar,2025-11,77
+MDG,Madagascar,2025-12,104
+MDG,Madagascar,2026-01,106
+MDG,Madagascar,2026-02,51
+MDG,Madagascar,2026-03,81
+MDG,Madagascar,2026-04,70
+MDG,Madagascar,2026-05,129
 MDG,Madagascar,2026-06,123
 MDG,Madagascar,2026-07,148
+MDG,Madagascar,2026-08,157
+MWI,Malawi,2025-01,224
+MWI,Malawi,2025-02,107
+MWI,Malawi,2025-03,184
+MWI,Malawi,2025-04,153
+MWI,Malawi,2025-05,159
 MWI,Malawi,2025-06,187
 MWI,Malawi,2025-07,207
+MWI,Malawi,2025-08,242
+MWI,Malawi,2025-09,111
+MWI,Malawi,2025-10,99
+MWI,Malawi,2025-11,74
+MWI,Malawi,2025-12,125
+MWI,Malawi,2026-01,59
+MWI,Malawi,2026-02,28
+MWI,Malawi,2026-03,34
+MWI,Malawi,2026-04,34
+MWI,Malawi,2026-05,34
 MWI,Malawi,2026-06,39
 MWI,Malawi,2026-07,39
+MWI,Malawi,2026-08,67
+MYS,Malaysia,2025-01,5104
+MYS,Malaysia,2025-02,4106
+MYS,Malaysia,2025-03,4823
+MYS,Malaysia,2025-04,5558
+MYS,Malaysia,2025-05,8028
 MYS,Malaysia,2025-06,5273
 MYS,Malaysia,2025-07,4401
+MYS,Malaysia,2025-08,5840
+MYS,Malaysia,2025-09,5788
+MYS,Malaysia,2025-10,5546
+MYS,Malaysia,2025-11,4437
+MYS,Malaysia,2025-12,5263
+MYS,Malaysia,2026-01,4783
+MYS,Malaysia,2026-02,3022
+MYS,Malaysia,2026-03,4243
+MYS,Malaysia,2026-04,4228
+MYS,Malaysia,2026-05,6318
 MYS,Malaysia,2026-06,5520
 MYS,Malaysia,2026-07,4553
+MYS,Malaysia,2026-08,5081
+MYS,Malaysia,2026-09,5222
+MDV,Maldives,2025-01,32
+MDV,Maldives,2025-02,14
+MDV,Maldives,2025-03,21
+MDV,Maldives,2025-04,27
+MDV,Maldives,2025-05,37
 MDV,Maldives,2025-06,24
 MDV,Maldives,2025-07,27
+MDV,Maldives,2025-08,37
+MDV,Maldives,2025-09,30
+MDV,Maldives,2025-10,27
+MDV,Maldives,2025-11,43
+MDV,Maldives,2025-12,34
+MDV,Maldives,2026-01,35
+MDV,Maldives,2026-02,30
+MDV,Maldives,2026-03,20
+MDV,Maldives,2026-04,15
+MDV,Maldives,2026-05,34
 MDV,Maldives,2026-06,27
 MDV,Maldives,2026-07,36
+MDV,Maldives,2026-08,35
+MLI,Mali,2025-01,227
+MLI,Mali,2025-02,141
+MLI,Mali,2025-03,237
+MLI,Mali,2025-04,298
+MLI,Mali,2025-05,277
 MLI,Mali,2025-06,257
 MLI,Mali,2025-07,473
+MLI,Mali,2025-08,432
+MLI,Mali,2025-09,322
+MLI,Mali,2025-10,250
+MLI,Mali,2025-11,212
+MLI,Mali,2025-12,304
+MLI,Mali,2026-01,81
+MLI,Mali,2026-02,80
+MLI,Mali,2026-03,122
+MLI,Mali,2026-04,136
+MLI,Mali,2026-05,184
 MLI,Mali,2026-06,221
 MLI,Mali,2026-07,326
+MLI,Mali,2026-08,328
+MLT,Malta,2025-01,633
+MLT,Malta,2025-02,420
+MLT,Malta,2025-03,724
+MLT,Malta,2025-04,989
+MLT,Malta,2025-05,781
 MLT,Malta,2025-06,729
 MLT,Malta,2025-07,1106
+MLT,Malta,2025-08,1301
+MLT,Malta,2025-09,1144
+MLT,Malta,2025-10,707
+MLT,Malta,2025-11,637
+MLT,Malta,2025-12,1188
+MLT,Malta,2026-01,727
+MLT,Malta,2026-02,454
+MLT,Malta,2026-03,953
+MLT,Malta,2026-04,625
+MLT,Malta,2026-05,651
 MLT,Malta,2026-06,816
 MLT,Malta,2026-07,1207
+MLT,Malta,2026-08,1224
+MHL,Marshall Islands,2025-01,13
+MHL,Marshall Islands,2025-02,10
+MHL,Marshall Islands,2025-03,13
+MHL,Marshall Islands,2025-04,18
+MHL,Marshall Islands,2025-05,15
 MHL,Marshall Islands,2025-06,9
 MHL,Marshall Islands,2025-07,14
+MHL,Marshall Islands,2025-08,22
+MHL,Marshall Islands,2025-09,14
+MHL,Marshall Islands,2025-10,12
+MHL,Marshall Islands,2025-11,18
+MHL,Marshall Islands,2025-12,15
+MHL,Marshall Islands,2026-01,10
+MHL,Marshall Islands,2026-02,8
+MHL,Marshall Islands,2026-03,10
+MHL,Marshall Islands,2026-04,17
+MHL,Marshall Islands,2026-05,20
 MHL,Marshall Islands,2026-06,20
 MHL,Marshall Islands,2026-07,13
+MHL,Marshall Islands,2026-08,24
+MTQ,Martinique,2025-01,180
+MTQ,Martinique,2025-02,301
+MTQ,Martinique,2025-03,205
+MTQ,Martinique,2025-04,395
+MTQ,Martinique,2025-05,322
 MTQ,Martinique,2025-06,201
 MTQ,Martinique,2025-07,759
+MTQ,Martinique,2025-08,803
+MTQ,Martinique,2025-09,189
+MTQ,Martinique,2025-10,517
+MTQ,Martinique,2025-11,413
+MTQ,Martinique,2025-12,423
+MTQ,Martinique,2026-01,183
+MTQ,Martinique,2026-02,338
+MTQ,Martinique,2026-03,215
+MTQ,Martinique,2026-04,349
+MTQ,Martinique,2026-05,277
 MTQ,Martinique,2026-06,229
 MTQ,Martinique,2026-07,471
+MTQ,Martinique,2026-08,541
+MRT,Mauritania,2025-01,53
+MRT,Mauritania,2025-02,60
+MRT,Mauritania,2025-03,56
+MRT,Mauritania,2025-04,54
+MRT,Mauritania,2025-05,65
 MRT,Mauritania,2025-06,75
 MRT,Mauritania,2025-07,72
+MRT,Mauritania,2025-08,61
+MRT,Mauritania,2025-09,69
+MRT,Mauritania,2025-10,55
+MRT,Mauritania,2025-11,62
+MRT,Mauritania,2025-12,49
+MRT,Mauritania,2026-01,21
+MRT,Mauritania,2026-02,24
+MRT,Mauritania,2026-03,23
+MRT,Mauritania,2026-04,25
+MRT,Mauritania,2026-05,16
 MRT,Mauritania,2026-06,34
 MRT,Mauritania,2026-07,22
+MRT,Mauritania,2026-08,24
+MUS,Mauritius,2025-01,285
+MUS,Mauritius,2025-02,224
+MUS,Mauritius,2025-03,281
+MUS,Mauritius,2025-04,330
+MUS,Mauritius,2025-05,355
 MUS,Mauritius,2025-06,406
 MUS,Mauritius,2025-07,494
+MUS,Mauritius,2025-08,493
+MUS,Mauritius,2025-09,314
+MUS,Mauritius,2025-10,394
+MUS,Mauritius,2025-11,343
+MUS,Mauritius,2025-12,398
+MUS,Mauritius,2026-01,254
+MUS,Mauritius,2026-02,160
+MUS,Mauritius,2026-03,179
+MUS,Mauritius,2026-04,271
+MUS,Mauritius,2026-05,324
 MUS,Mauritius,2026-06,367
 MUS,Mauritius,2026-07,456
+MUS,Mauritius,2026-08,387
+MYT,Mayotte,2025-01,5
+MYT,Mayotte,2025-02,8
+MYT,Mayotte,2025-03,7
+MYT,Mayotte,2025-04,12
+MYT,Mayotte,2025-05,8
 MYT,Mayotte,2025-06,11
 MYT,Mayotte,2025-07,14
+MYT,Mayotte,2025-08,10
+MYT,Mayotte,2025-09,10
+MYT,Mayotte,2025-10,14
+MYT,Mayotte,2025-11,9
+MYT,Mayotte,2025-12,26
+MYT,Mayotte,2026-01,15
+MYT,Mayotte,2026-02,12
+MYT,Mayotte,2026-03,9
+MYT,Mayotte,2026-04,9
+MYT,Mayotte,2026-05,14
 MYT,Mayotte,2026-06,16
 MYT,Mayotte,2026-07,21
+MYT,Mayotte,2026-08,13
+MEX,Mexico,2025-01,1654004
+MEX,Mexico,2025-02,1175980
+MEX,Mexico,2025-03,1296874
+MEX,Mexico,2025-04,1473868
+MEX,Mexico,2025-05,1372635
 MEX,Mexico,2025-06,1355982
 MEX,Mexico,2025-07,1570728
+MEX,Mexico,2025-08,1783057
+MEX,Mexico,2025-09,1473121
+MEX,Mexico,2025-10,1535912
+MEX,Mexico,2025-11,1647995
+MEX,Mexico,2025-12,1639874
+MEX,Mexico,2026-01,1808555
+MEX,Mexico,2026-02,1342316
+MEX,Mexico,2026-03,1527879
+MEX,Mexico,2026-04,1665114
+MEX,Mexico,2026-05,1661218
 MEX,Mexico,2026-06,1540494
 MEX,Mexico,2026-07,1696679
+FSM,Micronesia,2025-01,43
+FSM,Micronesia,2025-02,36
+FSM,Micronesia,2025-03,40
+FSM,Micronesia,2025-04,50
+FSM,Micronesia,2025-05,35
 FSM,Micronesia,2025-06,63
 FSM,Micronesia,2025-07,48
+FSM,Micronesia,2025-08,57
+FSM,Micronesia,2025-09,51
+FSM,Micronesia,2025-10,45
+FSM,Micronesia,2025-11,62
+FSM,Micronesia,2025-12,57
+FSM,Micronesia,2026-01,44
+FSM,Micronesia,2026-02,40
+FSM,Micronesia,2026-03,31
+FSM,Micronesia,2026-04,46
+FSM,Micronesia,2026-05,51
 FSM,Micronesia,2026-06,71
 FSM,Micronesia,2026-07,54
+FSM,Micronesia,2026-08,42
+MDA,Moldova,2025-01,595
+MDA,Moldova,2025-02,466
+MDA,Moldova,2025-03,608
+MDA,Moldova,2025-04,558
+MDA,Moldova,2025-05,755
 MDA,Moldova,2025-06,884
 MDA,Moldova,2025-07,827
+MDA,Moldova,2025-08,812
+MDA,Moldova,2025-09,598
+MDA,Moldova,2025-10,625
+MDA,Moldova,2025-11,692
+MDA,Moldova,2025-12,884
+MDA,Moldova,2026-01,537
+MDA,Moldova,2026-02,507
+MDA,Moldova,2026-03,570
+MDA,Moldova,2026-04,585
+MDA,Moldova,2026-05,605
 MDA,Moldova,2026-06,816
 MDA,Moldova,2026-07,747
+MDA,Moldova,2026-08,662
+MCO,Monaco,2025-01,244
+MCO,Monaco,2025-02,270
+MCO,Monaco,2025-03,282
+MCO,Monaco,2025-04,367
+MCO,Monaco,2025-05,257
 MCO,Monaco,2025-06,164
 MCO,Monaco,2025-07,272
+MCO,Monaco,2025-08,356
+MCO,Monaco,2025-09,202
+MCO,Monaco,2025-10,373
+MCO,Monaco,2025-11,272
+MCO,Monaco,2025-12,338
+MCO,Monaco,2026-01,234
+MCO,Monaco,2026-02,304
+MCO,Monaco,2026-03,321
+MCO,Monaco,2026-04,350
+MCO,Monaco,2026-05,315
 MCO,Monaco,2026-06,248
 MCO,Monaco,2026-07,347
+MCO,Monaco,2026-08,429
+MNG,Mongolia,2025-01,2129
+MNG,Mongolia,2025-02,1521
+MNG,Mongolia,2025-03,1530
+MNG,Mongolia,2025-04,1304
+MNG,Mongolia,2025-05,1739
 MNG,Mongolia,2025-06,1969
 MNG,Mongolia,2025-07,1910
+MNG,Mongolia,2025-08,2220
+MNG,Mongolia,2025-09,1559
+MNG,Mongolia,2025-10,1550
+MNG,Mongolia,2025-11,1497
+MNG,Mongolia,2025-12,3252
+MNG,Mongolia,2026-01,1837
+MNG,Mongolia,2026-02,1227
+MNG,Mongolia,2026-03,1055
+MNG,Mongolia,2026-04,1124
+MNG,Mongolia,2026-05,1308
 MNG,Mongolia,2026-06,2412
 MNG,Mongolia,2026-07,1844
+MNG,Mongolia,2026-08,1897
+MNE,Montenegro,2025-01,614
+MNE,Montenegro,2025-02,346
+MNE,Montenegro,2025-03,416
+MNE,Montenegro,2025-04,589
+MNE,Montenegro,2025-05,529
 MNE,Montenegro,2025-06,487
 MNE,Montenegro,2025-07,443
+MNE,Montenegro,2025-08,448
+MNE,Montenegro,2025-09,521
+MNE,Montenegro,2025-10,497
+MNE,Montenegro,2025-11,481
+MNE,Montenegro,2025-12,915
+MNE,Montenegro,2026-01,567
+MNE,Montenegro,2026-02,288
+MNE,Montenegro,2026-03,371
+MNE,Montenegro,2026-04,436
+MNE,Montenegro,2026-05,493
 MNE,Montenegro,2026-06,434
 MNE,Montenegro,2026-07,426
+MNE,Montenegro,2026-08,480
+MSR,Montserrat,2025-01,10
+MSR,Montserrat,2025-02,11
+MSR,Montserrat,2025-03,6
+MSR,Montserrat,2025-04,32
+MSR,Montserrat,2025-05,21
 MSR,Montserrat,2025-06,20
 MSR,Montserrat,2025-07,31
+MSR,Montserrat,2025-08,38
+MSR,Montserrat,2025-09,24
+MSR,Montserrat,2025-10,15
+MSR,Montserrat,2025-11,24
+MSR,Montserrat,2025-12,25
+MSR,Montserrat,2026-01,14
+MSR,Montserrat,2026-02,11
+MSR,Montserrat,2026-03,19
+MSR,Montserrat,2026-04,24
+MSR,Montserrat,2026-05,29
 MSR,Montserrat,2026-06,18
 MSR,Montserrat,2026-07,36
+MSR,Montserrat,2026-08,44
+MAR,Morocco,2025-01,2799
+MAR,Morocco,2025-02,2241
+MAR,Morocco,2025-03,1727
+MAR,Morocco,2025-04,3043
+MAR,Morocco,2025-05,3542
 MAR,Morocco,2025-06,4700
 MAR,Morocco,2025-07,4660
+MAR,Morocco,2025-08,5827
+MAR,Morocco,2025-09,2747
+MAR,Morocco,2025-10,3137
+MAR,Morocco,2025-11,2502
+MAR,Morocco,2025-12,3434
+MAR,Morocco,2026-01,2775
+MAR,Morocco,2026-02,1939
+MAR,Morocco,2026-03,2063
+MAR,Morocco,2026-04,3288
+MAR,Morocco,2026-05,3578
 MAR,Morocco,2026-06,9581
 MAR,Morocco,2026-07,8956
+MAR,Morocco,2026-08,5880
+MAR,Morocco,2026-09,3021
+MOZ,Mozambique,2025-01,128
+MOZ,Mozambique,2025-02,59
+MOZ,Mozambique,2025-03,93
+MOZ,Mozambique,2025-04,104
+MOZ,Mozambique,2025-05,119
 MOZ,Mozambique,2025-06,185
 MOZ,Mozambique,2025-07,173
+MOZ,Mozambique,2025-08,165
+MOZ,Mozambique,2025-09,159
+MOZ,Mozambique,2025-10,119
+MOZ,Mozambique,2025-11,113
+MOZ,Mozambique,2025-12,134
+MOZ,Mozambique,2026-01,98
+MOZ,Mozambique,2026-02,59
+MOZ,Mozambique,2026-03,68
+MOZ,Mozambique,2026-04,99
+MOZ,Mozambique,2026-05,80
 MOZ,Mozambique,2026-06,80
 MOZ,Mozambique,2026-07,80
+MOZ,Mozambique,2026-08,128
+NAM,Namibia,2025-01,263
+NAM,Namibia,2025-02,127
+NAM,Namibia,2025-03,149
+NAM,Namibia,2025-04,125
+NAM,Namibia,2025-05,182
 NAM,Namibia,2025-06,204
 NAM,Namibia,2025-07,189
+NAM,Namibia,2025-08,175
+NAM,Namibia,2025-09,182
+NAM,Namibia,2025-10,147
+NAM,Namibia,2025-11,124
+NAM,Namibia,2025-12,301
+NAM,Namibia,2026-01,194
+NAM,Namibia,2026-02,164
+NAM,Namibia,2026-03,120
+NAM,Namibia,2026-04,139
+NAM,Namibia,2026-05,151
 NAM,Namibia,2026-06,161
 NAM,Namibia,2026-07,141
+NAM,Namibia,2026-08,136
+NRU,Nauru,2025-01,7
+NRU,Nauru,2025-02,19
+NRU,Nauru,2025-03,2
+NRU,Nauru,2025-04,6
+NRU,Nauru,2025-05,6
 NRU,Nauru,2025-06,8
 NRU,Nauru,2025-07,11
+NRU,Nauru,2025-08,7
+NRU,Nauru,2025-09,4
+NRU,Nauru,2025-10,11
+NRU,Nauru,2025-11,9
+NRU,Nauru,2025-12,6
+NRU,Nauru,2026-01,12
+NRU,Nauru,2026-02,9
+NRU,Nauru,2026-03,5
+NRU,Nauru,2026-04,8
+NRU,Nauru,2026-05,0
 NRU,Nauru,2026-06,4
 NRU,Nauru,2026-07,5
+NRU,Nauru,2026-08,6
+NPL,Nepal,2025-01,4051
+NPL,Nepal,2025-02,1873
+NPL,Nepal,2025-03,2480
+NPL,Nepal,2025-04,2553
+NPL,Nepal,2025-05,3873
 NPL,Nepal,2025-06,3151
 NPL,Nepal,2025-07,3846
+NPL,Nepal,2025-08,5879
+NPL,Nepal,2025-09,3485
+NPL,Nepal,2025-10,2434
+NPL,Nepal,2025-11,1824
+NPL,Nepal,2025-12,2685
+NPL,Nepal,2026-01,2672
+NPL,Nepal,2026-02,1568
+NPL,Nepal,2026-03,1322
+NPL,Nepal,2026-04,1967
+NPL,Nepal,2026-05,2894
 NPL,Nepal,2026-06,2822
 NPL,Nepal,2026-07,3057
+NPL,Nepal,2026-08,3683
+NLD,Netherlands,2025-01,32855
+NLD,Netherlands,2025-02,34353
+NLD,Netherlands,2025-03,40401
+NLD,Netherlands,2025-04,71717
+NLD,Netherlands,2025-05,52049
 NLD,Netherlands,2025-06,35452
 NLD,Netherlands,2025-07,77031
+NLD,Netherlands,2025-08,51995
+NLD,Netherlands,2025-09,42615
+NLD,Netherlands,2025-10,54743
+NLD,Netherlands,2025-11,36717
+NLD,Netherlands,2025-12,42461
+NLD,Netherlands,2026-01,29490
+NLD,Netherlands,2026-02,30810
+NLD,Netherlands,2026-03,33394
+NLD,Netherlands,2026-04,59758
+NLD,Netherlands,2026-05,40975
 NLD,Netherlands,2026-06,35768
 NLD,Netherlands,2026-07,60699
+NLD,Netherlands,2026-08,39846
+NLD,Netherlands,2026-09,37156
+ANT,Netherlands Antilles,2025-01,116
+ANT,Netherlands Antilles,2025-02,109
+ANT,Netherlands Antilles,2025-03,174
+ANT,Netherlands Antilles,2025-04,195
+ANT,Netherlands Antilles,2025-05,157
 ANT,Netherlands Antilles,2025-06,110
 ANT,Netherlands Antilles,2025-07,293
+ANT,Netherlands Antilles,2025-08,240
+ANT,Netherlands Antilles,2025-09,149
+ANT,Netherlands Antilles,2025-10,234
+ANT,Netherlands Antilles,2025-11,133
+ANT,Netherlands Antilles,2025-12,200
+ANT,Netherlands Antilles,2026-01,103
+ANT,Netherlands Antilles,2026-02,122
+ANT,Netherlands Antilles,2026-03,122
+ANT,Netherlands Antilles,2026-04,147
+ANT,Netherlands Antilles,2026-05,101
 ANT,Netherlands Antilles,2026-06,98
 ANT,Netherlands Antilles,2026-07,102
+ANT,Netherlands Antilles,2026-08,86
+ANT,Netherlands Antilles,2026-09,60
+NCL,New Caledonia,2025-01,172
+NCL,New Caledonia,2025-02,32
+NCL,New Caledonia,2025-03,32
+NCL,New Caledonia,2025-04,68
+NCL,New Caledonia,2025-05,93
 NCL,New Caledonia,2025-06,74
 NCL,New Caledonia,2025-07,51
+NCL,New Caledonia,2025-08,144
+NCL,New Caledonia,2025-09,73
+NCL,New Caledonia,2025-10,67
+NCL,New Caledonia,2025-11,39
+NCL,New Caledonia,2025-12,128
+NCL,New Caledonia,2026-01,112
+NCL,New Caledonia,2026-02,37
+NCL,New Caledonia,2026-03,54
+NCL,New Caledonia,2026-04,62
+NCL,New Caledonia,2026-05,100
 NCL,New Caledonia,2026-06,95
 NCL,New Caledonia,2026-07,54
+NCL,New Caledonia,2026-08,104
+NZL,New Zealand,2025-01,19426
+NZL,New Zealand,2025-02,15476
+NZL,New Zealand,2025-03,13303
+NZL,New Zealand,2025-04,21205
+NZL,New Zealand,2025-05,21028
 NZL,New Zealand,2025-06,22867
 NZL,New Zealand,2025-07,22836
+NZL,New Zealand,2025-08,20592
+NZL,New Zealand,2025-09,25400
+NZL,New Zealand,2025-10,17574
+NZL,New Zealand,2025-11,11771
+NZL,New Zealand,2025-12,18596
+NZL,New Zealand,2026-01,15008
+NZL,New Zealand,2026-02,8859
+NZL,New Zealand,2026-03,11463
+NZL,New Zealand,2026-04,16291
+NZL,New Zealand,2026-05,17028
 NZL,New Zealand,2026-06,17380
 NZL,New Zealand,2026-07,20274
+NZL,New Zealand,2026-08,16770
+NZL,New Zealand,2026-09,20013
+NIC,Nicaragua,2025-01,5635
+NIC,Nicaragua,2025-02,3346
+NIC,Nicaragua,2025-03,3509
+NIC,Nicaragua,2025-04,4734
+NIC,Nicaragua,2025-05,4896
 NIC,Nicaragua,2025-06,4744
 NIC,Nicaragua,2025-07,5458
+NIC,Nicaragua,2025-08,5038
+NIC,Nicaragua,2025-09,5227
+NIC,Nicaragua,2025-10,4743
+NIC,Nicaragua,2025-11,4833
+NIC,Nicaragua,2025-12,8070
+NIC,Nicaragua,2026-01,4746
+NIC,Nicaragua,2026-02,3728
+NIC,Nicaragua,2026-03,5589
+NIC,Nicaragua,2026-04,4784
+NIC,Nicaragua,2026-05,5167
 NIC,Nicaragua,2026-06,4438
 NIC,Nicaragua,2026-07,5227
+NIC,Nicaragua,2026-08,3867
+NIC,Nicaragua,2026-09,4345
+NER,Niger,2025-01,91
+NER,Niger,2025-02,51
+NER,Niger,2025-03,57
+NER,Niger,2025-04,90
+NER,Niger,2025-05,107
 NER,Niger,2025-06,109
 NER,Niger,2025-07,180
+NER,Niger,2025-08,197
+NER,Niger,2025-09,123
+NER,Niger,2025-10,76
+NER,Niger,2025-11,56
+NER,Niger,2025-12,99
+NER,Niger,2026-01,40
+NER,Niger,2026-02,37
+NER,Niger,2026-03,40
+NER,Niger,2026-04,60
+NER,Niger,2026-05,49
 NER,Niger,2026-06,48
 NER,Niger,2026-07,53
+NER,Niger,2026-08,39
+NGA,Nigeria,2025-01,7047
+NGA,Nigeria,2025-02,4539
+NGA,Nigeria,2025-03,6507
+NGA,Nigeria,2025-04,7428
+NGA,Nigeria,2025-05,11254
 NGA,Nigeria,2025-06,8780
 NGA,Nigeria,2025-07,12392
+NGA,Nigeria,2025-08,15505
+NGA,Nigeria,2025-09,9353
+NGA,Nigeria,2025-10,8336
+NGA,Nigeria,2025-11,6472
+NGA,Nigeria,2025-12,9703
+NGA,Nigeria,2026-01,3776
+NGA,Nigeria,2026-02,3404
+NGA,Nigeria,2026-03,4654
+NGA,Nigeria,2026-04,5401
+NGA,Nigeria,2026-05,7808
 NGA,Nigeria,2026-06,5968
 NGA,Nigeria,2026-07,9104
+NGA,Nigeria,2026-08,10569
+NGA,Nigeria,2026-09,6898
+NIU,Niue,2025-01,0
+NIU,Niue,2025-02,0
+NIU,Niue,2025-03,1
+NIU,Niue,2025-04,1
+NIU,Niue,2025-05,4
 NIU,Niue,2025-06,4
 NIU,Niue,2025-07,3
+NIU,Niue,2025-08,3
+NIU,Niue,2025-09,1
+NIU,Niue,2025-10,1
+NIU,Niue,2025-11,2
+NIU,Niue,2025-12,2
+NIU,Niue,2026-01,1
+NIU,Niue,2026-02,1
+NIU,Niue,2026-03,2
+NIU,Niue,2026-04,2
+NIU,Niue,2026-05,3
 NIU,Niue,2026-06,4
 NIU,Niue,2026-07,4
+NIU,Niue,2026-08,1
+PRK,North Korea,2025-01,94
+PRK,North Korea,2025-02,86
+PRK,North Korea,2025-03,77
+PRK,North Korea,2025-04,59
+PRK,North Korea,2025-05,78
 PRK,North Korea,2025-06,90
 PRK,North Korea,2025-07,61
+PRK,North Korea,2025-08,98
+PRK,North Korea,2025-09,78
+PRK,North Korea,2025-10,106
+PRK,North Korea,2025-11,59
+PRK,North Korea,2025-12,88
+PRK,North Korea,2026-01,89
+PRK,North Korea,2026-02,50
+PRK,North Korea,2026-03,58
+PRK,North Korea,2026-04,65
+PRK,North Korea,2026-05,78
 PRK,North Korea,2026-06,85
 PRK,North Korea,2026-07,68
+PRK,North Korea,2026-08,100
+NOR,Norway,2025-01,11505
+NOR,Norway,2025-02,15557
+NOR,Norway,2025-03,13458
+NOR,Norway,2025-04,16939
+NOR,Norway,2025-05,10351
 NOR,Norway,2025-06,15456
 NOR,Norway,2025-07,19117
+NOR,Norway,2025-08,9226
+NOR,Norway,2025-09,11704
+NOR,Norway,2025-10,14165
+NOR,Norway,2025-11,10663
+NOR,Norway,2025-12,11004
+NOR,Norway,2026-01,9742
+NOR,Norway,2026-02,12628
+NOR,Norway,2026-03,15073
+NOR,Norway,2026-04,10615
+NOR,Norway,2026-05,8563
 NOR,Norway,2026-06,25684
 NOR,Norway,2026-07,19692
+NOR,Norway,2026-08,8246
+NOR,Norway,2026-09,11396
+OMN,Oman,2025-01,636
+OMN,Oman,2025-02,292
+OMN,Oman,2025-03,331
+OMN,Oman,2025-04,489
+OMN,Oman,2025-05,634
 OMN,Oman,2025-06,699
 OMN,Oman,2025-07,606
+OMN,Oman,2025-08,978
+OMN,Oman,2025-09,353
+OMN,Oman,2025-10,541
+OMN,Oman,2025-11,384
+OMN,Oman,2025-12,421
+OMN,Oman,2026-01,594
+OMN,Oman,2026-02,174
+OMN,Oman,2026-03,161
+OMN,Oman,2026-04,189
+OMN,Oman,2026-05,507
 OMN,Oman,2026-06,540
 OMN,Oman,2026-07,573
+OMN,Oman,2026-08,751
+PAK,Pakistan,2025-01,9553
+PAK,Pakistan,2025-02,6909
+PAK,Pakistan,2025-03,7645
+PAK,Pakistan,2025-04,7733
+PAK,Pakistan,2025-05,10804
 PAK,Pakistan,2025-06,15182
 PAK,Pakistan,2025-07,16152
+PAK,Pakistan,2025-08,14336
+PAK,Pakistan,2025-09,10789
+PAK,Pakistan,2025-10,10278
+PAK,Pakistan,2025-11,7967
+PAK,Pakistan,2025-12,10631
+PAK,Pakistan,2026-01,8981
+PAK,Pakistan,2026-02,5317
+PAK,Pakistan,2026-03,6201
+PAK,Pakistan,2026-04,7097
+PAK,Pakistan,2026-05,11683
 PAK,Pakistan,2026-06,15715
 PAK,Pakistan,2026-07,16760
+PAK,Pakistan,2026-08,14098
+PAK,Pakistan,2026-09,10829
+PLW,Palau,2025-01,17
+PLW,Palau,2025-02,25
+PLW,Palau,2025-03,20
+PLW,Palau,2025-04,18
+PLW,Palau,2025-05,36
 PLW,Palau,2025-06,20
 PLW,Palau,2025-07,20
+PLW,Palau,2025-08,21
+PLW,Palau,2025-09,30
+PLW,Palau,2025-10,18
+PLW,Palau,2025-11,16
+PLW,Palau,2025-12,29
+PLW,Palau,2026-01,16
+PLW,Palau,2026-02,12
+PLW,Palau,2026-03,22
+PLW,Palau,2026-04,14
+PLW,Palau,2026-05,20
 PLW,Palau,2026-06,16
 PLW,Palau,2026-07,19
+PLW,Palau,2026-08,10
+PSE,Palestine,2025-01,644
+PSE,Palestine,2025-02,472
+PSE,Palestine,2025-03,441
+PSE,Palestine,2025-04,738
+PSE,Palestine,2025-05,769
 PSE,Palestine,2025-06,974
 PSE,Palestine,2025-07,1009
+PSE,Palestine,2025-08,757
+PSE,Palestine,2025-09,686
+PSE,Palestine,2025-10,470
+PSE,Palestine,2025-11,447
+PSE,Palestine,2025-12,594
+PSE,Palestine,2026-01,263
+PSE,Palestine,2026-02,159
+PSE,Palestine,2026-03,177
+PSE,Palestine,2026-04,207
+PSE,Palestine,2026-05,384
 PSE,Palestine,2026-06,503
 PSE,Palestine,2026-07,504
+PSE,Palestine,2026-08,384
+PAN,Panama,2025-01,16149
+PAN,Panama,2025-02,17602
+PAN,Panama,2025-03,13722
+PAN,Panama,2025-04,11812
+PAN,Panama,2025-05,13081
 PAN,Panama,2025-06,13316
 PAN,Panama,2025-07,13551
+PAN,Panama,2025-08,13049
+PAN,Panama,2025-09,13065
+PAN,Panama,2025-10,17946
+PAN,Panama,2025-11,19875
+PAN,Panama,2025-12,18356
+PAN,Panama,2026-01,17662
+PAN,Panama,2026-02,20924
+PAN,Panama,2026-03,11992
+PAN,Panama,2026-04,13159
+PAN,Panama,2026-05,14843
 PAN,Panama,2026-06,20155
 PAN,Panama,2026-07,13604
+PAN,Panama,2026-08,12787
+PAN,Panama,2026-09,14108
+PNG,Papua New Guinea,2025-01,31
+PNG,Papua New Guinea,2025-02,45
+PNG,Papua New Guinea,2025-03,50
+PNG,Papua New Guinea,2025-04,59
+PNG,Papua New Guinea,2025-05,89
 PNG,Papua New Guinea,2025-06,206
 PNG,Papua New Guinea,2025-07,182
+PNG,Papua New Guinea,2025-08,100
+PNG,Papua New Guinea,2025-09,62
+PNG,Papua New Guinea,2025-10,27
+PNG,Papua New Guinea,2025-11,40
+PNG,Papua New Guinea,2025-12,48
+PNG,Papua New Guinea,2026-01,59
+PNG,Papua New Guinea,2026-02,44
+PNG,Papua New Guinea,2026-03,40
+PNG,Papua New Guinea,2026-04,63
+PNG,Papua New Guinea,2026-05,27
 PNG,Papua New Guinea,2026-06,51
 PNG,Papua New Guinea,2026-07,39
+PNG,Papua New Guinea,2026-08,137
+PRY,Paraguay,2025-01,2420
+PRY,Paraguay,2025-02,1913
+PRY,Paraguay,2025-03,2154
+PRY,Paraguay,2025-04,2737
+PRY,Paraguay,2025-05,2777
 PRY,Paraguay,2025-06,2436
 PRY,Paraguay,2025-07,3144
+PRY,Paraguay,2025-08,2232
+PRY,Paraguay,2025-09,2553
+PRY,Paraguay,2025-10,2197
+PRY,Paraguay,2025-11,2195
+PRY,Paraguay,2025-12,2867
+PRY,Paraguay,2026-01,2539
+PRY,Paraguay,2026-02,1853
+PRY,Paraguay,2026-03,2611
+PRY,Paraguay,2026-04,2271
+PRY,Paraguay,2026-05,2754
 PRY,Paraguay,2026-06,7610
 PRY,Paraguay,2026-07,3657
+PRY,Paraguay,2026-08,2194
+PRY,Paraguay,2026-09,2708
+PER,Peru,2025-01,28758
+PER,Peru,2025-02,31135
+PER,Peru,2025-03,25634
+PER,Peru,2025-04,25704
+PER,Peru,2025-05,35679
 PER,Peru,2025-06,23165
 PER,Peru,2025-07,37617
+PER,Peru,2025-08,31108
+PER,Peru,2025-09,24892
+PER,Peru,2025-10,36524
+PER,Peru,2025-11,28731
+PER,Peru,2025-12,44039
+PER,Peru,2026-01,30465
+PER,Peru,2026-02,33928
+PER,Peru,2026-03,28671
+PER,Peru,2026-04,27938
+PER,Peru,2026-05,36428
 PER,Peru,2026-06,24399
 PER,Peru,2026-07,37108
+PER,Peru,2026-08,29508
+PER,Peru,2026-09,25297
+PHL,Philippines,2025-01,17957
+PHL,Philippines,2025-02,16385
+PHL,Philippines,2025-03,20971
+PHL,Philippines,2025-04,28262
+PHL,Philippines,2025-05,34008
 PHL,Philippines,2025-06,33024
 PHL,Philippines,2025-07,25547
+PHL,Philippines,2025-08,23674
+PHL,Philippines,2025-09,22965
+PHL,Philippines,2025-10,27883
+PHL,Philippines,2025-11,23875
+PHL,Philippines,2025-12,40801
+PHL,Philippines,2026-01,15908
+PHL,Philippines,2026-02,14577
+PHL,Philippines,2026-03,20455
+PHL,Philippines,2026-04,25203
+PHL,Philippines,2026-05,32773
 PHL,Philippines,2026-06,25946
 PHL,Philippines,2026-07,24402
+PHL,Philippines,2026-08,24358
+PHL,Philippines,2026-09,23855
+PCN,Pitcairn Islands,2025-01,8
+PCN,Pitcairn Islands,2025-02,11
+PCN,Pitcairn Islands,2025-03,6
+PCN,Pitcairn Islands,2025-04,4
+PCN,Pitcairn Islands,2025-05,8
 PCN,Pitcairn Islands,2025-06,15
 PCN,Pitcairn Islands,2025-07,6
+PCN,Pitcairn Islands,2025-08,21
+PCN,Pitcairn Islands,2025-09,6
+PCN,Pitcairn Islands,2025-10,9
+PCN,Pitcairn Islands,2025-11,8
+PCN,Pitcairn Islands,2025-12,6
+PCN,Pitcairn Islands,2026-01,7
+PCN,Pitcairn Islands,2026-02,3
+PCN,Pitcairn Islands,2026-03,8
+PCN,Pitcairn Islands,2026-04,11
+PCN,Pitcairn Islands,2026-05,10
 PCN,Pitcairn Islands,2026-06,8
 PCN,Pitcairn Islands,2026-07,2
+PCN,Pitcairn Islands,2026-08,12
+POL,Poland,2025-01,25921
+POL,Poland,2025-02,27535
+POL,Poland,2025-03,26405
+POL,Poland,2025-04,35701
+POL,Poland,2025-05,31709
 POL,Poland,2025-06,34912
 POL,Poland,2025-07,40035
+POL,Poland,2025-08,39969
+POL,Poland,2025-09,37308
+POL,Poland,2025-10,29648
+POL,Poland,2025-11,27287
+POL,Poland,2025-12,26747
+POL,Poland,2026-01,30671
+POL,Poland,2026-02,30181
+POL,Poland,2026-03,25535
+POL,Poland,2026-04,35067
+POL,Poland,2026-05,32443
 POL,Poland,2026-06,31304
 POL,Poland,2026-07,39267
+POL,Poland,2026-08,40009
+POL,Poland,2026-09,36451
+PRT,Portugal,2025-01,13275
+PRT,Portugal,2025-02,12288
+PRT,Portugal,2025-03,13635
+PRT,Portugal,2025-04,20750
+PRT,Portugal,2025-05,13468
 PRT,Portugal,2025-06,15089
 PRT,Portugal,2025-07,13081
+PRT,Portugal,2025-08,18097
+PRT,Portugal,2025-09,13006
+PRT,Portugal,2025-10,13618
+PRT,Portugal,2025-11,14354
+PRT,Portugal,2025-12,17733
+PRT,Portugal,2026-01,12338
+PRT,Portugal,2026-02,11645
+PRT,Portugal,2026-03,14431
+PRT,Portugal,2026-04,16330
+PRT,Portugal,2026-05,13399
 PRT,Portugal,2026-06,14087
 PRT,Portugal,2026-07,12957
+PRT,Portugal,2026-08,16615
+PRT,Portugal,2026-09,13198
+QAT,Qatar,2025-01,1699
+QAT,Qatar,2025-02,1235
+QAT,Qatar,2025-03,1571
+QAT,Qatar,2025-04,1930
+QAT,Qatar,2025-05,2133
 QAT,Qatar,2025-06,3011
 QAT,Qatar,2025-07,3884
+QAT,Qatar,2025-08,2757
+QAT,Qatar,2025-09,1755
+QAT,Qatar,2025-10,2187
+QAT,Qatar,2025-11,1519
+QAT,Qatar,2025-12,2271
+QAT,Qatar,2026-01,1355
+QAT,Qatar,2026-02,849
+QAT,Qatar,2026-03,515
+QAT,Qatar,2026-04,1027
+QAT,Qatar,2026-05,1821
 QAT,Qatar,2026-06,3759
 QAT,Qatar,2026-07,2829
+QAT,Qatar,2026-08,2239
+QAT,Qatar,2026-09,1607
+REU,Reunion,2025-01,138
+REU,Reunion,2025-02,70
+REU,Reunion,2025-03,124
+REU,Reunion,2025-04,98
+REU,Reunion,2025-05,185
 REU,Reunion,2025-06,155
 REU,Reunion,2025-07,510
+REU,Reunion,2025-08,123
+REU,Reunion,2025-09,160
+REU,Reunion,2025-10,99
+REU,Reunion,2025-11,72
+REU,Reunion,2025-12,232
+REU,Reunion,2026-01,151
+REU,Reunion,2026-02,71
+REU,Reunion,2026-03,90
+REU,Reunion,2026-04,93
+REU,Reunion,2026-05,185
 REU,Reunion,2026-06,168
 REU,Reunion,2026-07,204
+REU,Reunion,2026-08,86
+ROU,Romania,2025-01,7161
+ROU,Romania,2025-02,5729
+ROU,Romania,2025-03,6733
+ROU,Romania,2025-04,9164
+ROU,Romania,2025-05,7726
 ROU,Romania,2025-06,8608
 ROU,Romania,2025-07,9184
+ROU,Romania,2025-08,10080
+ROU,Romania,2025-09,7185
+ROU,Romania,2025-10,7831
+ROU,Romania,2025-11,6369
+ROU,Romania,2025-12,10705
+ROU,Romania,2026-01,7442
+ROU,Romania,2026-02,5959
+ROU,Romania,2026-03,6407
+ROU,Romania,2026-04,7837
+ROU,Romania,2026-05,7004
 ROU,Romania,2026-06,7129
 ROU,Romania,2026-07,8494
+ROU,Romania,2026-08,9459
+ROU,Romania,2026-09,6761
+RUS,Russia,2025-01,7209
+RUS,Russia,2025-02,4798
+RUS,Russia,2025-03,7128
+RUS,Russia,2025-04,7800
+RUS,Russia,2025-05,7781
 RUS,Russia,2025-06,8199
 RUS,Russia,2025-07,8316
+RUS,Russia,2025-08,8537
+RUS,Russia,2025-09,7118
+RUS,Russia,2025-10,8720
+RUS,Russia,2025-11,6599
+RUS,Russia,2025-12,10544
+RUS,Russia,2026-01,6892
+RUS,Russia,2026-02,4946
+RUS,Russia,2026-03,6470
+RUS,Russia,2026-04,6890
+RUS,Russia,2026-05,6801
 RUS,Russia,2026-06,7191
 RUS,Russia,2026-07,7948
+RUS,Russia,2026-08,7180
+RUS,Russia,2026-09,6266
+RWA,Rwanda,2025-01,603
+RWA,Rwanda,2025-02,224
+RWA,Rwanda,2025-03,332
+RWA,Rwanda,2025-04,389
+RWA,Rwanda,2025-05,607
 RWA,Rwanda,2025-06,358
 RWA,Rwanda,2025-07,580
+RWA,Rwanda,2025-08,763
+RWA,Rwanda,2025-09,436
+RWA,Rwanda,2025-10,334
+RWA,Rwanda,2025-11,276
+RWA,Rwanda,2025-12,419
+RWA,Rwanda,2026-01,594
+RWA,Rwanda,2026-02,212
+RWA,Rwanda,2026-03,257
+RWA,Rwanda,2026-04,385
+RWA,Rwanda,2026-05,613
 RWA,Rwanda,2026-06,425
 RWA,Rwanda,2026-07,480
+RWA,Rwanda,2026-08,1015
+BLM,Saint Barthelemy,2025-01,26
+BLM,Saint Barthelemy,2025-02,20
+BLM,Saint Barthelemy,2025-03,30
+BLM,Saint Barthelemy,2025-04,64
+BLM,Saint Barthelemy,2025-05,56
 BLM,Saint Barthelemy,2025-06,29
 BLM,Saint Barthelemy,2025-07,40
+BLM,Saint Barthelemy,2025-08,56
+BLM,Saint Barthelemy,2025-09,43
+BLM,Saint Barthelemy,2025-10,75
+BLM,Saint Barthelemy,2025-11,30
+BLM,Saint Barthelemy,2025-12,30
+BLM,Saint Barthelemy,2026-01,29
+BLM,Saint Barthelemy,2026-02,37
+BLM,Saint Barthelemy,2026-03,44
+BLM,Saint Barthelemy,2026-04,83
+BLM,Saint Barthelemy,2026-05,166
 BLM,Saint Barthelemy,2026-06,110
 BLM,Saint Barthelemy,2026-07,115
+BLM,Saint Barthelemy,2026-08,141
+SXM,Saint Maarten,2025-01,0
+SXM,Saint Maarten,2025-02,0
+SXM,Saint Maarten,2025-03,0
+SXM,Saint Maarten,2025-04,0
+SXM,Saint Maarten,2025-05,0
 SXM,Saint Maarten,2025-06,0
 SXM,Saint Maarten,2025-07,0
+SXM,Saint Maarten,2025-08,0
+SXM,Saint Maarten,2025-09,0
+SXM,Saint Maarten,2025-10,0
+SXM,Saint Maarten,2025-11,0
+SXM,Saint Maarten,2025-12,0
+SXM,Saint Maarten,2026-01,0
+SXM,Saint Maarten,2026-02,0
+SXM,Saint Maarten,2026-03,0
+SXM,Saint Maarten,2026-04,0
+SXM,Saint Maarten,2026-05,0
 SXM,Saint Maarten,2026-06,0
 SXM,Saint Maarten,2026-07,0
+SXM,Saint Maarten,2026-08,0
+MAF,Saint Martin,2025-01,223
+MAF,Saint Martin,2025-02,247
+MAF,Saint Martin,2025-03,253
+MAF,Saint Martin,2025-04,582
+MAF,Saint Martin,2025-05,441
 MAF,Saint Martin,2025-06,396
 MAF,Saint Martin,2025-07,877
+MAF,Saint Martin,2025-08,662
+MAF,Saint Martin,2025-09,314
+MAF,Saint Martin,2025-10,722
+MAF,Saint Martin,2025-11,383
+MAF,Saint Martin,2025-12,574
+MAF,Saint Martin,2026-01,242
+MAF,Saint Martin,2026-02,314
+MAF,Saint Martin,2026-03,305
+MAF,Saint Martin,2026-04,778
+MAF,Saint Martin,2026-05,668
 MAF,Saint Martin,2026-06,665
 MAF,Saint Martin,2026-07,1210
+MAF,Saint Martin,2026-08,933
+SMR,San Marino,2025-01,40
+SMR,San Marino,2025-02,31
+SMR,San Marino,2025-03,55
+SMR,San Marino,2025-04,66
+SMR,San Marino,2025-05,83
 SMR,San Marino,2025-06,52
 SMR,San Marino,2025-07,76
+SMR,San Marino,2025-08,135
+SMR,San Marino,2025-09,97
+SMR,San Marino,2025-10,48
+SMR,San Marino,2025-11,36
+SMR,San Marino,2025-12,69
+SMR,San Marino,2026-01,36
+SMR,San Marino,2026-02,27
+SMR,San Marino,2026-03,53
+SMR,San Marino,2026-04,52
+SMR,San Marino,2026-05,33
 SMR,San Marino,2026-06,52
 SMR,San Marino,2026-07,57
+SMR,San Marino,2026-08,87
+STP,Sao Tome And Principe,2025-01,1
+STP,Sao Tome And Principe,2025-02,4
+STP,Sao Tome And Principe,2025-03,5
+STP,Sao Tome And Principe,2025-04,6
+STP,Sao Tome And Principe,2025-05,6
 STP,Sao Tome And Principe,2025-06,5
 STP,Sao Tome And Principe,2025-07,11
+STP,Sao Tome And Principe,2025-08,5
+STP,Sao Tome And Principe,2025-09,2
+STP,Sao Tome And Principe,2025-10,5
+STP,Sao Tome And Principe,2025-11,7
+STP,Sao Tome And Principe,2025-12,6
+STP,Sao Tome And Principe,2026-01,6
+STP,Sao Tome And Principe,2026-02,4
+STP,Sao Tome And Principe,2026-03,7
+STP,Sao Tome And Principe,2026-04,7
+STP,Sao Tome And Principe,2026-05,2
 STP,Sao Tome And Principe,2026-06,4
 STP,Sao Tome And Principe,2026-07,8
+STP,Sao Tome And Principe,2026-08,13
+SAU,Saudi Arabia,2025-01,9275
+SAU,Saudi Arabia,2025-02,3947
+SAU,Saudi Arabia,2025-03,4229
+SAU,Saudi Arabia,2025-04,6322
+SAU,Saudi Arabia,2025-05,9133
 SAU,Saudi Arabia,2025-06,13312
 SAU,Saudi Arabia,2025-07,13489
+SAU,Saudi Arabia,2025-08,11824
+SAU,Saudi Arabia,2025-09,6310
+SAU,Saudi Arabia,2025-10,6261
+SAU,Saudi Arabia,2025-11,6449
+SAU,Saudi Arabia,2025-12,5898
+SAU,Saudi Arabia,2026-01,9213
+SAU,Saudi Arabia,2026-02,2215
+SAU,Saudi Arabia,2026-03,3762
+SAU,Saudi Arabia,2026-04,3388
+SAU,Saudi Arabia,2026-05,6228
 SAU,Saudi Arabia,2026-06,8021
 SAU,Saudi Arabia,2026-07,10272
+SAU,Saudi Arabia,2026-08,9968
+SAU,Saudi Arabia,2026-09,6063
+SEN,Senegal,2025-01,591
+SEN,Senegal,2025-02,473
+SEN,Senegal,2025-03,629
+SEN,Senegal,2025-04,700
+SEN,Senegal,2025-05,714
 SEN,Senegal,2025-06,804
 SEN,Senegal,2025-07,1207
+SEN,Senegal,2025-08,1099
+SEN,Senegal,2025-09,721
+SEN,Senegal,2025-10,725
+SEN,Senegal,2025-11,558
+SEN,Senegal,2025-12,735
+SEN,Senegal,2026-01,373
+SEN,Senegal,2026-02,306
+SEN,Senegal,2026-03,408
+SEN,Senegal,2026-04,427
+SEN,Senegal,2026-05,456
 SEN,Senegal,2026-06,1133
 SEN,Senegal,2026-07,782
+SEN,Senegal,2026-08,643
+SEN,Senegal,2026-09,563
+SRB,Serbia,2025-01,2911
+SRB,Serbia,2025-02,2111
+SRB,Serbia,2025-03,2591
+SRB,Serbia,2025-04,3181
+SRB,Serbia,2025-05,3010
 SRB,Serbia,2025-06,2887
 SRB,Serbia,2025-07,2867
+SRB,Serbia,2025-08,3365
+SRB,Serbia,2025-09,2702
+SRB,Serbia,2025-10,3119
+SRB,Serbia,2025-11,2535
+SRB,Serbia,2025-12,3194
+SRB,Serbia,2026-01,3089
+SRB,Serbia,2026-02,2204
+SRB,Serbia,2026-03,2502
+SRB,Serbia,2026-04,3221
+SRB,Serbia,2026-05,2739
 SRB,Serbia,2026-06,2876
 SRB,Serbia,2026-07,3172
+SRB,Serbia,2026-08,3324
+SYC,Seychelles,2025-01,36
+SYC,Seychelles,2025-02,12
+SYC,Seychelles,2025-03,27
+SYC,Seychelles,2025-04,26
+SYC,Seychelles,2025-05,31
 SYC,Seychelles,2025-06,27
 SYC,Seychelles,2025-07,42
+SYC,Seychelles,2025-08,31
+SYC,Seychelles,2025-09,34
+SYC,Seychelles,2025-10,25
+SYC,Seychelles,2025-11,21
+SYC,Seychelles,2025-12,40
+SYC,Seychelles,2026-01,18
+SYC,Seychelles,2026-02,18
+SYC,Seychelles,2026-03,19
+SYC,Seychelles,2026-04,19
+SYC,Seychelles,2026-05,33
 SYC,Seychelles,2026-06,27
 SYC,Seychelles,2026-07,31
+SYC,Seychelles,2026-08,23
+SLE,Sierra Leone,2025-01,191
+SLE,Sierra Leone,2025-02,151
+SLE,Sierra Leone,2025-03,185
+SLE,Sierra Leone,2025-04,242
+SLE,Sierra Leone,2025-05,249
 SLE,Sierra Leone,2025-06,298
 SLE,Sierra Leone,2025-07,511
+SLE,Sierra Leone,2025-08,439
+SLE,Sierra Leone,2025-09,308
+SLE,Sierra Leone,2025-10,180
+SLE,Sierra Leone,2025-11,138
+SLE,Sierra Leone,2025-12,216
+SLE,Sierra Leone,2026-01,42
+SLE,Sierra Leone,2026-02,50
+SLE,Sierra Leone,2026-03,68
+SLE,Sierra Leone,2026-04,86
+SLE,Sierra Leone,2026-05,101
 SLE,Sierra Leone,2026-06,123
 SLE,Sierra Leone,2026-07,212
+SLE,Sierra Leone,2026-08,203
+SGP,Singapore,2025-01,10415
+SGP,Singapore,2025-02,9110
+SGP,Singapore,2025-03,11395
+SGP,Singapore,2025-04,11841
+SGP,Singapore,2025-05,17563
 SGP,Singapore,2025-06,15650
 SGP,Singapore,2025-07,9839
+SGP,Singapore,2025-08,11685
+SGP,Singapore,2025-09,12875
+SGP,Singapore,2025-10,12760
+SGP,Singapore,2025-11,11228
+SGP,Singapore,2025-12,13573
+SGP,Singapore,2026-01,10821
+SGP,Singapore,2026-02,7721
+SGP,Singapore,2026-03,10483
+SGP,Singapore,2026-04,9900
+SGP,Singapore,2026-05,15928
 SGP,Singapore,2026-06,14078
 SGP,Singapore,2026-07,10299
+SGP,Singapore,2026-08,11412
+SGP,Singapore,2026-09,13735
+SVK,Slovakia,2025-01,3079
+SVK,Slovakia,2025-02,3299
+SVK,Slovakia,2025-03,3520
+SVK,Slovakia,2025-04,4491
+SVK,Slovakia,2025-05,4614
 SVK,Slovakia,2025-06,4248
 SVK,Slovakia,2025-07,4562
+SVK,Slovakia,2025-08,4571
+SVK,Slovakia,2025-09,3949
+SVK,Slovakia,2025-10,4185
+SVK,Slovakia,2025-11,3722
+SVK,Slovakia,2025-12,4215
+SVK,Slovakia,2026-01,3445
+SVK,Slovakia,2026-02,3636
+SVK,Slovakia,2026-03,3780
+SVK,Slovakia,2026-04,4480
+SVK,Slovakia,2026-05,3862
 SVK,Slovakia,2026-06,3304
 SVK,Slovakia,2026-07,4767
+SVK,Slovakia,2026-08,4039
+SVK,Slovakia,2026-09,3978
+SVN,Slovenia,2025-01,1795
+SVN,Slovenia,2025-02,2481
+SVN,Slovenia,2025-03,2426
+SVN,Slovenia,2025-04,3225
+SVN,Slovenia,2025-05,1813
 SVN,Slovenia,2025-06,1930
 SVN,Slovenia,2025-07,2485
+SVN,Slovenia,2025-08,2170
+SVN,Slovenia,2025-09,1831
+SVN,Slovenia,2025-10,3299
+SVN,Slovenia,2025-11,1984
+SVN,Slovenia,2025-12,2094
+SVN,Slovenia,2026-01,1901
+SVN,Slovenia,2026-02,2924
+SVN,Slovenia,2026-03,1940
+SVN,Slovenia,2026-04,3237
+SVN,Slovenia,2026-05,1561
 SVN,Slovenia,2026-06,1849
 SVN,Slovenia,2026-07,2367
+SVN,Slovenia,2026-08,1794
+SVN,Slovenia,2026-09,2123
+SLB,Solomon Islands,2025-01,19
+SLB,Solomon Islands,2025-02,10
+SLB,Solomon Islands,2025-03,6
+SLB,Solomon Islands,2025-04,10
+SLB,Solomon Islands,2025-05,26
 SLB,Solomon Islands,2025-06,29
 SLB,Solomon Islands,2025-07,33
+SLB,Solomon Islands,2025-08,25
+SLB,Solomon Islands,2025-09,5
+SLB,Solomon Islands,2025-10,5
+SLB,Solomon Islands,2025-11,9
+SLB,Solomon Islands,2025-12,11
+SLB,Solomon Islands,2026-01,16
+SLB,Solomon Islands,2026-02,8
+SLB,Solomon Islands,2026-03,7
+SLB,Solomon Islands,2026-04,16
+SLB,Solomon Islands,2026-05,19
 SLB,Solomon Islands,2026-06,7
 SLB,Solomon Islands,2026-07,17
+SLB,Solomon Islands,2026-08,14
+SOM,Somalia,2025-01,35
+SOM,Somalia,2025-02,19
+SOM,Somalia,2025-03,16
+SOM,Somalia,2025-04,21
+SOM,Somalia,2025-05,18
 SOM,Somalia,2025-06,28
 SOM,Somalia,2025-07,29
+SOM,Somalia,2025-08,27
+SOM,Somalia,2025-09,18
+SOM,Somalia,2025-10,20
+SOM,Somalia,2025-11,22
+SOM,Somalia,2025-12,18
+SOM,Somalia,2026-01,15
+SOM,Somalia,2026-02,27
+SOM,Somalia,2026-03,29
+SOM,Somalia,2026-04,31
+SOM,Somalia,2026-05,29
 SOM,Somalia,2026-06,27
 SOM,Somalia,2026-07,31
+SOM,Somalia,2026-08,38
+ZAF,South Africa,2025-01,9569
+ZAF,South Africa,2025-02,6548
+ZAF,South Africa,2025-03,8709
+ZAF,South Africa,2025-04,9599
+ZAF,South Africa,2025-05,9423
 ZAF,South Africa,2025-06,10553
 ZAF,South Africa,2025-07,9727
+ZAF,South Africa,2025-08,9089
+ZAF,South Africa,2025-09,8158
+ZAF,South Africa,2025-10,8824
+ZAF,South Africa,2025-11,7061
+ZAF,South Africa,2025-12,11447
+ZAF,South Africa,2026-01,8221
+ZAF,South Africa,2026-02,6368
+ZAF,South Africa,2026-03,7026
+ZAF,South Africa,2026-04,7508
+ZAF,South Africa,2026-05,7937
 ZAF,South Africa,2026-06,9625
 ZAF,South Africa,2026-07,9365
+ZAF,South Africa,2026-08,8548
+ZAF,South Africa,2026-09,8912
+KOR,South Korea,2025-01,159744
+KOR,South Korea,2025-02,118199
+KOR,South Korea,2025-03,99701
+KOR,South Korea,2025-04,113926
+KOR,South Korea,2025-05,129729
 KOR,South Korea,2025-06,121656
 KOR,South Korea,2025-07,158539
+KOR,South Korea,2025-08,150428
+KOR,South Korea,2025-09,136037
+KOR,South Korea,2025-10,172459
+KOR,South Korea,2025-11,125629
+KOR,South Korea,2025-12,161095
+KOR,South Korea,2026-01,146429
+KOR,South Korea,2026-02,125640
+KOR,South Korea,2026-03,92199
+KOR,South Korea,2026-04,83951
+KOR,South Korea,2026-05,99780
 KOR,South Korea,2026-06,84118
 KOR,South Korea,2026-07,108307
+KOR,South Korea,2026-08,111201
+KOR,South Korea,2026-09,102040
+ESP,Spain,2025-01,55915
+ESP,Spain,2025-02,52636
+ESP,Spain,2025-03,63292
+ESP,Spain,2025-04,88511
+ESP,Spain,2025-05,65148
 ESP,Spain,2025-06,66551
 ESP,Spain,2025-07,88227
+ESP,Spain,2025-08,131531
+ESP,Spain,2025-09,71789
+ESP,Spain,2025-10,69321
+ESP,Spain,2025-11,67875
+ESP,Spain,2025-12,89729
+ESP,Spain,2026-01,58831
+ESP,Spain,2026-02,52991
+ESP,Spain,2026-03,80532
+ESP,Spain,2026-04,66610
+ESP,Spain,2026-05,62113
 ESP,Spain,2026-06,62976
 ESP,Spain,2026-07,85841
+ESP,Spain,2026-08,113300
+ESP,Spain,2026-09,66314
+LKA,Sri Lanka,2025-01,1562
+LKA,Sri Lanka,2025-02,875
+LKA,Sri Lanka,2025-03,1228
+LKA,Sri Lanka,2025-04,1487
+LKA,Sri Lanka,2025-05,1987
 LKA,Sri Lanka,2025-06,1792
 LKA,Sri Lanka,2025-07,2235
+LKA,Sri Lanka,2025-08,2385
+LKA,Sri Lanka,2025-09,1521
+LKA,Sri Lanka,2025-10,1403
+LKA,Sri Lanka,2025-11,1178
+LKA,Sri Lanka,2025-12,1513
+LKA,Sri Lanka,2026-01,1539
+LKA,Sri Lanka,2026-02,790
+LKA,Sri Lanka,2026-03,953
+LKA,Sri Lanka,2026-04,1283
+LKA,Sri Lanka,2026-05,1817
 LKA,Sri Lanka,2026-06,1712
 LKA,Sri Lanka,2026-07,1950
+LKA,Sri Lanka,2026-08,2408
+SHN,St. Helena,2025-01,3
+SHN,St. Helena,2025-02,5
+SHN,St. Helena,2025-03,7
+SHN,St. Helena,2025-04,3
+SHN,St. Helena,2025-05,4
 SHN,St. Helena,2025-06,2
 SHN,St. Helena,2025-07,6
+SHN,St. Helena,2025-08,6
+SHN,St. Helena,2025-09,1
+SHN,St. Helena,2025-10,5
+SHN,St. Helena,2025-11,4
+SHN,St. Helena,2025-12,4
+SHN,St. Helena,2026-01,4
+SHN,St. Helena,2026-02,4
+SHN,St. Helena,2026-03,6
+SHN,St. Helena,2026-04,5
+SHN,St. Helena,2026-05,10
 SHN,St. Helena,2026-06,11
 SHN,St. Helena,2026-07,5
+SHN,St. Helena,2026-08,8
+KNA,St. Kitts and Nevis,2025-01,876
+KNA,St. Kitts and Nevis,2025-02,672
+KNA,St. Kitts and Nevis,2025-03,902
+KNA,St. Kitts and Nevis,2025-04,1258
+KNA,St. Kitts and Nevis,2025-05,1177
 KNA,St. Kitts and Nevis,2025-06,1062
 KNA,St. Kitts and Nevis,2025-07,1656
+KNA,St. Kitts and Nevis,2025-08,2191
+KNA,St. Kitts and Nevis,2025-09,1050
+KNA,St. Kitts and Nevis,2025-10,1173
+KNA,St. Kitts and Nevis,2025-11,1315
+KNA,St. Kitts and Nevis,2025-12,1165
+KNA,St. Kitts and Nevis,2026-01,789
+KNA,St. Kitts and Nevis,2026-02,576
+KNA,St. Kitts and Nevis,2026-03,711
+KNA,St. Kitts and Nevis,2026-04,969
+KNA,St. Kitts and Nevis,2026-05,1166
 KNA,St. Kitts and Nevis,2026-06,908
 KNA,St. Kitts and Nevis,2026-07,1633
+KNA,St. Kitts and Nevis,2026-08,1797
+LCA,St. Lucia,2025-01,1053
+LCA,St. Lucia,2025-02,876
+LCA,St. Lucia,2025-03,1004
+LCA,St. Lucia,2025-04,1339
+LCA,St. Lucia,2025-05,1253
 LCA,St. Lucia,2025-06,1242
 LCA,St. Lucia,2025-07,2006
+LCA,St. Lucia,2025-08,2972
+LCA,St. Lucia,2025-09,1230
+LCA,St. Lucia,2025-10,1333
+LCA,St. Lucia,2025-11,1288
+LCA,St. Lucia,2025-12,1663
+LCA,St. Lucia,2026-01,908
+LCA,St. Lucia,2026-02,737
+LCA,St. Lucia,2026-03,988
+LCA,St. Lucia,2026-04,1015
+LCA,St. Lucia,2026-05,1289
 LCA,St. Lucia,2026-06,1096
 LCA,St. Lucia,2026-07,1897
+LCA,St. Lucia,2026-08,2420
+LCA,St. Lucia,2026-09,1427
+SPM,St. Pierre And Miquelon,2025-01,4
+SPM,St. Pierre And Miquelon,2025-02,5
+SPM,St. Pierre And Miquelon,2025-03,5
+SPM,St. Pierre And Miquelon,2025-04,37
+SPM,St. Pierre And Miquelon,2025-05,14
 SPM,St. Pierre And Miquelon,2025-06,7
 SPM,St. Pierre And Miquelon,2025-07,6
+SPM,St. Pierre And Miquelon,2025-08,9
+SPM,St. Pierre And Miquelon,2025-09,6
+SPM,St. Pierre And Miquelon,2025-10,15
+SPM,St. Pierre And Miquelon,2025-11,14
+SPM,St. Pierre And Miquelon,2025-12,10
+SPM,St. Pierre And Miquelon,2026-01,9
+SPM,St. Pierre And Miquelon,2026-02,17
+SPM,St. Pierre And Miquelon,2026-03,12
+SPM,St. Pierre And Miquelon,2026-04,36
+SPM,St. Pierre And Miquelon,2026-05,3
 SPM,St. Pierre And Miquelon,2026-06,18
 SPM,St. Pierre And Miquelon,2026-07,18
+SPM,St. Pierre And Miquelon,2026-08,14
+VCT,St. Vincent and the Grenadines,2025-01,768
+VCT,St. Vincent and the Grenadines,2025-02,542
+VCT,St. Vincent and the Grenadines,2025-03,647
+VCT,St. Vincent and the Grenadines,2025-04,930
+VCT,St. Vincent and the Grenadines,2025-05,896
 VCT,St. Vincent and the Grenadines,2025-06,896
 VCT,St. Vincent and the Grenadines,2025-07,1570
+VCT,St. Vincent and the Grenadines,2025-08,1693
+VCT,St. Vincent and the Grenadines,2025-09,781
+VCT,St. Vincent and the Grenadines,2025-10,852
+VCT,St. Vincent and the Grenadines,2025-11,755
+VCT,St. Vincent and the Grenadines,2025-12,859
+VCT,St. Vincent and the Grenadines,2026-01,662
+VCT,St. Vincent and the Grenadines,2026-02,577
+VCT,St. Vincent and the Grenadines,2026-03,636
+VCT,St. Vincent and the Grenadines,2026-04,734
+VCT,St. Vincent and the Grenadines,2026-05,834
 VCT,St. Vincent and the Grenadines,2026-06,647
 VCT,St. Vincent and the Grenadines,2026-07,1169
+VCT,St. Vincent and the Grenadines,2026-08,1341
+SDN,Sudan,2025-01,166
+SDN,Sudan,2025-02,109
+SDN,Sudan,2025-03,143
+SDN,Sudan,2025-04,129
+SDN,Sudan,2025-05,140
 SDN,Sudan,2025-06,169
 SDN,Sudan,2025-07,108
+SDN,Sudan,2025-08,94
+SDN,Sudan,2025-09,34
+SDN,Sudan,2025-10,40
+SDN,Sudan,2025-11,30
+SDN,Sudan,2025-12,56
+SDN,Sudan,2026-01,28
+SDN,Sudan,2026-02,17
+SDN,Sudan,2026-03,34
+SDN,Sudan,2026-04,24
+SDN,Sudan,2026-05,52
 SDN,Sudan,2026-06,39
 SDN,Sudan,2026-07,51
+SDN,Sudan,2026-08,48
+SUR,Suriname,2025-01,829
+SUR,Suriname,2025-02,673
+SUR,Suriname,2025-03,801
+SUR,Suriname,2025-04,2028
+SUR,Suriname,2025-05,1103
 SUR,Suriname,2025-06,1036
 SUR,Suriname,2025-07,988
+SUR,Suriname,2025-08,1860
+SUR,Suriname,2025-09,2923
+SUR,Suriname,2025-10,1135
+SUR,Suriname,2025-11,1111
+SUR,Suriname,2025-12,1486
+SUR,Suriname,2026-01,888
+SUR,Suriname,2026-02,682
+SUR,Suriname,2026-03,863
+SUR,Suriname,2026-04,1884
+SUR,Suriname,2026-05,1055
 SUR,Suriname,2026-06,730
 SUR,Suriname,2026-07,717
+SUR,Suriname,2026-08,1463
+SUR,Suriname,2026-09,2481
+SWZ,Swaziland,2025-01,170
+SWZ,Swaziland,2025-02,97
+SWZ,Swaziland,2025-03,107
+SWZ,Swaziland,2025-04,129
+SWZ,Swaziland,2025-05,149
 SWZ,Swaziland,2025-06,101
 SWZ,Swaziland,2025-07,138
+SWZ,Swaziland,2025-08,190
+SWZ,Swaziland,2025-09,128
+SWZ,Swaziland,2025-10,153
+SWZ,Swaziland,2025-11,78
+SWZ,Swaziland,2025-12,119
+SWZ,Swaziland,2026-01,152
+SWZ,Swaziland,2026-02,104
+SWZ,Swaziland,2026-03,90
+SWZ,Swaziland,2026-04,112
+SWZ,Swaziland,2026-05,136
 SWZ,Swaziland,2026-06,95
 SWZ,Swaziland,2026-07,136
+SWZ,Swaziland,2026-08,197
+SWE,Sweden,2025-01,21421
+SWE,Sweden,2025-02,23451
+SWE,Sweden,2025-03,22701
+SWE,Sweden,2025-04,27369
+SWE,Sweden,2025-05,21312
 SWE,Sweden,2025-06,25825
 SWE,Sweden,2025-07,25274
+SWE,Sweden,2025-08,18212
+SWE,Sweden,2025-09,19110
+SWE,Sweden,2025-10,29694
+SWE,Sweden,2025-11,20151
+SWE,Sweden,2025-12,28847
+SWE,Sweden,2026-01,20447
+SWE,Sweden,2026-02,20868
+SWE,Sweden,2026-03,21682
+SWE,Sweden,2026-04,23348
+SWE,Sweden,2026-05,18152
 SWE,Sweden,2026-06,25447
 SWE,Sweden,2026-07,21371
+SWE,Sweden,2026-08,15827
+SWE,Sweden,2026-09,17256
+CHE,Switzerland,2025-01,19367
+CHE,Switzerland,2025-02,21056
+CHE,Switzerland,2025-03,24564
+CHE,Switzerland,2025-04,48417
+CHE,Switzerland,2025-05,30203
 CHE,Switzerland,2025-06,25706
 CHE,Switzerland,2025-07,48447
+CHE,Switzerland,2025-08,25477
+CHE,Switzerland,2025-09,30033
+CHE,Switzerland,2025-10,36293
+CHE,Switzerland,2025-11,22600
+CHE,Switzerland,2025-12,29053
+CHE,Switzerland,2026-01,17381
+CHE,Switzerland,2026-02,18029
+CHE,Switzerland,2026-03,20974
+CHE,Switzerland,2026-04,37423
+CHE,Switzerland,2026-05,26145
 CHE,Switzerland,2026-06,24528
 CHE,Switzerland,2026-07,38182
+CHE,Switzerland,2026-08,21793
+CHE,Switzerland,2026-09,27440
+SYR,Syria,2025-01,304
+SYR,Syria,2025-02,263
+SYR,Syria,2025-03,338
+SYR,Syria,2025-04,295
+SYR,Syria,2025-05,308
 SYR,Syria,2025-06,400
 SYR,Syria,2025-07,389
+SYR,Syria,2025-08,427
+SYR,Syria,2025-09,287
+SYR,Syria,2025-10,259
+SYR,Syria,2025-11,236
+SYR,Syria,2025-12,336
+SYR,Syria,2026-01,165
+SYR,Syria,2026-02,169
+SYR,Syria,2026-03,192
+SYR,Syria,2026-04,174
+SYR,Syria,2026-05,226
 SYR,Syria,2026-06,220
 SYR,Syria,2026-07,250
+SYR,Syria,2026-08,276
+SYR,Syria,2026-09,188
+TWN,Taiwan,2025-01,44685
+TWN,Taiwan,2025-02,22404
+TWN,Taiwan,2025-03,30777
+TWN,Taiwan,2025-04,26427
+TWN,Taiwan,2025-05,36815
 TWN,Taiwan,2025-06,43334
 TWN,Taiwan,2025-07,44512
+TWN,Taiwan,2025-08,42410
+TWN,Taiwan,2025-09,39086
+TWN,Taiwan,2025-10,42181
+TWN,Taiwan,2025-11,27031
+TWN,Taiwan,2025-12,27808
+TWN,Taiwan,2026-01,35258
+TWN,Taiwan,2026-02,44869
+TWN,Taiwan,2026-03,35937
+TWN,Taiwan,2026-04,31432
+TWN,Taiwan,2026-05,37792
 TWN,Taiwan,2026-06,40492
 TWN,Taiwan,2026-07,45445
+TWN,Taiwan,2026-08,44637
+TWN,Taiwan,2026-09,44146
+TJK,Tajikistan,2025-01,197
+TJK,Tajikistan,2025-02,85
+TJK,Tajikistan,2025-03,166
+TJK,Tajikistan,2025-04,145
+TJK,Tajikistan,2025-05,189
 TJK,Tajikistan,2025-06,185
 TJK,Tajikistan,2025-07,174
+TJK,Tajikistan,2025-08,155
+TJK,Tajikistan,2025-09,209
+TJK,Tajikistan,2025-10,132
+TJK,Tajikistan,2025-11,185
+TJK,Tajikistan,2025-12,158
+TJK,Tajikistan,2026-01,119
+TJK,Tajikistan,2026-02,66
+TJK,Tajikistan,2026-03,84
+TJK,Tajikistan,2026-04,57
+TJK,Tajikistan,2026-05,94
 TJK,Tajikistan,2026-06,170
 TJK,Tajikistan,2026-07,184
+TJK,Tajikistan,2026-08,158
+TZA,Tanzania,2025-01,555
+TZA,Tanzania,2025-02,298
+TZA,Tanzania,2025-03,507
+TZA,Tanzania,2025-04,565
+TZA,Tanzania,2025-05,763
 TZA,Tanzania,2025-06,664
 TZA,Tanzania,2025-07,685
+TZA,Tanzania,2025-08,757
+TZA,Tanzania,2025-09,632
+TZA,Tanzania,2025-10,543
+TZA,Tanzania,2025-11,357
+TZA,Tanzania,2025-12,514
+TZA,Tanzania,2026-01,221
+TZA,Tanzania,2026-02,116
+TZA,Tanzania,2026-03,104
+TZA,Tanzania,2026-04,121
+TZA,Tanzania,2026-05,109
 TZA,Tanzania,2026-06,88
 TZA,Tanzania,2026-07,87
+TZA,Tanzania,2026-08,77
+THA,Thailand,2025-01,4907
+THA,Thailand,2025-02,3418
+THA,Thailand,2025-03,6174
+THA,Thailand,2025-04,10264
+THA,Thailand,2025-05,8506
 THA,Thailand,2025-06,7426
 THA,Thailand,2025-07,6105
+THA,Thailand,2025-08,6831
+THA,Thailand,2025-09,5559
+THA,Thailand,2025-10,7523
+THA,Thailand,2025-11,4720
+THA,Thailand,2025-12,6494
+THA,Thailand,2026-01,4829
+THA,Thailand,2026-02,3089
+THA,Thailand,2026-03,5211
+THA,Thailand,2026-04,8785
+THA,Thailand,2026-05,7427
 THA,Thailand,2026-06,6687
 THA,Thailand,2026-07,6223
+THA,Thailand,2026-08,6059
+THA,Thailand,2026-09,5775
+TGO,Togo,2025-01,197
+TGO,Togo,2025-02,186
+TGO,Togo,2025-03,245
+TGO,Togo,2025-04,227
+TGO,Togo,2025-05,261
 TGO,Togo,2025-06,325
 TGO,Togo,2025-07,358
+TGO,Togo,2025-08,281
+TGO,Togo,2025-09,189
+TGO,Togo,2025-10,202
+TGO,Togo,2025-11,147
+TGO,Togo,2025-12,155
+TGO,Togo,2026-01,97
+TGO,Togo,2026-02,81
+TGO,Togo,2026-03,94
+TGO,Togo,2026-04,112
+TGO,Togo,2026-05,136
 TGO,Togo,2026-06,125
 TGO,Togo,2026-07,159
+TGO,Togo,2026-08,127
+TON,Tonga,2025-01,145
+TON,Tonga,2025-02,119
+TON,Tonga,2025-03,182
+TON,Tonga,2025-04,272
+TON,Tonga,2025-05,201
 TON,Tonga,2025-06,226
 TON,Tonga,2025-07,199
+TON,Tonga,2025-08,184
+TON,Tonga,2025-09,191
+TON,Tonga,2025-10,179
+TON,Tonga,2025-11,227
+TON,Tonga,2025-12,265
+TON,Tonga,2026-01,90
+TON,Tonga,2026-02,78
+TON,Tonga,2026-03,92
+TON,Tonga,2026-04,129
+TON,Tonga,2026-05,124
 TON,Tonga,2026-06,90
 TON,Tonga,2026-07,109
+TON,Tonga,2026-08,117
+TTO,Trinidad and Tobago,2025-01,10813
+TTO,Trinidad and Tobago,2025-02,9173
+TTO,Trinidad and Tobago,2025-03,9888
+TTO,Trinidad and Tobago,2025-04,15053
+TTO,Trinidad and Tobago,2025-05,14307
 TTO,Trinidad and Tobago,2025-06,15533
 TTO,Trinidad and Tobago,2025-07,21978
+TTO,Trinidad and Tobago,2025-08,25130
+TTO,Trinidad and Tobago,2025-09,13348
+TTO,Trinidad and Tobago,2025-10,14878
+TTO,Trinidad and Tobago,2025-11,15608
+TTO,Trinidad and Tobago,2025-12,23795
+TTO,Trinidad and Tobago,2026-01,8838
+TTO,Trinidad and Tobago,2026-02,8499
+TTO,Trinidad and Tobago,2026-03,12133
+TTO,Trinidad and Tobago,2026-04,12514
+TTO,Trinidad and Tobago,2026-05,14008
 TTO,Trinidad and Tobago,2026-06,13999
 TTO,Trinidad and Tobago,2026-07,20260
+TTO,Trinidad and Tobago,2026-08,23292
+TTO,Trinidad and Tobago,2026-09,13622
+TUN,Tunisia,2025-01,1031
+TUN,Tunisia,2025-02,646
+TUN,Tunisia,2025-03,666
+TUN,Tunisia,2025-04,888
+TUN,Tunisia,2025-05,904
 TUN,Tunisia,2025-06,3499
 TUN,Tunisia,2025-07,1081
+TUN,Tunisia,2025-08,1206
+TUN,Tunisia,2025-09,878
+TUN,Tunisia,2025-10,982
+TUN,Tunisia,2025-11,734
+TUN,Tunisia,2025-12,1156
+TUN,Tunisia,2026-01,944
+TUN,Tunisia,2026-02,507
+TUN,Tunisia,2026-03,691
+TUN,Tunisia,2026-04,850
+TUN,Tunisia,2026-05,907
 TUN,Tunisia,2026-06,1307
 TUN,Tunisia,2026-07,1051
+TUN,Tunisia,2026-08,1080
+TUR,Turkey,2025-01,19975
+TUR,Turkey,2025-02,10878
+TUR,Turkey,2025-03,18910
+TUR,Turkey,2025-04,15167
+TUR,Turkey,2025-05,17396
 TUR,Turkey,2025-06,23244
 TUR,Turkey,2025-07,16715
+TUR,Turkey,2025-08,17047
+TUR,Turkey,2025-09,15133
+TUR,Turkey,2025-10,16474
+TUR,Turkey,2025-11,18702
+TUR,Turkey,2025-12,14705
+TUR,Turkey,2026-01,21534
+TUR,Turkey,2026-02,10723
+TUR,Turkey,2026-03,18863
+TUR,Turkey,2026-04,16607
+TUR,Turkey,2026-05,29107
 TUR,Turkey,2026-06,25516
 TUR,Turkey,2026-07,17919
+TUR,Turkey,2026-08,18019
+TUR,Turkey,2026-09,15817
+TKM,Turkmenistan,2025-01,203
+TKM,Turkmenistan,2025-02,94
+TKM,Turkmenistan,2025-03,99
+TKM,Turkmenistan,2025-04,125
+TKM,Turkmenistan,2025-05,183
 TKM,Turkmenistan,2025-06,160
 TKM,Turkmenistan,2025-07,87
+TKM,Turkmenistan,2025-08,63
+TKM,Turkmenistan,2025-09,30
+TKM,Turkmenistan,2025-10,29
+TKM,Turkmenistan,2025-11,67
+TKM,Turkmenistan,2025-12,37
+TKM,Turkmenistan,2026-01,52
+TKM,Turkmenistan,2026-02,26
+TKM,Turkmenistan,2026-03,24
+TKM,Turkmenistan,2026-04,23
+TKM,Turkmenistan,2026-05,50
 TKM,Turkmenistan,2026-06,62
 TKM,Turkmenistan,2026-07,51
+TKM,Turkmenistan,2026-08,56
+TCA,Turks and Caicos Islands,2025-01,837
+TCA,Turks and Caicos Islands,2025-02,825
+TCA,Turks and Caicos Islands,2025-03,906
+TCA,Turks and Caicos Islands,2025-04,1361
+TCA,Turks and Caicos Islands,2025-05,1387
 TCA,Turks and Caicos Islands,2025-06,1076
 TCA,Turks and Caicos Islands,2025-07,1775
+TCA,Turks and Caicos Islands,2025-08,2765
+TCA,Turks and Caicos Islands,2025-09,1246
+TCA,Turks and Caicos Islands,2025-10,1275
+TCA,Turks and Caicos Islands,2025-11,1188
+TCA,Turks and Caicos Islands,2025-12,1688
+TCA,Turks and Caicos Islands,2026-01,804
+TCA,Turks and Caicos Islands,2026-02,804
+TCA,Turks and Caicos Islands,2026-03,865
+TCA,Turks and Caicos Islands,2026-04,1208
+TCA,Turks and Caicos Islands,2026-05,1464
 TCA,Turks and Caicos Islands,2026-06,1174
 TCA,Turks and Caicos Islands,2026-07,1854
+TCA,Turks and Caicos Islands,2026-08,2570
+TUV,Tuvalu,2025-01,5
+TUV,Tuvalu,2025-02,8
+TUV,Tuvalu,2025-03,1
+TUV,Tuvalu,2025-04,6
+TUV,Tuvalu,2025-05,7
 TUV,Tuvalu,2025-06,3
 TUV,Tuvalu,2025-07,7
+TUV,Tuvalu,2025-08,5
+TUV,Tuvalu,2025-09,7
+TUV,Tuvalu,2025-10,5
+TUV,Tuvalu,2025-11,6
+TUV,Tuvalu,2025-12,6
+TUV,Tuvalu,2026-01,7
+TUV,Tuvalu,2026-02,8
+TUV,Tuvalu,2026-03,4
+TUV,Tuvalu,2026-04,8
+TUV,Tuvalu,2026-05,2
 TUV,Tuvalu,2026-06,5
 TUV,Tuvalu,2026-07,7
+TUV,Tuvalu,2026-08,3
+UGA,Uganda,2025-01,744
+UGA,Uganda,2025-02,381
+UGA,Uganda,2025-03,640
+UGA,Uganda,2025-04,656
+UGA,Uganda,2025-05,1048
 UGA,Uganda,2025-06,1008
 UGA,Uganda,2025-07,1013
+UGA,Uganda,2025-08,1312
+UGA,Uganda,2025-09,871
+UGA,Uganda,2025-10,685
+UGA,Uganda,2025-11,523
+UGA,Uganda,2025-12,811
+UGA,Uganda,2026-01,548
+UGA,Uganda,2026-02,356
+UGA,Uganda,2026-03,389
+UGA,Uganda,2026-04,501
+UGA,Uganda,2026-05,502
 UGA,Uganda,2026-06,104
 UGA,Uganda,2026-07,148
+UGA,Uganda,2026-08,188
+UKR,Ukraine,2025-01,6947
+UKR,Ukraine,2025-02,5564
+UKR,Ukraine,2025-03,6211
+UKR,Ukraine,2025-04,6374
+UKR,Ukraine,2025-05,7270
 UKR,Ukraine,2025-06,8276
 UKR,Ukraine,2025-07,7915
+UKR,Ukraine,2025-08,8773
+UKR,Ukraine,2025-09,6920
+UKR,Ukraine,2025-10,7763
+UKR,Ukraine,2025-11,6562
+UKR,Ukraine,2025-12,9347
+UKR,Ukraine,2026-01,6942
+UKR,Ukraine,2026-02,5587
+UKR,Ukraine,2026-03,6548
+UKR,Ukraine,2026-04,6850
+UKR,Ukraine,2026-05,7606
 UKR,Ukraine,2026-06,8286
 UKR,Ukraine,2026-07,8771
+UKR,Ukraine,2026-08,8360
+UKR,Ukraine,2026-09,7194
+ARE,United Arab Emirates,2025-01,6943
+ARE,United Arab Emirates,2025-02,4576
+ARE,United Arab Emirates,2025-03,7076
+ARE,United Arab Emirates,2025-04,6615
+ARE,United Arab Emirates,2025-05,8257
 ARE,United Arab Emirates,2025-06,9685
 ARE,United Arab Emirates,2025-07,12712
+ARE,United Arab Emirates,2025-08,11041
+ARE,United Arab Emirates,2025-09,6715
+ARE,United Arab Emirates,2025-10,7314
+ARE,United Arab Emirates,2025-11,6069
+ARE,United Arab Emirates,2025-12,8625
+ARE,United Arab Emirates,2026-01,7069
+ARE,United Arab Emirates,2026-02,3969
+ARE,United Arab Emirates,2026-03,4026
+ARE,United Arab Emirates,2026-04,4950
+ARE,United Arab Emirates,2026-05,10681
 ARE,United Arab Emirates,2026-06,10368
 ARE,United Arab Emirates,2026-07,13932
+ARE,United Arab Emirates,2026-08,12006
+ARE,United Arab Emirates,2026-09,8377
+GBR,United Kingdom,2025-01,235115
+GBR,United Kingdom,2025-02,280586
+GBR,United Kingdom,2025-03,283561
+GBR,United Kingdom,2025-04,403974
+GBR,United Kingdom,2025-05,364071
 GBR,United Kingdom,2025-06,283628
 GBR,United Kingdom,2025-07,380233
+GBR,United Kingdom,2025-08,413430
+GBR,United Kingdom,2025-09,373675
+GBR,United Kingdom,2025-10,426538
+GBR,United Kingdom,2025-11,294151
+GBR,United Kingdom,2025-12,319162
+GBR,United Kingdom,2026-01,232424
+GBR,United Kingdom,2026-02,273512
+GBR,United Kingdom,2026-03,330242
+GBR,United Kingdom,2026-04,356712
+GBR,United Kingdom,2026-05,340648
 GBR,United Kingdom,2026-06,331535
 GBR,United Kingdom,2026-07,386960
+GBR,United Kingdom,2026-08,376681
+GBR,United Kingdom,2026-09,352084
+URY,Uruguay,2025-01,5246
+URY,Uruguay,2025-02,5270
+URY,Uruguay,2025-03,4337
+URY,Uruguay,2025-04,7201
+URY,Uruguay,2025-05,5922
 URY,Uruguay,2025-06,7328
 URY,Uruguay,2025-07,5909
+URY,Uruguay,2025-08,5183
+URY,Uruguay,2025-09,7211
+URY,Uruguay,2025-10,5284
+URY,Uruguay,2025-11,3897
+URY,Uruguay,2025-12,5207
+URY,Uruguay,2026-01,5164
+URY,Uruguay,2026-02,5175
+URY,Uruguay,2026-03,6227
+URY,Uruguay,2026-04,5028
+URY,Uruguay,2026-05,5382
 URY,Uruguay,2026-06,11362
 URY,Uruguay,2026-07,4825
+URY,Uruguay,2026-08,5237
+URY,Uruguay,2026-09,7181
+UZB,Uzbekistan,2025-01,905
+UZB,Uzbekistan,2025-02,449
+UZB,Uzbekistan,2025-03,617
+UZB,Uzbekistan,2025-04,739
+UZB,Uzbekistan,2025-05,899
 UZB,Uzbekistan,2025-06,865
 UZB,Uzbekistan,2025-07,919
+UZB,Uzbekistan,2025-08,1012
+UZB,Uzbekistan,2025-09,971
+UZB,Uzbekistan,2025-10,774
+UZB,Uzbekistan,2025-11,956
+UZB,Uzbekistan,2025-12,1263
+UZB,Uzbekistan,2026-01,766
+UZB,Uzbekistan,2026-02,475
+UZB,Uzbekistan,2026-03,510
+UZB,Uzbekistan,2026-04,638
+UZB,Uzbekistan,2026-05,798
 UZB,Uzbekistan,2026-06,3264
 UZB,Uzbekistan,2026-07,1176
+UZB,Uzbekistan,2026-08,1313
+VUT,Vanuatu,2025-01,26
+VUT,Vanuatu,2025-02,20
+VUT,Vanuatu,2025-03,12
+VUT,Vanuatu,2025-04,25
+VUT,Vanuatu,2025-05,23
 VUT,Vanuatu,2025-06,28
 VUT,Vanuatu,2025-07,53
+VUT,Vanuatu,2025-08,24
+VUT,Vanuatu,2025-09,27
+VUT,Vanuatu,2025-10,18
+VUT,Vanuatu,2025-11,28
+VUT,Vanuatu,2025-12,34
+VUT,Vanuatu,2026-01,28
+VUT,Vanuatu,2026-02,20
+VUT,Vanuatu,2026-03,15
+VUT,Vanuatu,2026-04,17
+VUT,Vanuatu,2026-05,13
 VUT,Vanuatu,2026-06,24
 VUT,Vanuatu,2026-07,28
+VUT,Vanuatu,2026-08,22
+VEN,Venezuela,2025-01,12178
+VEN,Venezuela,2025-02,10606
+VEN,Venezuela,2025-03,12901
+VEN,Venezuela,2025-04,13487
+VEN,Venezuela,2025-05,14122
 VEN,Venezuela,2025-06,12200
 VEN,Venezuela,2025-07,13311
+VEN,Venezuela,2025-08,17180
+VEN,Venezuela,2025-09,12161
+VEN,Venezuela,2025-10,11711
+VEN,Venezuela,2025-11,12646
+VEN,Venezuela,2025-12,23086
+VEN,Venezuela,2026-01,9399
+VEN,Venezuela,2026-02,9072
+VEN,Venezuela,2026-03,12008
+VEN,Venezuela,2026-04,11207
+VEN,Venezuela,2026-05,13571
 VEN,Venezuela,2026-06,11161
 VEN,Venezuela,2026-07,12253
+VEN,Venezuela,2026-08,14283
+VEN,Venezuela,2026-09,12029
+VNM,Vietnam,2025-01,12216
+VNM,Vietnam,2025-02,5809
+VNM,Vietnam,2025-03,9051
+VNM,Vietnam,2025-04,9502
+VNM,Vietnam,2025-05,14049
 VNM,Vietnam,2025-06,13303
 VNM,Vietnam,2025-07,11381
+VNM,Vietnam,2025-08,16683
+VNM,Vietnam,2025-09,9586
+VNM,Vietnam,2025-10,9668
+VNM,Vietnam,2025-11,6815
+VNM,Vietnam,2025-12,8993
+VNM,Vietnam,2026-01,7973
+VNM,Vietnam,2026-02,6183
+VNM,Vietnam,2026-03,6573
+VNM,Vietnam,2026-04,8370
+VNM,Vietnam,2026-05,12161
 VNM,Vietnam,2026-06,11401
 VNM,Vietnam,2026-07,10079
+VNM,Vietnam,2026-08,15185
+VNM,Vietnam,2026-09,9356
+WLF,Wallis And Futuna Islands,2025-01,19
+WLF,Wallis And Futuna Islands,2025-02,16
+WLF,Wallis And Futuna Islands,2025-03,2
+WLF,Wallis And Futuna Islands,2025-04,22
+WLF,Wallis And Futuna Islands,2025-05,12
 WLF,Wallis And Futuna Islands,2025-06,15
 WLF,Wallis And Futuna Islands,2025-07,19
+WLF,Wallis And Futuna Islands,2025-08,14
+WLF,Wallis And Futuna Islands,2025-09,3
+WLF,Wallis And Futuna Islands,2025-10,8
+WLF,Wallis And Futuna Islands,2025-11,6
+WLF,Wallis And Futuna Islands,2025-12,4
+WLF,Wallis And Futuna Islands,2026-01,10
+WLF,Wallis And Futuna Islands,2026-02,5
+WLF,Wallis And Futuna Islands,2026-03,4
+WLF,Wallis And Futuna Islands,2026-04,9
+WLF,Wallis And Futuna Islands,2026-05,14
 WLF,Wallis And Futuna Islands,2026-06,7
 WLF,Wallis And Futuna Islands,2026-07,9
+WLF,Wallis And Futuna Islands,2026-08,8
+ESH,Western Sahara,2025-01,2
+ESH,Western Sahara,2025-02,3
+ESH,Western Sahara,2025-03,4
+ESH,Western Sahara,2025-04,3
+ESH,Western Sahara,2025-05,1
 ESH,Western Sahara,2025-06,3
 ESH,Western Sahara,2025-07,1
+ESH,Western Sahara,2025-08,2
+ESH,Western Sahara,2025-09,3
+ESH,Western Sahara,2025-10,3
+ESH,Western Sahara,2025-11,1
+ESH,Western Sahara,2025-12,3
+ESH,Western Sahara,2026-01,5
+ESH,Western Sahara,2026-02,3
+ESH,Western Sahara,2026-03,2
+ESH,Western Sahara,2026-04,2
+ESH,Western Sahara,2026-05,4
 ESH,Western Sahara,2026-06,2
 ESH,Western Sahara,2026-07,5
+ESH,Western Sahara,2026-08,3
+WSM,Western Samoa,2025-01,133
+WSM,Western Samoa,2025-02,141
+WSM,Western Samoa,2025-03,151
+WSM,Western Samoa,2025-04,218
+WSM,Western Samoa,2025-05,198
 WSM,Western Samoa,2025-06,221
 WSM,Western Samoa,2025-07,224
+WSM,Western Samoa,2025-08,191
+WSM,Western Samoa,2025-09,161
+WSM,Western Samoa,2025-10,153
+WSM,Western Samoa,2025-11,134
+WSM,Western Samoa,2025-12,190
+WSM,Western Samoa,2026-01,118
+WSM,Western Samoa,2026-02,133
+WSM,Western Samoa,2026-03,151
+WSM,Western Samoa,2026-04,148
+WSM,Western Samoa,2026-05,118
 WSM,Western Samoa,2026-06,87
 WSM,Western Samoa,2026-07,63
+WSM,Western Samoa,2026-08,118
+YEM,Yemen,2025-01,202
+YEM,Yemen,2025-02,114
+YEM,Yemen,2025-03,129
+YEM,Yemen,2025-04,138
+YEM,Yemen,2025-05,169
 YEM,Yemen,2025-06,177
 YEM,Yemen,2025-07,181
+YEM,Yemen,2025-08,152
+YEM,Yemen,2025-09,128
+YEM,Yemen,2025-10,120
+YEM,Yemen,2025-11,96
+YEM,Yemen,2025-12,115
+YEM,Yemen,2026-01,55
+YEM,Yemen,2026-02,61
+YEM,Yemen,2026-03,72
+YEM,Yemen,2026-04,63
+YEM,Yemen,2026-05,71
 YEM,Yemen,2026-06,58
 YEM,Yemen,2026-07,71
+YEM,Yemen,2026-08,65
+YUG,Yugoslavia,2025-01,9
+YUG,Yugoslavia,2025-02,7
+YUG,Yugoslavia,2025-03,3
+YUG,Yugoslavia,2025-04,13
+YUG,Yugoslavia,2025-05,7
 YUG,Yugoslavia,2025-06,6
 YUG,Yugoslavia,2025-07,3
+YUG,Yugoslavia,2025-08,8
+YUG,Yugoslavia,2025-09,4
+YUG,Yugoslavia,2025-10,11
+YUG,Yugoslavia,2025-11,7
+YUG,Yugoslavia,2025-12,7
+YUG,Yugoslavia,2026-01,2
+YUG,Yugoslavia,2026-02,7
+YUG,Yugoslavia,2026-03,4
+YUG,Yugoslavia,2026-04,12
+YUG,Yugoslavia,2026-05,8
 YUG,Yugoslavia,2026-06,7
 YUG,Yugoslavia,2026-07,7
+YUG,Yugoslavia,2026-08,5
+ZMB,Zambia,2025-01,329
+ZMB,Zambia,2025-02,207
+ZMB,Zambia,2025-03,275
+ZMB,Zambia,2025-04,267
+ZMB,Zambia,2025-05,380
 ZMB,Zambia,2025-06,373
 ZMB,Zambia,2025-07,468
+ZMB,Zambia,2025-08,457
+ZMB,Zambia,2025-09,279
+ZMB,Zambia,2025-10,291
+ZMB,Zambia,2025-11,196
+ZMB,Zambia,2025-12,338
+ZMB,Zambia,2026-01,192
+ZMB,Zambia,2026-02,105
+ZMB,Zambia,2026-03,115
+ZMB,Zambia,2026-04,129
+ZMB,Zambia,2026-05,138
 ZMB,Zambia,2026-06,163
 ZMB,Zambia,2026-07,161
+ZMB,Zambia,2026-08,181
+ZWE,Zimbabwe,2025-01,1485
+ZWE,Zimbabwe,2025-02,414
+ZWE,Zimbabwe,2025-03,705
+ZWE,Zimbabwe,2025-04,783
+ZWE,Zimbabwe,2025-05,952
 ZWE,Zimbabwe,2025-06,773
 ZWE,Zimbabwe,2025-07,921
+ZWE,Zimbabwe,2025-08,1962
+ZWE,Zimbabwe,2025-09,644
+ZWE,Zimbabwe,2025-10,493
+ZWE,Zimbabwe,2025-11,367
+ZWE,Zimbabwe,2025-12,695
+ZWE,Zimbabwe,2026-01,446
+ZWE,Zimbabwe,2026-02,192
+ZWE,Zimbabwe,2026-03,237
+ZWE,Zimbabwe,2026-04,237
+ZWE,Zimbabwe,2026-05,223
 ZWE,Zimbabwe,2026-06,241
 ZWE,Zimbabwe,2026-07,143
+ZWE,Zimbabwe,2026-08,287
