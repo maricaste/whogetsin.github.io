@@ -5,8 +5,9 @@
      worldCopyJump:true,
      zoomSnap:0.1,
      zoomDelta:1,
-     wheelPxPerZoomLevel:30,
-     wheelDebounceTime:20
+     wheelPxPerZoomLevel:10,
+     wheelDebounceTime:10,
+     zoomAnimation:false
   }).setView([0,0],1);
   const status=document.getElementById('mapStatus');
   const slider=document.getElementById('month'),label=document.getElementById('monthLabel');
@@ -37,7 +38,11 @@
     slider.addEventListener('input',draw);
      draw();
      
-     map.fitBounds(layer.getBounds(),{
+     const visibleCountries=L.featureGroup(
+        layer.getLayers().filter(l=>l.feature.id!=='ATA')
+     );
+     
+     map.fitBounds(visibleCountries.getBounds(),{
         padding:[15,15],
         animate:false
      });
