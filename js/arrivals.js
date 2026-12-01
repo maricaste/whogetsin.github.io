@@ -3,10 +3,11 @@
 (async function(){
   const map=L.map('map',{
      worldCopyJump:true,
-     minZoom:1.8,
      zoomSnap:0.1,
-     zoomDelta:0.5
-  }).setView([0,0],1.8);
+     zoomDelta:1,
+     wheelPxPerZoomLevel:30,
+     wheelDebounceTime:20
+  }).setView([0,0],1);
   const status=document.getElementById('mapStatus');
   const slider=document.getElementById('month'),label=document.getElementById('monthLabel');
   let data=[];
@@ -33,7 +34,16 @@
           l.bindTooltip(f.properties.name+": "+(p==null?"no data":(p>0?"+":"")+p.toFixed(1)+"%"))}
       }).addTo(map);
     }
-    slider.addEventListener('input',draw);draw();
+    slider.addEventListener('input',draw);
+     draw();
+     
+     map.fitBounds(layer.getBounds(),{
+        padding:[15,15],
+        animate:false
+     });
+     
+     map.setMinZoom(map.getZoom());
+     
   }catch(e){status.textContent="The country outlines could not load. Check your connection and refresh."}
   const lg=L.control({position:'bottomright'});
   lg.onAdd=()=>{const d=L.DomUtil.create('div','legend');
