@@ -1,7 +1,12 @@
 /* ---------- Arrivals map (arrivals.html) ----------
    Reads data/arrivals.csv: iso3,country,month,arrivals  (month like 2026-06) */
 (async function(){
-  const map=L.map('map',{worldCopyJump:true}).setView([20,0],2);
+  const map=L.map('map',{
+     worldCopyJump:true,
+     minZoom:1.8,
+     zoomSnap:0.1,
+     zoomDelta:0.5
+  }).setView([0,0],1.8);
   const status=document.getElementById('mapStatus');
   const slider=document.getElementById('month'),label=document.getElementById('monthLabel');
   let data=[];
