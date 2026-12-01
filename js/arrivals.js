@@ -11,7 +11,7 @@
   if(!months.length){label.textContent="No data yet";status.textContent="Add rows to data/arrivals.csv to see the map shaded.";}
   slider.max=Math.max(months.length-1,0);
   const names=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-  const colors=[[-50,'#8c2d04'],[-20,'#e6550d'],[-5,'#fdae6b'],[5,'#e5ebe6'],[20,'#9ecae1'],[50,'#4292c6'],[Infinity,'#08519c']];
+  const colors=[[-50,'#08519c'],[-20,'#4292c6'],[-5,'#9ecae1'],[5,'#e5ebe6'],[20,'#fdae6b'],[50,'#e6550d'],[Infinity,'#8c2d04']];
   const color=p=>p==null?'#777777':colors.find(c=>p<c[0])[1];
   function change(iso,m){const d=by[iso];if(!d)return null;const prev=(+m.slice(0,4)-1)+m.slice(4);
     return d[m]!=null&&d[prev]?((d[m]-d[prev])/d[prev])*100:null}
@@ -32,6 +32,6 @@
   }catch(e){status.textContent="The country outlines could not load. Check your connection and refresh."}
   const lg=L.control({position:'bottomright'});
   lg.onAdd=()=>{const d=L.DomUtil.create('div','legend');
-    d.innerHTML="<strong>Change vs. 2025</strong><br>"+[['#8c2d04','below −50%'],['#e6550d','−50% to −20%'],['#fdae6b','−20% to −5%'],['#e5ebe6','−5% to +5%'],['#9ecae1','+5% to +20%'],['#4292c6','+20% to +50%'],['#08519c','above +50%'],['#777777','no data']].map(x=>`<i style="background:${x[0]}"></i>${x[1]}`).join('<br>');return d};
+    d.innerHTML="<strong>Change vs. 2025</strong><br>"+[['#08519c','below −50%'],['#4292c6','−50% to −20%'],['#9ecae1','−20% to −5%'],['#e5ebe6','−5% to +5%'],['#fdae6b','+5% to +20%'],['#e6550d','+20% to +50%'],['#8c2d04','above +50%'],['#777777','no data']].map(x=>`<i style="background:${x[0]}"></i>${x[1]}`).join('<br>');return d};
   lg.addTo(map);
 })();
