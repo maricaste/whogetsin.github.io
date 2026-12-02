@@ -30,13 +30,22 @@
   <section id="tickets">
     <h2>Historical World Cup final ticket prices</h2>
     <p>This visualization compares advertised ticket prices for the highest-priced standard seating category at World Cup finals from 1994 to 2026, providing historical context for the financial barriers to attending the tournament.</p>
-    <div class="panel">
-      <canvas id="ticketChart" height="120" role="img"
-        aria-label="Line chart comparing Category 1 World Cup final ticket prices from 1994 to 2026, showing a sharp increase in 2026.">
-        </canvas>
-    </div>
+<div class="controls">
+  <label for="priceMode">Price comparison:</label>
+  <select id="priceMode">
+    <option value="price_usd">Nominal USD</option>
+    <option value="price_adjusted_usd">Inflation-adjusted USD</option>
+  </select>
+</div>
+
+<div class="panel">
+  <canvas id="ticketChart" height="120" role="img"
+    aria-label="Line chart comparing nominal or inflation-adjusted Category 1 World Cup final ticket prices from 1994 to 2026, showing a sharp increase in 2026.">
+  </canvas>
+</div>
     <p id="ticketStatus" class="empty" role="status"></p>
-    <p><strong>Data note:</strong> Prices are expressed in nominal U.S. dollars and are not adjusted for inflation. Historical prices converted from foreign currencies are approximate. The 2026 value represents initial advertised pricing rather than subsequent increases under variable pricing.</p>
+    <p><strong>Data note:</strong> Nominal prices represent reported advertised ticket prices. Inflation-adjusted prices are expressed in July 2026 U.S. dollars using the July Consumer Price Index for All Urban Consumers (CPI-U) of each tournament year as a consistent benchmark rather than the exact ticket sale date. Historical currency conversions are approximate. The 2026 value represents initial advertised pricing rather than subsequent increases under variable pricing.</p>
+    <p>Inflation data: <a href="https://fred.stlouisfed.org/series/CPIAUCNS">U.S. Bureau of Labor Statistics, CPI-U, via FRED</a>.</p>
     <p><a href="data/tickets.csv" download>Download the ticket price dataset (CSV)</a></p>
   </section>
 </main>
