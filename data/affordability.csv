@@ -1,0 +1,49 @@
+country,team_code,iso3,year,gni_per_capita_usd,confederation,world_bank_economy,data_status
+DR Congo,COD,COD,2025,720,CAF,"Congo, Dem. Rep.",reported
+Senegal,SEN,SEN,2025,1780,CAF,Senegal,reported
+Haiti,HTI,HTI,2025,2010,CONCACAF,Haiti,reported
+Ghana,GHA,GHA,2025,2630,CAF,Ghana,reported
+Ivory Coast,CIV,CIV,2025,2780,CAF,Cote d'Ivoire,reported
+Egypt,EGY,EGY,2025,3260,CAF,"Egypt, Arab Rep.",reported
+Uzbekistan,UZB,UZB,2025,3670,AFC,Uzbekistan,reported
+Tunisia,TUN,TUN,2025,4300,CAF,Tunisia,reported
+Morocco,MAR,MAR,2025,4360,CAF,Morocco,reported
+Iran,IRN,IRN,2025,4650,AFC,"Iran, Islamic Rep.",reported
+Jordan,JOR,JOR,2025,5260,AFC,Jordan,reported
+Cabo Verde,CPV,CPV,2025,5590,CAF,Cabo Verde,reported
+Iraq,IRQ,IRQ,2025,5690,AFC,Iraq,reported
+Algeria,DZA,DZA,2025,5850,CAF,Algeria,reported
+South Africa,ZAF,ZAF,2025,6270,CAF,South Africa,reported
+Paraguay,PRY,PRY,2025,6750,CONMEBOL,Paraguay,reported
+Ecuador,ECU,ECU,2025,6890,CONMEBOL,Ecuador,reported
+Colombia,COL,COL,2025,7900,CONMEBOL,Colombia,reported
+Bosnia and Herzegovina,BIH,BIH,2025,9940,UEFA,Bosnia and Herzegovina,reported
+Brazil,BRA,BRA,2025,10550,CONMEBOL,Brazil,reported
+Mexico,MEX,MEX,2025,13730,CONCACAF,Mexico,reported
+Argentina,ARG,ARG,2025,14650,CONMEBOL,Argentina,reported
+Türkiye,TUR,TUR,2025,16300,UEFA,Turkiye,reported
+Panama,PAN,PAN,2025,19140,CONCACAF,Panama,reported
+Uruguay,URY,URY,2025,24020,CONMEBOL,Uruguay,reported
+Croatia,HRV,HRV,2025,25360,UEFA,Croatia,reported
+Portugal,PRT,PRT,2025,29930,UEFA,Portugal,reported
+Czechia,CZE,CZE,2025,32960,UEFA,Czechia,reported
+Saudi Arabia,SAU,SAU,2025,36070,AFC,Saudi Arabia,reported
+Spain,ESP,ESP,2025,37120,UEFA,Spain,reported
+South Korea,KOR,KOR,2025,37880,AFC,"Korea, Rep.",reported
+Japan,JPN,JPN,2025,38340,AFC,Japan,reported
+New Zealand,NZL,NZL,2025,46630,OFC,New Zealand,reported
+France,FRA,FRA,2025,48630,UEFA,France,reported
+England,ENG,GBR,2025,54550,UEFA,United Kingdom,uk_proxy
+Scotland,SCO,GBR,2025,54550,UEFA,United Kingdom,uk_proxy
+Canada,CAN,CAN,2025,56420,CONCACAF,Canada,reported
+Belgium,BEL,BEL,2025,59500,UEFA,Belgium,reported
+Germany,DEU,DEU,2025,60200,UEFA,Germany,reported
+Austria,AUT,AUT,2025,60360,UEFA,Austria,reported
+Sweden,SWE,SWE,2025,63010,UEFA,Sweden,reported
+Australia,AUS,AUS,2025,64120,AFC,Australia,reported
+Netherlands,NLD,NLD,2025,68530,UEFA,Netherlands,reported
+Qatar,QAT,QAT,2025,74330,AFC,Qatar,reported
+United States,USA,USA,2025,88810,CONCACAF,United States,reported
+Norway,NOR,NOR,2025,97310,UEFA,Norway,reported
+Switzerland,CHE,CHE,2025,110330,UEFA,Switzerland,reported
+Curaçao,CUW,CUW,2025,,CONCACAF,Curacao,missing
