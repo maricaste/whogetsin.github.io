@@ -29,7 +29,7 @@
 
   #affordability select:focus-visible,
   main details summary:focus-visible,
-  #affordability .table-container:focus-visible{
+  main .table-container:focus-visible{
     outline:2px solid var(--lime);
     outline-offset:3px;
   }
@@ -65,35 +65,35 @@
     text-underline-offset:3px;
   }
 
-  /* ---------- Accessible data table ---------- */
-  #affordability .table-container{
+  /* ---------- Accessible data tables ---------- */
+  main .table-container{
     overflow-x:auto;
     margin-top:1rem;
   }
 
-  #affordability table{
+  main table{
     width:100%;
     border-collapse:collapse;
     font-size:.9rem;
     font-variant-numeric:tabular-nums;
   }
 
-  #affordability th,
-  #affordability td{
+  main th,
+  main td{
     padding:.7rem .8rem;
     border-bottom:1px solid var(--line);
     text-align:left;
   }
 
-  #affordability thead{
+  main thead{
     background:var(--surface-2);
   }
 
-  #affordability tbody tr:nth-child(even){
+  main tbody tr:nth-child(even){
     background:var(--surface);
   }
 
-  #affordability caption{
+  main caption{
     text-align:left;
     color:var(--muted);
     padding:.5rem 0 1rem;
@@ -196,7 +196,9 @@
       <strong>Figure 1.</strong> Reported advertised World Cup
       final ticket prices, 1994–2026.
       Sources:
-      <a href="data/tickets.csv" download>Historical ticket price dataset</a>
+      <a href="data/tickets.csv" download>
+        Historical ticket price dataset
+      </a>
       and
       <a href="https://fred.stlouisfed.org/series/CPIAUCNS">
         BLS CPI-U via FRED
@@ -204,37 +206,43 @@
     </p>
 
     <details class="panel">
-  <summary>View historical ticket price data table</summary>
 
-  <div class="table-container" tabindex="0"
-    role="region" aria-label="Scrollable historical ticket price data table">
+      <summary>View historical ticket price data table</summary>
 
-    <table>
-      <caption>
-        Advertised final ticket prices from 1994 to 2026.
-      </caption>
+      <div class="table-container" tabindex="0"
+        role="region"
+        aria-label="Scrollable historical ticket price data table">
 
-      <thead>
-        <tr>
-          <th scope="col">Year</th>
-          <th scope="col">Nominal USD</th>
-          <th scope="col">July 2026 USD</th>
-        </tr>
-      </thead>
+        <table>
 
-      <tbody id="historicalTicketTable"></tbody>
-    </table>
+          <caption>
+            Advertised final ticket prices from 1994 to 2026.
+          </caption>
 
-  </div>
-</details>
+          <thead>
+            <tr>
+              <th scope="col">Year</th>
+              <th scope="col">Nominal USD</th>
+              <th scope="col">July 2026 USD</th>
+            </tr>
+          </thead>
+
+          <tbody id="historicalTicketTable"></tbody>
+
+        </table>
+
+      </div>
+
+    </details>
 
     <h3>Rising ticket prices</h3>
 
     <p>
       The advertised price increased from $1,606 in 2022
       to $6,730 in 2026, representing a nominal increase
-      of approximately 319%. This substantial increase
-      persists even after accounting for inflation.
+      of approximately 319%. Even after accounting for
+      inflation, the price increased by approximately 272%,
+      indicating that inflation alone cannot explain the increase.
       While the expanded tournament increased opportunities
       for national teams to participate, rising ticket prices
       highlight potential financial barriers for their supporters.
@@ -259,6 +267,12 @@
         All Urban Consumers (CPI-U) of each tournament year
         as a consistent benchmark rather than the exact
         ticket sale date.
+      </p>
+
+      <p>
+        <strong>Inflation-adjusted price</strong> =
+        Nominal price × (July 2026 CPI-U ÷ July CPI-U
+        of the tournament year).
       </p>
 
       <p>
@@ -324,7 +338,9 @@
       </div>
 
       <div class="filter-group">
-        <label for="affordabilitySort">Relative ticket cost:</label>
+        <label for="affordabilitySort">
+          Relative ticket cost:
+        </label>
 
         <select id="affordabilitySort">
           <option value="descending">Highest first</option>
@@ -385,6 +401,8 @@
       </a>.
       England and Scotland use UK income data;
       Curaçao has no reported 2025 value.
+      GNI per capita is a national economic indicator,
+      not a measure of individual income or actual affordability.
     </p>
 
     <details class="panel">
@@ -435,8 +453,8 @@
       the relative cost is approximately 8.3% for the
       Democratic Republic of the Congo and 0.07% for the
       United States. These differences illustrate how the
-      same ticket price can create unequal economic burdens,
-      even at the lowest advertised price.
+      same ticket price can represent unequal economic burdens,
+      even at the lowest initially advertised price.
     </p>
 
     <p>
@@ -445,6 +463,9 @@
       financial barriers that may compound the travel
       restrictions explored on the
       <a href="access.html">Access</a> page.
+      Expanding the tournament to include more national teams
+      does not necessarily make attending it more financially
+      accessible to their supporters.
     </p>
 
     <details class="panel">
@@ -478,8 +499,9 @@
         The two ticket prices represent initial advertised
         benchmarks for different matches and seating categories,
         not actual prices paid or the full distribution of ticket
-        prices. Availability of lower-priced tickets is unknown.
-        Travel and accommodation expenses are excluded.
+        prices. Availability of lower-priced tickets cannot be
+        determined from these data. Travel and accommodation
+        expenses are excluded.
       </p>
 
       <p>
@@ -491,9 +513,8 @@
     </details>
 
     <p class="figure-caption">
-      Full references and additional project documentation
-      are available through the <a href="about.html">About</a>
-      section.
+      Full references are available in the
+      <a href="about.html#sources">Sources section</a>.
     </p>
 
   </section>
