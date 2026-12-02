@@ -37,7 +37,9 @@
         spanGaps:false,
 
         pointRadius:dates.map(d=>d==='2026'?7:4),
-        pointHoverRadius:8,
+         pointBackgroundColor:dates.map(d=>d==='2026'?'#fdae6b':pal[i%pal.length]),
+         pointBorderColor:dates.map(d=>d==='2026'?'#fdae6b':pal[i%pal.length]),
+         pointHoverRadius:8,
 
         data:dates.map(d=>{
           const r=rows.find(x=>x.date===d&&x.category===c);
