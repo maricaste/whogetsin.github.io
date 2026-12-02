@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
 <nav aria-label="Main">
   <a href="index.html">Home</a>
   <a href="arrivals.html">Arrivals</a>
@@ -27,42 +28,336 @@
 </header>
 
 <main>
+
   <section id="critique">
     <h2>Data critique</h2>
+
     <h3>What the dataset includes</h3>
     <p>Temporary international visitor arrivals to the U.S. from 2000 to 2026, drawn from I-94 admission records and organized by country of residence and month, with air-only categories for Mexico and Canada and a separate sheet of year-over-year percentage change.</p>
+
     <h3>What it cannot reveal</h3>
     <p>Why people traveled, where they went in the U.S., and how many came for the tournament. It also leaves out travel to the other two host countries and some Mexican visitors within the frontier zone.</p>
+
     <h3>Origins and ontology</h3>
     <p>The NTTO, part of the Department of Commerce’s International Trade Administration, compiled the data from CBP I-94 records, Statistics Canada’s International Travel Survey, and Mexican agencies (INEGI and Banco de México). Funding for this specific dataset is not publicly disclosed. Sorting travelers by country of residence and month gives a U.S. government view of travel, and reduces fans to counts.</p>
+
     <p><a href="data/arrivals.csv">Download the arrivals data we used</a></p>
+
+    <h3>Ticket prices and national income data</h3>
+
+    <p>
+      The supplementary ticket dataset records advertised upper-end
+      standard final ticket prices from 1994 to 2026 rather than
+      actual purchases. This choice provides a consistent comparison
+      of premium standard seating, but it does not represent every
+      seating category, match, or resale price. The affordability
+      dataset uses 2025 GNI per capita associated with the 48
+      participating teams. It does not measure individual earnings,
+      disposable income, income inequality, or the actual resources
+      of fans. Associating fans with national teams and economies
+      makes international comparison possible, but obscures differences
+      within countries and the experiences of supporters living abroad.
+      England and Scotland use UK data as a proxy, and Curaçao's
+      missing 2025 value is retained as missing rather than treated
+      as zero.
+    </p>
+
+    <p>
+      <a href="data/tickets.csv" download>
+        Download the historical ticket price dataset (CSV)
+      </a>
+      ·
+      <a href="data/affordability.csv" download>
+        Download the affordability dataset (CSV)
+      </a>
+    </p>
+
   </section>
+
+
+  <section id="methodology">
+
+    <h2>Project methodology</h2>
+
+    <h3>Sources</h3>
+
+    <p>
+      Our project combines international visitor arrival records
+      from the National Travel and Tourism Office (NTTO) with
+      historical ticket prices reported in news archives, World
+      Bank income data, U.S. Bureau of Labor Statistics inflation
+      data, FIFA's participating team list, scholarly research,
+      and news reporting. Combining these sources helps contextualize
+      travel patterns without assuming that every recorded visitor
+      attended the tournament.
+    </p>
+
+    <h3>Processing</h3>
+
+    <p>
+      Visitor arrivals are organized by country of residence and
+      month. The interactive map compares corresponding months in
+      2025 and 2026 using percentage change, calculated as
+      (2026 arrivals − 2025 arrivals) ÷ 2025 arrivals × 100.
+      Comparing the same months helps account for seasonal travel
+      patterns, although it cannot isolate the effect of the World
+      Cup from other influences.
+    </p>
+
+    <p>
+      Historical ticket prices were compiled in a CSV file using
+      reported advertised upper-end standard final prices in U.S.
+      dollars. Prices were adjusted to July 2026 dollars by
+      multiplying each nominal price by the ratio of July 2026
+      CPI-U to July CPI-U in the tournament year. The July benchmark
+      provides a consistent convention rather than tracking each
+      exact sale date. This adjustment separates general U.S.
+      inflation from changes in ticket prices.
+    </p>
+
+    <p>
+      For the affordability comparison, 2025 World Bank GNI per
+      capita values (Atlas method, current US$) were matched to
+      the economies associated with the 48 participating teams.
+      Relative ticket cost is calculated as advertised ticket
+      price ÷ GNI per capita × 100, using the initial $60
+      group-stage and $6,730 upper-end final benchmarks.
+      Including every participating team reduces arbitrary
+      selection; unique team identifiers distinguish England
+      and Scotland despite their shared UK proxy. Missing
+      values remain blank.
+    </p>
+
+    <h3>Presentation</h3>
+
+    <p>
+      The website uses HTML, CSS, JavaScript, and GitHub Pages.
+      Leaflet provides an interactive map of changes in visitor
+      arrivals, while Chart.js displays historical ticket prices
+      and relative ticket costs. The map uses a blue–orange
+      diverging palette to distinguish decreases from increases.
+      The ticket charts offer nominal and inflation-adjusted
+      prices, selectable ticket benchmarks, confederation filters,
+      sorting, and display limits so readers can explore both
+      overall patterns and individual comparisons.
+    </p>
+
+    <p>
+      Descriptive captions, source links, high-contrast text,
+      underlined links, visible keyboard focus indicators, and
+      expandable ticket data tables support readability and
+      accessibility. Downloadable CSV files allow readers to
+      inspect the underlying data. Detailed technical notes are
+      expandable on the Tickets page to keep the main narrative
+      focused on interpretation.
+    </p>
+
+    <!-- The team can add relevant DH 101 readings and other project methods here. -->
+
+  </section>
+
 
   <section id="sources">
+
     <h2>Sources</h2>
+
     <ul>
       <li>Beissel, Adam, et al. “ICE Age: FIFA, Human Rights and the 2026 World Cup in Trump’s America.” <em>International Journal of Sport Policy and Politics</em>, Sept. 2026, pp. 1–36, <a href="https://doi.org/10.1080/19406940.2026.2727450">doi.org/10.1080/19406940.2026.2727450</a>.</li>
+
       <li>Bar-On, Tamir, and Danyel Reiche. “FIFA’s North American World Cup in 2026 - an Introduction.” <em>Soccer and Society</em>, vol. 27, nos. 4–5, July 2026, pp. 791–807, <a href="https://doi.org/10.1080/14660970.2026.2640683">doi.org/10.1080/14660970.2026.2640683</a>.</li>
+
       <li>“Pricing the World Cup: The Political Economy of Access in FIFA World Cup 2026.” <em>Managing Sport and Leisure</em>, June 2026, <a href="https://doi.org/10.1080/23750472.2026.2684001">doi.org/10.1080/23750472.2026.2684001</a>.</li>
+
       <li>Wilson, Jill H. “Expanded ‘Travel Ban’ to Take Effect January 1, 2026.” Congressional Research Service, 1 Dec. 2025.</li>
+
       <li class="empty">Add the remaining entries from the team bibliography here, each with a one-line note on how it shaped the argument (the model site does this).</li>
     </ul>
+
+    <h3>Ticket prices and financial accessibility</h3>
+
+    <ul>
+
+      <li>
+        World Bank.
+        “<a href="https://data.worldbank.org/indicator/NY.GNP.PCAP.CD">GNI per Capita, Atlas Method (Current US$).</a>”
+        <em>World Development Indicators</em>,
+        indicator NY.GNP.PCAP.CD, 2025 observations.
+
+        <p>
+          Supplies the national income benchmark used to compare
+          relative ticket costs across participating teams.
+        </p>
+      </li>
+
+      <li>
+        U.S. Bureau of Labor Statistics.
+        “<a href="https://fred.stlouisfed.org/series/CPIAUCNS">Consumer Price Index for All Urban Consumers: All Items in U.S. City Average.</a>”
+        <em>FRED</em>, Federal Reserve Bank of St. Louis,
+        series CPIAUCNS.
+
+        <p>
+          Supplies monthly inflation data used to express
+          historical ticket prices in July 2026 U.S. dollars.
+        </p>
+      </li>
+
+      <li>
+        FIFA.
+        <a href="https://www.fifa.com/en/articles/world-cup-2026-who-has-qualified">
+          2026 World Cup qualified teams
+        </a>.
+
+        <p>
+          Reference for selecting the participating teams
+          in the affordability dataset.
+        </p>
+      </li>
+
+      <li>
+        Medina, Angelica.
+        “<a href="https://www.reuters.com/sports/soccer/fifa-use-dynamic-pricing-world-cup-ticket-sales-with-seats-starting-60-2025-09-03/">FIFA World Cup 2026 Presale Opens Next Week with 1 Million Tickets.</a>”
+        <em>Reuters</em>, 3 Sept. 2025.
+
+        <p>
+          Reports the two initial ticket price benchmarks
+          and describes demand-based pricing.
+        </p>
+      </li>
+
+      <li>
+        White, Matt.
+        “<a href="https://www.latimes.com/archives/la-xpm-1994-07-17-sp-16762-story.html">World Cup USA 1994: Tickets Available, but . . .</a>”
+        <em>Los Angeles Times</em>, 17 July 1994.
+
+        <p>
+          Documents the original Category I final price and
+          distinguishes face value from broker prices in 1994.
+        </p>
+      </li>
+
+      <li>
+        Fachet, Robert, compiler.
+        “<a href="https://www.washingtonpost.com/archive/sports/1996/03/27/furthermore/f23b0b53-55eb-4ddd-85a5-13c5d0476060/">Furthermore.</a>”
+        <em>The Washington Post</em>, 27 Mar. 1996.
+
+        <p>
+          Reports the upper-end final prices for 1994 and 1998,
+          supporting the historical comparison.
+        </p>
+      </li>
+
+      <li>
+        “<a href="https://www.japantimes.co.jp/sports/2000/03/23/soccer/world-cup/2002-world-cup-tickets-on-the-pricey-side/">2002 World Cup Tickets on the Pricey Side.</a>”
+        <em>The Japan Times</em>, 23 Mar. 2000.
+
+        <p>
+          Reports the upper-end final ticket price for overseas
+          fans at the 2002 tournament.
+        </p>
+      </li>
+
+      <li>
+        “<a href="https://www.taipeitimes.com/News/sport/archives/2005/01/26/2003221083">Sports Quick Take.</a>”
+        <em>Taipei Times</em>, 26 Jan. 2005.
+
+        <p>
+          The World Cup ticket sales item reports the highest
+          advertised final price for 2006 and its U.S. dollar
+          equivalent.
+        </p>
+      </li>
+
+      <li>
+        “<a href="https://www.sanews.gov.za/node/12731">Sprint for 2010 World Cup Tickets Starts Friday.</a>”
+        <em>SAnews</em>, 2009.
+
+        <p>
+          Original 2010 ticketing reference recorded in the
+          historical dataset. The additional SAnews report
+          <a href="https://www.sanews.gov.za/world/global-rush-2010-tickets">
+            Global Rush for 2010 Tickets
+          </a>
+          corroborates the upper-end final price of $900.
+        </p>
+      </li>
+
+      <li>
+        Associated Press.
+        “<a href="https://www.si.com/soccer/2016/07/05/ap-soc-wcup-2018-tickets">FIFA Raises Ticket Prices for 2018 World Cup.</a>”
+        <em>Sports Illustrated</em>, 5 July 2016.
+
+        <p>
+          Provides directly comparable upper-end final ticket
+          price figures for the 2014 and 2018 tournaments.
+        </p>
+      </li>
+
+      <li>
+        “<a href="https://www.thenationalnews.com/sport/football/2022/01/20/how-to-get-tickets-to-the-fifa-world-cup-2022-in-qatar/">How to Get Tickets to the Fifa World Cup 2022 in Qatar.</a>”
+        <em>The National</em>, 20 Jan. 2022.
+
+        <p>
+          Ticketing reference recorded for the 2022 tournament
+          in the historical dataset.
+        </p>
+      </li>
+
+    </ul>
+
   </section>
 
+
   <section id="about">
+
     <h2>About us</h2>
+
     <ul class="people">
-      <li><strong>Mariana Castellanos</strong><br><span class="empty">Role</span></li>
-      <li><strong>Zegeng Cheng</strong><br><span class="empty">Role</span></li>
-      <li><strong>Krishiv Haranath</strong><br><span class="empty">Role</span></li>
-      <li><strong>Haruka Johnson</strong><br><span class="empty">Role</span></li>
-      <li><strong>Hazel Park</strong><br><span class="empty">Role</span></li>
+
+      <li>
+        <strong>Mariana Castellanos</strong><br>
+        <span class="empty">Role</span>
+      </li>
+
+      <li>
+        <strong>Zegeng Cheng</strong><br>
+        <span class="empty">Role</span>
+      </li>
+
+      <li>
+        <strong>Krishiv Haranath</strong><br>
+        <span class="empty">Role</span>
+      </li>
+
+      <li>
+        <strong>Haruka Johnson</strong><br>
+        <span class="empty">Role</span>:
+        Data analysis, visualization, and web development.
+
+        <p>
+          Fourth-year Electrical Engineering student at UCLA.
+          Contributions include international visitor arrivals
+          analysis, interactive map development, historical
+          ticket price research, international affordability
+          analysis, data visualization, and website theme
+          and accessibility improvements.
+        </p>
+      </li>
+
+      <li>
+        <strong>Hazel Park</strong><br>
+        <span class="empty">Role</span>
+      </li>
+
     </ul>
+
     <h3>AI statement</h3>
     <p class="todo">Update this before submitting. The data critique reports no AI use; if AI helped build or edit this site, say what it was used for.</p>
+
   </section>
+
 </main>
 
 <footer>© 2026 UCLA Digital Humanities 101 · Team C5</footer>
+
 </body>
 </html>
