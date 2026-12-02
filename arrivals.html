@@ -117,7 +117,34 @@ AFG,Afghanistan,2025-03,366</code></pre>
   <p>Mexico, a co-host, had the largest regional gain (+10.2%), and South America, home to some of the tournament’s best-traveled fan bases, rose 3.2%; Colombia (+17.3%) and Ecuador (+23.6%) led there. Africa fell the most (−13.0%), and Western Europe and Asia, the two largest overseas markets, both declined. Within Europe and Asia, several countries with qualified teams still sent fewer people: South Korea dropped 31.3%, France 20.7%, and Germany 16.7%.</p>
   <p>Some smaller qualifying nations show the World Cup effect most clearly. Arrivals from Morocco nearly doubled (9,360 to 18,537), Ghana rose 44.5%, and June arrivals from first-time qualifiers Uzbekistan and Curaçao were roughly four times their June 2025 levels. Others moved the opposite way: arrivals from Iran fell 28.4% and from Côte d’Ivoire about 68%. These are small numbers, so a few hundred travelers make a large percentage. The <a href="access.html">Access page</a> looks at whether entry restrictions help explain these drops.</p>
 
-  <div class="todo">[Haruka’s visualization of arrivals by continent goes here.]</div>
+  <figure class="panel">
+    <div class="tableauPlaceholder" id="viz1796177192661" style="position:relative">
+      <noscript>
+        <img alt="Bar chart of percentage change in U.S. visitor arrivals by region, June–July 2026 compared with June–July 2025"
+             src="https://public.tableau.com/static/images/To/TotalInternationalVisitorArrivalstotheU_S_January-July2025and2026_17961751685740/Sheet2/1_rss.png"
+             style="border:none;max-width:100%">
+      </noscript>
+      <object class="tableauViz" style="display:none;">
+        <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+        <param name="embed_code_version" value="3">
+        <param name="site_root" value="">
+        <param name="name" value="TotalInternationalVisitorArrivalstotheU_S_January-July2025and2026_17961751685740&#47;Sheet2">
+        <param name="tabs" value="no">
+        <param name="toolbar" value="no">
+        <param name="static_image" value="https://public.tableau.com/static/images/To/TotalInternationalVisitorArrivalstotheU_S_January-July2025and2026_17961751685740/Sheet2/1.png">
+        <param name="animate_transition" value="yes">
+        <param name="display_static_image" value="yes">
+        <param name="display_spinner" value="yes">
+        <param name="display_overlay" value="yes">
+        <param name="display_count" value="yes">
+        <param name="language" value="en-US">
+      </object>
+    </div>
+    <figcaption>
+      Percentage change in U.S. visitor arrivals by region, June–July 2025 vs. 2026.
+      Data: National Travel and Tourism Office (NTTO), I-94 arrivals. Chart: Haruka Johnson, Tableau Public.
+    </figcaption>
+  </figure>
 </section>
 </main>
 
@@ -129,6 +156,16 @@ AFG,Afghanistan,2025-03,366</code></pre>
   var scriptElement = document.createElement('script');
   scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
   vizElement.parentNode.insertBefore(scriptElement, vizElement);
+</script>
+
+<script>
+  var regionDiv = document.getElementById('viz1796177192661');
+  var regionViz = regionDiv.getElementsByTagName('object')[0];
+  regionViz.style.width = '100%';
+  regionViz.style.height = (regionDiv.offsetWidth * 0.75) + 'px';
+  var regionScript = document.createElement('script');
+  regionScript.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+  regionViz.parentNode.insertBefore(regionScript, regionViz);
 </script>
 
 <footer>© 2026 UCLA Digital Humanities 101 · Team C5</footer>
