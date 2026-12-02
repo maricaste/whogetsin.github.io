@@ -14,6 +14,45 @@
     return;
   }
 
+     /* Accessible historical ticket price table */
+  const historicalTable =
+    document.getElementById('historicalTicketTable');
+
+  if(historicalTable){
+    historicalTable.replaceChildren();
+
+    const formatUSD = value =>
+      value == null || String(value).trim() === '' ||
+      !Number.isFinite(Number(value))
+        ? 'No data'
+        : Number(value).toLocaleString('en-US', {
+            style: 'currency',
+            currency: 'USD'
+          });
+
+    [...rows].sort((a,b) => Number(a.date)-Number(b.date))
+      .forEach(r => {
+        const tr = document.createElement('tr');
+
+        const values = [
+          r.date,
+          formatUSD(r.price_usd),
+          formatUSD(r.price_adjusted_usd)
+        ];
+
+        values.forEach((value,i) => {
+          const cell = document.createElement(i === 0 ? 'th' : 'td');
+
+          if(i === 0) cell.scope = 'row';
+
+          cell.textContent = value;
+          tr.appendChild(cell);
+        });
+
+        historicalTable.appendChild(tr);
+      });
+  }
+
   const dates=[...new Set(rows.map(r=>r.date))]
     .sort((a,b)=>Number(a)-Number(b));
 
