@@ -1,6 +1,7 @@
 /* ==========================================================
    Who Gets In? — shared stylesheet for every page
-   Dark "match centre" theme: near-black, lime accent, gold labels
+   Dark "match centre" theme: soft dark green, muted lime,
+   gold labels, and high-contrast text
    Owner: one person. Need a change? Open a GitHub Issue.
    ========================================================== */
 
@@ -9,15 +10,15 @@
 
 /* ---------- Colors (change these to re-theme the whole site) ---------- */
 :root{
-  --bg:#0a0c0a;        /* page background */
-  --surface:#111511;   /* cards */
-  --surface-2:#171c17; /* card hover, inputs */
-  --line:#262c26;      /* borders */
-  --text:#eef2ec;      /* main text */
-  --muted:#8d968b;     /* secondary text */
-  --lime:#a6e33a;      /* accent: links, numbers, current page */
-  --gold:#e5b53a;      /* small uppercase labels, to-do boxes */
-  --red:#e5484d;       /* denied-entry cases */
+  --bg:#151915;        /* page background */
+  --surface:#1c211c;   /* cards */
+  --surface-2:#232a23; /* card hover, inputs */
+  --line:#353d35;      /* borders */
+  --text:#e1e7df;      /* main text */
+  --muted:#a9b3a6;     /* secondary text */
+  --lime:#b1d77a;      /* accent: links, numbers, current page */
+  --gold:#d6b66b;      /* small uppercase labels, to-do boxes */
+  --red:#f0787b;       /* denied-entry cases */
   --radius:14px;
   --sans:"Plus Jakarta Sans","Helvetica Neue",Arial,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
@@ -40,16 +41,16 @@ code{font-family:var(--mono);font-size:.85em;background:var(--surface-2);border:
 
 /* ---------- Nav bar ---------- */
 nav{position:sticky;top:0;z-index:1000;display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;
-    padding:.75rem 1.5rem;background:rgba(10,12,10,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    padding:.75rem 1.5rem;background:rgba(21,25,21,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav a{color:var(--muted);font-weight:500;font-size:.95rem;padding:.35rem .8rem;border-radius:999px}
 nav a:hover{color:var(--text);text-decoration:none;background:var(--surface-2)}
-nav a[aria-current="page"]{color:var(--lime);background:rgba(166,227,58,.08);box-shadow:inset 0 0 0 1px rgba(166,227,58,.35)}
+nav a[aria-current="page"]{color:var(--lime);background:rgba(177,215,122,.08);box-shadow:inset 0 0 0 1px rgba(177,215,122,.35)}
 
 /* ---------- Banner (a dark card with a green stadium glow) ---------- */
 .hero{position:relative;overflow:hidden;max-width:1100px;margin:1.5rem auto 0;padding:4.5rem 2rem 4rem;
       border:1px solid var(--line);border-radius:var(--radius);color:var(--text);text-align:center;
-      background:radial-gradient(ellipse 70% 90% at 50% 120%,rgba(166,227,58,.16),transparent 70%),
-                 radial-gradient(ellipse 60% 60% at 85% -10%,rgba(166,227,58,.08),transparent 70%),var(--surface)}
+      background:radial-gradient(ellipse 70% 90% at 50% 120%,rgba(177,215,122,.16),transparent 70%),
+                 radial-gradient(ellipse 60% 60% at 85% -10%,rgba(177,215,122,.08),transparent 70%),var(--surface)}
 .hero>div{max-width:760px;margin:0 auto}
 .hero h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1;margin:0 0 1rem;font-weight:800;letter-spacing:-.03em;color:var(--text)}
 .hero p{max-width:36rem;margin:0 auto;font-size:1.15rem;color:var(--muted)}
@@ -57,14 +58,15 @@ nav a[aria-current="page"]{color:var(--lime);background:rgba(166,227,58,.08);box
 .hero.small>div{max-width:960px}
 .hero.small h1{font-size:clamp(2rem,5vw,3rem)}
 .hero.small p{margin:0}
+
 /* "ADMITTED?" becomes a gold badge */
-.stamp{display:inline-block;margin-bottom:1.6rem;padding:.35rem 1rem;border:1px solid rgba(229,181,58,.6);border-radius:999px;
-       background:rgba(229,181,58,.08);color:var(--gold);font:700 .85rem var(--mono);letter-spacing:.14em}
+.stamp{display:inline-block;margin-bottom:1.6rem;padding:.35rem 1rem;border:1px solid rgba(214,182,107,.6);border-radius:999px;
+       background:rgba(214,182,107,.08);color:var(--gold);font:700 .85rem var(--mono);letter-spacing:.14em}
 
 /* ---------- Page sections ---------- */
 section{max-width:1100px;margin:0 auto;padding:3.5rem 1.5rem 1rem}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin:1.2rem 0}
-.todo{background:rgba(229,181,58,.06);border:1px dashed rgba(229,181,58,.5);border-radius:10px;padding:.7rem .9rem;font-size:.92rem;color:#e9d9ae}
+.todo{background:rgba(214,182,107,.06);border:1px dashed rgba(214,182,107,.5);border-radius:10px;padding:.7rem .9rem;font-size:.92rem;color:#e9d9ae}
 
 /* ---------- Home: research questions + page links ---------- */
 /* Gold, spaced-out monospace labels, like "2026 GOLDEN BOOT" */
@@ -85,6 +87,10 @@ ol.rq li::marker{font-family:var(--mono);color:var(--lime);font-weight:700}
 #map{height:460px;border:1px solid var(--line);border-radius:var(--radius);background:#0e130f}
 .controls{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin:.8rem 0;font-family:var(--mono);font-size:.9rem}
 .controls input[type=range]{flex:1;min-width:200px;accent-color:var(--lime)}
+.legend{font:.8rem var(--mono);background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;line-height:1.6}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.leaflet-tooltip{background:var(--surface);color:var(--text);border:1px solid var(--line);font-family:var(--sans)}
+
 /* ---------- Tickets: price selector ---------- */
 #priceMode{
   background:var(--surface-2);
@@ -106,9 +112,6 @@ ol.rq li::marker{font-family:var(--mono);color:var(--lime);font-weight:700}
   outline:2px solid var(--lime);
   outline-offset:3px;
 }
-.legend{font:.8rem var(--mono);background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;line-height:1.6}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:middle}
-.leaflet-tooltip{background:var(--surface);color:var(--text);border:1px solid var(--line);font-family:var(--sans)}
 
 /* ---------- Access + Stories: cards ---------- */
 .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
@@ -125,5 +128,31 @@ ol.rq li::marker{font-family:var(--mono);color:var(--lime);font-weight:700}
 /* ---------- Footer ---------- */
 footer{max-width:1100px;margin:3rem auto 2rem;padding:1.2rem 1.5rem;border-top:1px solid var(--line);color:var(--muted);font:.8rem var(--mono);letter-spacing:.04em}
 
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media (max-width:640px){.hero{margin:1rem 1rem 0;padding:3rem 1.25rem}.explore li+li{border-left:0;border-top:1px solid var(--line)}}
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+
+/* ---------- Mobile responsiveness ---------- */
+@media (max-width:640px){
+  .hero{
+    margin:1rem 1rem 0;
+    padding:3rem 1.25rem;
+  }
+  .explore li+li{
+    border-left:0;
+    border-top:1px solid var(--line);
+  }
+}
+
+/* ---------- Accessible links and navigation ---------- */
+main p a{
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+
+nav a[aria-current="page"]{
+  text-decoration:underline;
+  text-underline-offset:4px;
+  font-weight:700;
+}
