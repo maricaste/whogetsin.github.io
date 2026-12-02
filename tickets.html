@@ -28,11 +28,16 @@
 
 <main>
   <section id="tickets">
-    <h2>How ticket prices moved</h2>
-    <p>Face-value prices and resale prices tell different stories about who could afford a seat. This chart plots both over time by ticket category.</p>
-    <div class="panel"><canvas id="ticketChart" height="120" role="img" aria-label="Line chart of World Cup ticket prices over time by category"></canvas></div>
-    <p id="ticketStatus" class="empty"></p>
-    <div class="todo">To fill this in: add rows to <code>data/tickets.csv</code> (columns: <code>date,category,price_usd,source</code>). Record the source for every row so the chart can be cited.</div>
+    <h2>Historical World Cup final ticket prices</h2>
+    <p>This visualization compares advertised ticket prices for the highest-priced standard seating category at World Cup finals from 1994 to 2026, providing historical context for the financial barriers to attending the tournament.</p>
+    <div class="panel">
+      <canvas id="ticketChart" height="120" role="img"
+        aria-label="Line chart comparing Category 1 World Cup final ticket prices from 1994 to 2026, showing a sharp increase in 2026.">
+        </canvas>
+    </div>
+    <p id="ticketStatus" class="empty" role="status"></p>
+    <p><strong>Data note:</strong> Prices are expressed in nominal U.S. dollars and are not adjusted for inflation. Historical prices converted from foreign currencies are approximate. The 2026 value represents initial advertised pricing rather than subsequent increases under variable pricing.</p>
+    <p>Sources: <a href="data/tickets.csv">Historical ticket price data and individual sources (CSV)</a>.</p>
   </section>
 </main>
 
