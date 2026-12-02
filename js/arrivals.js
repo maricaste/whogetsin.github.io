@@ -14,7 +14,7 @@
   let data=[];
   try{data=parseCSV(await load('data/arrivals.csv'))}catch(e){}
   const by={};data.forEach(d=>{(by[d.iso3]=by[d.iso3]||{name:d.country})[d.month]=+d.arrivals});
-  const months=[...new Set(data.map(d=>d.month).filter(m=>m.startsWith('2026')))].sort();
+  const months=[...new Set(data.map(d=>d.month).filter(m=>m.startsWith('2026')&&m<='2026-08'))].sort();
   if(!months.length){label.textContent="No data yet";status.textContent="Add rows to data/arrivals.csv to see the map shaded.";}
   slider.max=Math.max(months.length-1,0);
   const names=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
