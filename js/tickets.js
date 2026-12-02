@@ -2,6 +2,7 @@
    Reads data/tickets.csv: date,category,price_usd,source */
 (async function(){
   const s=document.getElementById('ticketStatus');
+   const priceMode=document.getElementById('priceMode');
   let rows=[];
 
   try{
@@ -20,8 +21,21 @@
 
   const pal=['#4292c6','#e6550d','#a3e635',
              '#d9a520','#9ecae1','#8a5a9e'];
+   function getPrices(category,column){
+      return dates.map(d=>{
+         const r=rows.find(x=>x.date===d&&x.category===category);
+         const value=r?.[column];
+         
+         if(value==null ||
+            String(value).trim()==='' ||
+            !Number.isFinite(Number(value))){
+            return null;
+         }
+         return Number(value);
+      });
+   }
 
-  new Chart(document.getElementById('ticketChart'),{
+  const chart=new Chart(document.getElementById('ticketChart'),{
     type:'line',
 
     data:{
@@ -41,17 +55,8 @@
          pointBorderColor:dates.map(d=>d==='2026'?'#fdae6b':pal[i%pal.length]),
          pointHoverRadius:8,
 
-        data:dates.map(d=>{
-          const r=rows.find(x=>x.date===d&&x.category===c);
-
-          if(!r || r.price_usd==null ||
-             String(r.price_usd).trim()==='' ||
-             !Number.isFinite(Number(r.price_usd))){
-            return null;
-          }
-
-          return Number(r.price_usd);
-        })
+         data:getPrices(c,priceMode?.value || 'price_usd')
+         
       }))
     },
 
@@ -89,12 +94,15 @@
         },
 
         y:{
-          beginAtZero:true,
-          title:{
-            display:true,
-            text:'Ticket price (nominal USD)',
-            color:'#eef2ec'
-          },
+           beginAtZero:true,
+           suggestedMax:7000,
+           title:{
+              display:true,
+              text:priceMode?.value==='price_adjusted_usd'
+                 ? 'Ticket price (July 2026 USD)'
+                 : 'Ticket price (nominal USD)',
+              color:'#eef2ec'
+           },
           ticks:{
             color:'#eef2ec',
             callback:value=>'$'+value.toLocaleString('en-US')
@@ -103,5 +111,20 @@
         }
       }
     }
+  });
+
+  priceMode?.addEventListener('change',()=>{
+    const column=priceMode.value;
+
+    chart.data.datasets.forEach((dataset,i)=>{
+      dataset.data=getPrices(cats[i],column);
+    });
+
+    chart.options.scales.y.title.text=
+      column==='price_adjusted_usd'
+        ? 'Ticket price (July 2026 USD)'
+        : 'Ticket price (nominal USD)';
+
+    chart.update();
   });
 })();
