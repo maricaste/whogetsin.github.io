@@ -156,3 +156,17 @@ nav a[aria-current="page"]{
   text-underline-offset:4px;
   font-weight:700;
 }
+
+/* ---------- Home banner photo ---------- */
+#home{
+  background:
+    linear-gradient(rgba(10,14,18,.55), rgba(10,14,18,.80)),
+    url("../images/opening-ceremony.jpg") center 40% / cover no-repeat;
+  min-height:480px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+#home h1{text-shadow:0 2px 12px rgba(0,0,0,.6)}
+#home p{color:#e6ece8;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+#home .credit{font-size:.8rem;margin-top:2rem;opacity:.85}
