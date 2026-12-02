@@ -8,7 +8,120 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+
+<style>
+  /* Affordability visualization controls */
+  #affordability select{
+    background:var(--surface-2);
+    color:var(--text);
+    border:1px solid var(--muted);
+    border-radius:8px;
+    padding:.6rem .9rem;
+    font:inherit;
+    color-scheme:dark;
+    cursor:pointer;
+    max-width:100%;
+  }
+
+  #affordability select:hover{
+    border-color:var(--lime);
+  }
+
+  #affordability select:focus-visible,
+  #affordability summary:focus-visible{
+    outline:2px solid var(--lime);
+    outline-offset:3px;
+  }
+
+  #affordability .filter-group{
+    display:flex;
+    flex-direction:column;
+    gap:.4rem;
+  }
+
+  #affordability .controls{
+    align-items:flex-end;
+    gap:1rem;
+  }
+
+  #affordability .chart-container{
+    position:relative;
+    width:100%;
+  }
+
+  #affordability summary{
+    cursor:pointer;
+    color:var(--lime);
+    font-weight:700;
+    padding:.5rem 0;
+  }
+
+  #affordability .table-container{
+    overflow-x:auto;
+    margin-top:1rem;
+  }
+
+  #affordability table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:.9rem;
+    font-variant-numeric:tabular-nums;
+  }
+
+  #affordability th,
+  #affordability td{
+    padding:.7rem .8rem;
+    border-bottom:1px solid var(--line);
+    text-align:left;
+  }
+
+  #affordability thead{
+    background:var(--surface-2);
+  }
+
+  #affordability tbody tr:nth-child(even){
+    background:var(--surface);
+  }
+
+  #affordability caption{
+    text-align:left;
+    color:var(--muted);
+    padding:.5rem 0 1rem;
+  }
+
+  #affordability .chart-key{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1.2rem;
+    font-size:.85rem;
+    margin:1rem 0;
+  }
+
+  #affordability .chart-key span{
+    display:inline-flex;
+    align-items:center;
+    gap:.5rem;
+  }
+
+  #affordability .chart-key i{
+    display:inline-block;
+    width:14px;
+    height:14px;
+    border-radius:3px;
+  }
+
+  @media (max-width:640px){
+    #affordability .filter-group{
+      width:100%;
+    }
+
+    #affordability select{
+      width:100%;
+    }
+  }
+</style>
 </head>
+
 <body>
 <nav aria-label="Main">
   <a href="index.html">Home</a>
@@ -27,56 +140,321 @@
 </header>
 
 <main>
+
+  <!-- Historical ticket price visualization -->
   <section id="tickets">
     <h2>Historical World Cup final ticket prices</h2>
-    <p>This visualization compares advertised ticket prices for the highest-priced standard seating category at World Cup finals from 1994 to 2026, providing historical context for the financial barriers to attending the tournament.</p>
-<div class="controls">
-  <label for="priceMode">Price comparison:</label>
-  <select id="priceMode">
-    <option value="price_usd">Nominal USD</option>
-    <option value="price_adjusted_usd">Inflation-adjusted USD</option>
-  </select>
-</div>
 
-<div class="panel">
-  <canvas id="ticketChart" height="120" role="img"
-    aria-label="Line chart comparing nominal or inflation-adjusted Category 1 World Cup final ticket prices from 1994 to 2026, showing a sharp increase in 2026.">
-  </canvas>
-</div>
+    <p>
+      This visualization compares advertised ticket prices for the
+      highest-priced standard seating category at World Cup finals
+      from 1994 to 2026, providing historical context for the financial
+      barriers to attending the tournament.
+    </p>
+
+    <div class="controls">
+      <label for="priceMode">Price comparison:</label>
+      <select id="priceMode">
+        <option value="price_usd">Nominal USD</option>
+        <option value="price_adjusted_usd">
+          Inflation-adjusted USD
+        </option>
+      </select>
+    </div>
+
+    <div class="panel">
+      <canvas id="ticketChart" height="120" role="img"
+        aria-label="Line chart comparing nominal or inflation-adjusted Category 1 World Cup final ticket prices from 1994 to 2026, showing a sharp increase in 2026.">
+      </canvas>
+    </div>
+
     <p id="ticketStatus" class="empty" role="status"></p>
-    <p><strong>Data note:</strong> Nominal prices represent reported advertised ticket prices. Inflation-adjusted prices are expressed in July 2026 U.S. dollars using the July Consumer Price Index for All Urban Consumers (CPI-U) of each tournament year as a consistent benchmark rather than the exact ticket sale date. Historical currency conversions are approximate. The 2026 value represents initial advertised pricing rather than subsequent increases under variable pricing.</p>
-    <p>Inflation data: <a href="https://fred.stlouisfed.org/series/CPIAUCNS">U.S. Bureau of Labor Statistics, CPI-U, via FRED</a>.</p>
-    <p><a href="data/tickets.csv" download>Download the ticket price dataset (CSV)</a></p>
+
+    <p>
+      <strong>Data note:</strong> Nominal prices represent reported
+      advertised ticket prices. Inflation-adjusted prices are expressed
+      in July 2026 U.S. dollars using the July Consumer Price Index
+      for All Urban Consumers (CPI-U) of each tournament year as a
+      consistent benchmark rather than the exact ticket sale date.
+      Historical currency conversions are approximate. The 2026
+      value represents initial advertised pricing rather than
+      subsequent increases under variable pricing.
+    </p>
+
+    <p>
+      Inflation data:
+      <a href="https://fred.stlouisfed.org/series/CPIAUCNS">
+        U.S. Bureau of Labor Statistics, CPI-U, via FRED
+      </a>.
+    </p>
+
+    <p>
+      <a href="data/tickets.csv" download>
+        Download the ticket price dataset (CSV)
+      </a>
+    </p>
 
     <h3>Rising ticket prices and financial accessibility</h3>
 
-<p>
-  The historical ticket price data reveals a substantial increase
-  in the advertised price of the highest-priced standard seating
-  category for World Cup finals, particularly in 2026. The reported
-  price increased from $1,606 in 2022 to $6,730 in 2026, representing
-  a nominal increase of approximately 319%. This substantial increase
-  persists even after accounting for inflation.
-</p>
+    <p>
+      The historical ticket price data reveals a substantial increase
+      in the advertised price of the highest-priced standard seating
+      category for World Cup finals, particularly in 2026. The reported
+      price increased from $1,606 in 2022 to $6,730 in 2026, representing
+      a nominal increase of approximately 319%. This substantial increase
+      persists even after accounting for inflation.
+    </p>
 
-<p>
-  Rising ticket prices highlight the potential financial barriers
-  faced by international fans, especially when combined with airfare,
-  accommodation, and visa-related expenses. Although the expansion
-  of the World Cup increased opportunities for national teams to
-  participate, financial accessibility remains an important consideration
-  for their supporters.
-</p>
+    <p>
+      Rising ticket prices highlight the potential financial barriers
+      faced by international fans, especially when combined with airfare,
+      accommodation, and visa-related expenses. Although the expansion
+      of the World Cup increased opportunities for national teams to
+      participate, financial accessibility remains an important consideration
+      for their supporters.
+    </p>
 
-<p>
-  However, this dataset represents only the highest-priced standard
-  seating category at the final. It does not capture more affordable
-  seating categories, prices for other matches, or differences in
-  individual income and purchasing power. Therefore, these findings
-  illustrate a potential economic barrier rather than directly
-  measuring who could afford to attend the tournament.
-</p>
+    <p>
+      However, this dataset represents only the highest-priced standard
+      seating category at the final. It does not capture more affordable
+      seating categories, prices for other matches, or differences in
+      individual income and purchasing power. Therefore, these findings
+      illustrate a potential economic barrier rather than directly
+      measuring who could afford to attend the tournament.
+    </p>
   </section>
+
+  <!-- International affordability visualization -->
+  <section id="affordability">
+
+    <h2>The unequal cost of attending the World Cup</h2>
+
+    <p>
+      Although advertised ticket prices are expressed in the same
+      currency, their relative financial burden differs across
+      economies. This visualization compares two initial advertised
+      2026 World Cup ticket price benchmarks with the 2025 gross
+      national income (GNI) per capita associated with each of the
+      48 participating teams.
+    </p>
+
+    <p>
+      Select a ticket price, football confederation, and sorting
+      method to explore differences in relative ticket costs.
+      A value of 100% indicates that the ticket price is equivalent
+      to an economy's annual GNI per capita.
+    </p>
+
+    <div class="controls">
+
+      <div class="filter-group">
+        <label for="affordabilityPrice">Ticket price:</label>
+        <select id="affordabilityPrice">
+          <option value="6730">
+            $6,730 — Initial upper-end final ticket
+          </option>
+          <option value="60">
+            $60 — Initial starting group-stage price
+          </option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="affordabilityRegion">Confederation:</label>
+        <select id="affordabilityRegion">
+          <option value="all">All teams</option>
+          <option value="AFC">AFC — Asia</option>
+          <option value="CAF">CAF — Africa</option>
+          <option value="CONCACAF">
+            CONCACAF — North America, Central America and Caribbean
+          </option>
+          <option value="CONMEBOL">CONMEBOL — South America</option>
+          <option value="OFC">OFC — Oceania</option>
+          <option value="UEFA">UEFA — Europe</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="affordabilitySort">Relative ticket cost:</label>
+        <select id="affordabilitySort">
+          <option value="descending">Highest first</option>
+          <option value="ascending">Lowest first</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="affordabilityCount">Display:</label>
+        <select id="affordabilityCount">
+          <option value="10">10 teams</option>
+          <option value="20">20 teams</option>
+          <option value="all">All teams</option>
+        </select>
+      </div>
+
+    </div>
+
+    <div class="panel">
+      <div class="chart-container">
+        <canvas id="affordabilityChart" role="img"
+          aria-label="Horizontal bar chart comparing World Cup ticket prices as a percentage of 2025 GNI per capita across participating teams.">
+        </canvas>
+      </div>
+
+      <div class="chart-key" aria-label="Chart legend">
+        <span>
+          <i style="background:#4292c6" aria-hidden="true"></i>
+          Below 100% of annual GNI per capita
+        </span>
+        <span>
+          <i style="background:#fdae6b" aria-hidden="true"></i>
+          100% or more of annual GNI per capita
+        </span>
+      </div>
+    </div>
+
+    <p id="affordabilityStatus" class="empty" role="status"></p>
+
+    <details class="panel">
+      <summary>View affordability data table</summary>
+
+      <div class="table-container" tabindex="0"
+        role="region" aria-label="Scrollable affordability data table">
+
+        <table>
+          <caption>
+            2025 GNI per capita and relative ticket costs for all
+            teams in the selected confederation. Values update
+            according to the selected ticket price.
+          </caption>
+
+          <thead>
+            <tr>
+              <th scope="col">Team</th>
+              <th scope="col">2025 GNI per capita (USD)</th>
+              <th scope="col">Relative ticket cost</th>
+              <th scope="col">Data status</th>
+            </tr>
+          </thead>
+
+          <tbody id="affordabilityTable"></tbody>
+        </table>
+
+      </div>
+    </details>
+
+    <h3>Methodology</h3>
+
+    <p>
+      Relative ticket cost is calculated by dividing the selected
+      advertised ticket price in U.S. dollars by the corresponding
+      economy's 2025 GNI per capita in current U.S. dollars using
+      the World Bank's Atlas method, then multiplying by 100.
+      The resulting percentage provides a standardized comparison
+      of ticket prices relative to national income levels.
+    </p>
+
+    <p class="panel">
+      <strong>Relative ticket cost (%)</strong> =
+      (Ticket price ÷ 2025 GNI per capita) × 100
+    </p>
+
+    <p>
+      All 48 participating teams are included to avoid arbitrary
+      country selection. Of these, 45 teams have directly corresponding
+      2025 World Bank values, while England and Scotland use the
+      United Kingdom's GNI per capita as a proxy. Curaçao is retained
+      in the dataset but has no available 2025 value and is therefore
+      not assigned a numerical affordability percentage.
+    </p>
+
+    <h3>Interpreting differences in financial accessibility</h3>
+
+    <p>
+      The comparison demonstrates substantial differences in relative
+      ticket costs across participating teams. Based on the initial
+      advertised upper-end final ticket price of $6,730, the cost
+      represents approximately 935% of the Democratic Republic of
+      the Congo's 2025 GNI per capita, compared with approximately
+      7.6% of that of the United States.
+    </p>
+
+    <p>
+      For 15 of the 47 teams with available income values, this
+      ticket price is equivalent to or exceeds the corresponding
+      economy's annual GNI per capita. These differences illustrate
+      how a ticket with the same advertised price can represent
+      substantially different relative economic burdens.
+    </p>
+
+    <p>
+      Even though lower-priced tickets were also advertised, the
+      availability of affordable seats cannot be determined from
+      these benchmarks alone. Financial barriers may be further
+      amplified by transportation, accommodation, and visa-related
+      expenses, particularly for international visitors.
+    </p>
+
+    <h3>Data limitations</h3>
+
+    <p>
+      GNI per capita is an aggregate economic indicator rather than
+      a measure of individual salary, household income, disposable
+      income, or actual purchasing ability. It does not capture income
+      inequality within economies or differences in local purchasing
+      power. The comparison therefore serves as a proxy for relative
+      economic barriers rather than a direct measurement of individual
+      affordability.
+    </p>
+
+    <p>
+      The $60 and $6,730 ticket prices represent initial advertised
+      benchmarks for different matches and seating categories.
+      They do not represent the full distribution of ticket prices,
+      actual prices paid by spectators, or subsequent changes under
+      variable pricing. Furthermore, participation by a national
+      team does not imply that all its supporters reside in the
+      corresponding economy.
+    </p>
+
+    <h3>Data sources</h3>
+
+    <ul>
+      <li>
+        <a href="https://data.worldbank.org/indicator/NY.GNP.PCAP.CD">
+          World Bank — GNI per capita, Atlas method (current US$)
+        </a>.
+        Indicator NY.GNP.PCAP.CD, reference year 2025.
+      </li>
+
+      <li>
+        <a href="https://www.fifa.com/en/articles/world-cup-2026-who-has-qualified">
+          FIFA — 2026 World Cup participating teams
+        </a>.
+      </li>
+
+      <li>
+        <a href="https://www.reuters.com/sports/soccer/fifa-use-dynamic-pricing-world-cup-ticket-sales-with-seats-starting-60-2025-09-03/">
+          Reuters — Initial 2026 World Cup ticket pricing
+        </a>.
+        September 3, 2025.
+      </li>
+    </ul>
+
+    <p>
+      <a href="data/affordability.csv" download>
+        Download the affordability dataset (CSV)
+      </a>
+    </p>
+
+    <p>
+      Explore additional barriers to World Cup participation on the
+      <a href="access.html">Access</a> page and compare international
+      visitor trends on the
+      <a href="arrivals.html">Arrivals</a> page.
+    </p>
+
+  </section>
+
 </main>
 
 <footer>© 2026 UCLA Digital Humanities 101 · Team C5</footer>
@@ -84,5 +462,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <script src="js/common.js"></script>
 <script src="js/tickets.js"></script>
+<script src="js/affordability.js"></script>
+
 </body>
 </html>
