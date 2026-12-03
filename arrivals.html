@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,8 +10,91 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+
+<style>
+  .arrivals-chart {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    height: 390px;
+  }
+
+  .arrivals-chart.regional {
+    height: 420px;
+  }
+
+  .chart-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .65rem 1.2rem;
+    justify-content: center;
+    margin: .5rem 0 1rem;
+    color: var(--muted);
+    font-size: .85rem;
+  }
+
+  .chart-key span {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+  }
+
+  .chart-key i {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+  }
+
+  .chart-data {
+    margin-top: .8rem;
+    color: var(--muted);
+    font-size: .85rem;
+  }
+
+  .chart-data summary {
+    cursor: pointer;
+    color: var(--lime);
+  }
+
+  .chart-data table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: .6rem 0;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .chart-data th,
+  .chart-data td {
+    padding: .3rem .4rem;
+    border-bottom: 1px solid var(--line);
+    text-align: right;
+  }
+
+  .chart-data th:first-child,
+  .chart-data td:first-child {
+    text-align: left;
+  }
+
+  @media (max-width: 600px) {
+    .arrivals-chart {
+      height: 320px;
+    }
+
+    .arrivals-chart.regional {
+      height: 410px;
+    }
+
+    .chart-data th,
+    .chart-data td {
+      padding: .3rem .15rem;
+    }
+  }
+</style>
 </head>
+
 <body>
+
 <nav aria-label="Main">
   <a href="index.html">Home</a>
   <a href="arrivals.html" aria-current="page">Arrivals</a>
@@ -28,21 +112,31 @@
 </header>
 
 <main>
+
   <section id="map-section">
     <h2>Arrivals by country, month by month</h2>
+
     <p>Each country is shaded by the change in arrivals compared with the same month in 2025. Move the slider to step through the months.</p>
+
     <div class="controls">
       <label for="month">Month:</label>
       <input type="range" id="month" min="0" max="0" value="0" aria-describedby="monthLabel">
       <strong id="monthLabel">Loading…</strong>
     </div>
+
     <div id="map" role="img" aria-label="World map shading each country by percent change in U.S. visitor arrivals compared with the same month in 2025"></div>
+
     <p id="mapStatus" class="empty"></p>
+
     <p>I-94 counts record entry, not purpose or destination. A rise in June or July does not by itself mean those travelers came for the tournament, and monthly totals can’t separate match days from the weeks between them.</p>
+
     <details class="panel">
       <summary><strong>How were the percentages calculated?</strong></summary>
+
       <p>Each country’s color is its arrivals in a given 2026 month compared with the same month in 2025: (2026 − 2025) ÷ 2025. Comparing like months removes ordinary seasonal swings, such as summer always being busier than February. The counts come from the National Travel and Tourism Office’s I-94 program and cover visitors staying at least one night. We first built this map in Tableau, then rebuilt it with Leaflet so it could sit directly on this page with the month slider.</p>
+
       <p>Data sample:</p>
+
       <pre><code>iso3,country,month,arrivals
 AFG,Afghanistan,2025-01,347
 AFG,Afghanistan,2025-02,303
@@ -50,107 +144,529 @@ AFG,Afghanistan,2025-03,366</code></pre>
     </details>
   </section>
 
+
   <section id="totals">
-  <h2>Total arrivals, January–July 2025 vs. 2026</h2>
-  <p>Research on mega-events finds that hosting usually lifts visitor numbers in the event year: Fourie and Santana-Gallego (2011) measured an average 8.1% increase, and Vierhaus (2018) about 12.7% for World Cup hosts. If the 2026 tournament followed that pattern, June and July 2026 should stand well above the same months in 2025. The chart below tests that expectation.</p>
 
-  <figure class="panel">
-    <div class="tableauPlaceholder" id="viz1796175362514" style="position:relative">
-      <noscript>
-        <img alt="Chart comparing total international visitor arrivals to the U.S. for each month, January to July, in 2025 and 2026"
-             src="https://public.tableau.com/static/images/To/TotalInternationalVisitorArrivalstotheU_S_January-July2025and2026_17961751685740/Dashboard1/1_rss.png"
-             style="border:none;max-width:100%">
-      </noscript>
-      <object class="tableauViz" style="display:none;">
-        <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
-        <param name="embed_code_version" value="3">
-        <param name="site_root" value="">
-        <param name="name" value="TotalInternationalVisitorArrivalstotheU_S_January-July2025and2026_17961751685740&#47;Dashboard1">
-        <param name="tabs" value="no">
-        <param name="toolbar" value="no">
-        <param name="static_image" value="https://public.tableau.com/static/images/To/TotalInternationalVisitorArrivalstotheU_S_January-July2025and2026_17961751685740/Dashboard1/1.png">
-        <param name="animate_transition" value="yes">
-        <param name="display_static_image" value="yes">
-        <param name="display_spinner" value="yes">
-        <param name="display_overlay" value="yes">
-        <param name="display_count" value="yes">
-        <param name="language" value="en-US">
-      </object>
-    </div>
-    <figcaption>
-      Total international visitor arrivals to the U.S., January–July 2025 and 2026.
-      Data: National Travel and Tourism Office (NTTO), I-94 arrivals. Chart: [team member name], Tableau Public.
-    </figcaption>
-  </figure>
+    <h2>Total arrivals, January–July 2025 vs. 2026</h2>
 
-  <p>The tournament months barely moved the national total. About 11.66 million visitors arrived in June and July 2026, compared with 11.53 million in 2025, an increase of 1.2%. June rose 2.7%, from 5.28 million to 5.42 million, while July was essentially flat (6.25 million both years). Across January to July as a whole, 2026 ended 0.3% below 2025. June’s gain was also no larger than those in March (+2.0%) and May (+2.3%), months with no matches.</p>
-  <p>That bump is far smaller than the 8–13% the literature leads us to expect. One caution: June and July 2025 were already 6–9% below 2024, so 2026 is being compared with a weak baseline. Even against that low bar, the World Cup did not produce a clear surge in arrivals.</p>
-</section>
+    <p>Research on mega-events finds that hosting usually lifts visitor numbers in the event year: Fourie and Santana-Gallego (2011) measured an average 8.1% increase, and Vierhaus (2018) about 12.7% for World Cup hosts. If the 2026 tournament followed that pattern, June and July 2026 should stand well above the same months in 2025. The chart below tests that expectation.</p>
 
-<section id="regions">
-  <h2>How did these compare by region?</h2>
-  <p>The flat national total hides very different stories by region. Travelers from countries close to the host cities, or with large teams of traveling fans, increased, while most overseas regions sent fewer visitors than the year before.</p>
+    <figure class="panel">
 
-   <figure class="panel">
-    <div class="tableauPlaceholder" id="viz1796177192661" style="position:relative">
-      <noscript>
-        <img alt="Bar chart of percentage change in U.S. visitor arrivals by region, June–July 2026 compared with June–July 2025"
-             src="https://public.tableau.com/static/images/To/TotalInternationalVisitorArrivalstotheU_S_January-July2025and2026_17961751685740/Sheet2/1_rss.png"
-             style="border:none;max-width:100%">
-      </noscript>
-      <object class="tableauViz" style="display:none;">
-        <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
-        <param name="embed_code_version" value="3">
-        <param name="site_root" value="">
-        <param name="name" value="TotalInternationalVisitorArrivalstotheU_S_January-July2025and2026_17961751685740&#47;Sheet2">
-        <param name="tabs" value="no">
-        <param name="toolbar" value="no">
-        <param name="static_image" value="https://public.tableau.com/static/images/To/TotalInternationalVisitorArrivalstotheU_S_January-July2025and2026_17961751685740/Sheet2/1.png">
-        <param name="animate_transition" value="yes">
-        <param name="display_static_image" value="yes">
-        <param name="display_spinner" value="yes">
-        <param name="display_overlay" value="yes">
-        <param name="display_count" value="yes">
-        <param name="language" value="en-US">
-      </object>
-    </div>
-    <figcaption>
-      Percentage change in U.S. visitor arrivals by region, June–July 2025 vs. 2026.
-      Data: National Travel and Tourism Office (NTTO), I-94 arrivals. Chart: Haruka Johnson, Tableau Public.
-    </figcaption>
-  </figure>
+      <div class="chart-key" aria-hidden="true">
+        <span>
+          <i style="background:#d6b66b"></i>
+          2025
+        </span>
 
-  <p> Some of the clear findings of this graph are that between June and July 2025 and the same period in 2026, U.S. visitor arrivals grew only from the Middle East (+9.86%), North America (+7.79%), and South America (+3.16%), while declining across all other world regions, led by the sharpest drops from Africa (-12.96%) and Central America (-9.41%). Looking into specific countries, Mexico, a co-host, had the largest regional gain (+10.2%), and South America, home to some of the tournament’s best-traveled fan bases, rose 3.2%; Colombia (+17.3%) and Ecuador (+23.6%) led there. Africa fell the most (−13.0%), and Western Europe and Asia, the two largest overseas markets, both declined. Within Europe and Asia, several countries with qualified teams still sent fewer people: South Korea dropped 31.3%, France 20.7%, and Germany 16.7%.</p>
-  <p>Some smaller qualifying nations show the World Cup effect most clearly. Arrivals from Morocco nearly doubled (9,360 to 18,537), Ghana rose 44.5%, and June arrivals from first-time qualifiers Uzbekistan and Curaçao were roughly four times their June 2025 levels. Others moved the opposite way: arrivals from Iran fell 28.4% and from Côte d’Ivoire about 68%. These are small numbers, so a few hundred travelers make a large percentage. The <a href="access.html">Access page</a> looks at whether entry restrictions help explain these drops.</p>
+        <span>
+          <i style="background:#b1d77a"></i>
+          2026
+        </span>
 
- 
-</section>
+        <span>
+          <i style="background:rgba(177,215,122,.13);border:1px solid #b1d77a"></i>
+          World Cup months
+        </span>
+      </div>
+
+      <div class="arrivals-chart">
+        <canvas id="totalsChart"
+                role="img"
+                aria-label="Monthly visitor arrivals in 2025 and 2026 from January to July, with June and July highlighted. Exact values are in the data table below.">
+        </canvas>
+      </div>
+
+      <figcaption>
+        Total international visitor arrivals to the U.S., January–July 2025 and 2026.
+        Source: National Travel and Tourism Office (NTTO), I-94 arrivals.
+      </figcaption>
+
+      <details class="chart-data">
+        <summary>View chart data</summary>
+
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Month</th>
+              <th scope="col">2025</th>
+              <th scope="col">2026</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <th scope="row">January</th>
+              <td>5,606,123</td>
+              <td>5,412,343</td>
+            </tr>
+
+            <tr>
+              <th scope="row">February</th>
+              <td>4,645,699</td>
+              <td>4,660,883</td>
+            </tr>
+
+            <tr>
+              <th scope="row">March</th>
+              <td>5,426,751</td>
+              <td>5,537,310</td>
+            </tr>
+
+            <tr>
+              <th scope="row">April</th>
+              <td>5,973,368</td>
+              <td>5,645,630</td>
+            </tr>
+
+            <tr>
+              <th scope="row">May</th>
+              <td>5,630,766</td>
+              <td>5,761,256</td>
+            </tr>
+
+            <tr>
+              <th scope="row">June</th>
+              <td>5,275,537</td>
+              <td>5,415,892</td>
+            </tr>
+
+            <tr>
+              <th scope="row">July</th>
+              <td>6,252,054</td>
+              <td>6,248,242</td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+
+    </figure>
+
+    <p>The tournament months barely moved the national total. About 11.66 million visitors arrived in June and July 2026, compared with 11.53 million in 2025, an increase of 1.2%. June rose 2.7%, from 5.28 million to 5.42 million, while July was essentially flat (6.25 million both years). Across January to July as a whole, 2026 ended 0.3% below 2025. June’s gain was also no larger than those in March (+2.0%) and May (+2.3%), months with no matches.</p>
+
+    <p>That bump is far smaller than the 8–13% the literature leads us to expect. One caution: June and July 2025 were already 6–9% below 2024, so 2026 is being compared with a weak baseline. Even against that low bar, the World Cup did not produce a clear surge in arrivals.</p>
+
+  </section>
+
+
+  <section id="regions">
+
+    <h2>How did these compare by region?</h2>
+
+    <p>The flat national total hides very different stories by region. Travelers from countries close to the host cities, or with large teams of traveling fans, increased, while most overseas regions sent fewer visitors than the year before.</p>
+
+    <figure class="panel">
+
+      <div class="chart-key" aria-hidden="true">
+        <span>
+          <i style="background:#fdae6b"></i>
+          Increase
+        </span>
+
+        <span>
+          <i style="background:#9ecae1"></i>
+          Decrease
+        </span>
+      </div>
+
+      <div class="arrivals-chart regional">
+        <canvas id="regionsChart"
+                role="img"
+                aria-label="Percentage change in visitor arrivals by region from June–July 2025 to June–July 2026. Exact values are in the data table below.">
+        </canvas>
+      </div>
+
+      <figcaption>
+        Percentage change in U.S. visitor arrivals by region, June–July 2025 vs. 2026.
+        Source: National Travel and Tourism Office (NTTO), I-94 arrivals.
+      </figcaption>
+
+      <details class="chart-data">
+        <summary>View chart data</summary>
+
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Region</th>
+              <th scope="col">Change</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <th scope="row">Middle East</th>
+              <td>+9.86%</td>
+            </tr>
+
+            <tr>
+              <th scope="row">North America</th>
+              <td>+7.79%</td>
+            </tr>
+
+            <tr>
+              <th scope="row">South America</th>
+              <td>+3.16%</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Eastern Europe</th>
+              <td>−3.36%</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Oceania</th>
+              <td>−4.25%</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Western Europe</th>
+              <td>−6.40%</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Caribbean</th>
+              <td>−6.90%</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Asia</th>
+              <td>−7.27%</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Central America</th>
+              <td>−9.41%</td>
+            </tr>
+
+            <tr>
+              <th scope="row">Africa</th>
+              <td>−12.96%</td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+
+    </figure>
+
+    <p> Some of the clear findings of this graph are that between June and July 2025 and the same period in 2026, U.S. visitor arrivals grew only from the Middle East (+9.86%), North America (+7.79%), and South America (+3.16%), while declining across all other world regions, led by the sharpest drops from Africa (-12.96%) and Central America (-9.41%). Looking into specific countries, Mexico, a co-host, had the largest regional gain (+10.2%), and South America, home to some of the tournament’s best-traveled fan bases, rose 3.2%; Colombia (+17.3%) and Ecuador (+23.6%) led there. Africa fell the most (−13.0%), and Western Europe and Asia, the two largest overseas markets, both declined. Within Europe and Asia, several countries with qualified teams still sent fewer people: South Korea dropped 31.3%, France 20.7%, and Germany 16.7%.</p>
+
+    <p>Some smaller qualifying nations show the World Cup effect most clearly. Arrivals from Morocco nearly doubled (9,360 to 18,537), Ghana rose 44.5%, and June arrivals from first-time qualifiers Uzbekistan and Curaçao were roughly four times their June 2025 levels. Others moved the opposite way: arrivals from Iran fell 28.4% and from Côte d’Ivoire about 68%. These are small numbers, so a few hundred travelers make a large percentage. The <a href="access.html">Access page</a> looks at whether entry restrictions help explain these drops.</p>
+
+  </section>
+
 </main>
-
-<script>
-  var divElement = document.getElementById('viz1796175362514');
-  var vizElement = divElement.getElementsByTagName('object')[0];
-  vizElement.style.width = '100%';
-  vizElement.style.height = (divElement.offsetWidth > 800 ? 827 : 727) + 'px';
-  var scriptElement = document.createElement('script');
-  scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
-  vizElement.parentNode.insertBefore(scriptElement, vizElement);
-</script>
-
-<script>
-  var regionDiv = document.getElementById('viz1796177192661');
-  var regionViz = regionDiv.getElementsByTagName('object')[0];
-  regionViz.style.width = '100%';
-  regionViz.style.height = (regionDiv.offsetWidth * 0.75) + 'px';
-  var regionScript = document.createElement('script');
-  regionScript.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
-  regionViz.parentNode.insertBefore(regionScript, regionViz);
-</script>
 
 <footer>© 2026 UCLA Digital Humanities 101 · Team C5</footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="js/common.js"></script>
 <script src="js/arrivals.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+
+<script>
+(function () {
+
+  // Display accessible data tables if Chart.js fails to load.
+  if (typeof Chart === 'undefined') {
+    document.querySelectorAll('.arrivals-chart').forEach(el => {
+      el.hidden = true;
+      el.style.display = 'none';
+    });
+
+    document.querySelectorAll('.chart-data').forEach(el => {
+      el.open = true;
+    });
+
+    return;
+  }
+
+  // Match the existing website theme.
+  const css = getComputedStyle(document.documentElement);
+
+  const theme = (name, fallback) =>
+    css.getPropertyValue(name).trim() || fallback;
+
+  const text = theme('--text', '#e1e7df');
+  const muted = theme('--muted', '#a9b3a6');
+  const grid = theme('--line', '#353d35');
+  const lime = theme('--lime', '#b1d77a');
+  const gold = theme('--gold', '#d6b66b');
+
+  Chart.defaults.font.family = theme('--sans', 'Arial, sans-serif');
+  Chart.defaults.color = muted;
+
+  // Monthly arrival totals calculated from arrivals.csv.
+  const total2025 = [
+    5606123,
+    4645699,
+    5426751,
+    5973368,
+    5630766,
+    5275537,
+    6252054
+  ];
+
+  const total2026 = [
+    5412343,
+    4660883,
+    5537310,
+    5645630,
+    5761256,
+    5415892,
+    6248242
+  ];
+
+  // Regional percentage changes calculated from June–July totals.
+  const regionLabels = [
+    'Middle East',
+    'North America',
+    'South America',
+    'Eastern Europe',
+    'Oceania',
+    'Western Europe',
+    'Caribbean',
+    'Asia',
+    'Central America',
+    'Africa'
+  ];
+
+  const regionChanges = [
+    9.86,
+    7.79,
+    3.16,
+    -3.36,
+    -4.25,
+    -6.40,
+    -6.90,
+    -7.27,
+    -9.41,
+    -12.96
+  ];
+
+  const signed = n =>
+    (n > 0 ? '+' : '') + n.toFixed(2) + '%';
+
+  const tooltip = {
+    backgroundColor: '#151915',
+    titleColor: text,
+    bodyColor: text,
+    borderColor: grid,
+    borderWidth: 1,
+    padding: 10
+  };
+
+  // Highlight June and July.
+  const tournamentBand = {
+    id: 'tournamentBand',
+
+    beforeDatasetsDraw(chart) {
+      const { ctx, chartArea, scales } = chart;
+
+      if (!chartArea) return;
+
+      const start = (
+        scales.x.getPixelForValue(4) +
+        scales.x.getPixelForValue(5)
+      ) / 2;
+
+      ctx.save();
+      ctx.fillStyle = 'rgba(177,215,122,.10)';
+
+      ctx.fillRect(
+        start,
+        chartArea.top,
+        chartArea.right - start,
+        chartArea.bottom - chartArea.top
+      );
+
+      ctx.restore();
+    }
+  };
+
+  // Monthly arrivals line chart.
+  new Chart(document.getElementById('totalsChart'), {
+    type: 'line',
+
+    plugins: [tournamentBand],
+
+    data: {
+      labels: [
+        'Jan',
+        'Feb',
+        'Mar',
+        'Apr',
+        'May',
+        'Jun',
+        'Jul'
+      ],
+
+      datasets: [
+        {
+          label: '2025',
+          data: total2025,
+          borderColor: gold,
+          backgroundColor: gold,
+          borderDash: [6, 4],
+          pointRadius: 4,
+          pointStyle: 'rectRot',
+          borderWidth: 2.5,
+          tension: 0
+        },
+
+        {
+          label: '2026',
+          data: total2026,
+          borderColor: lime,
+          backgroundColor: lime,
+          pointRadius: 4,
+          borderWidth: 2.5,
+          tension: 0
+        }
+      ]
+    },
+
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+
+      interaction: {
+        mode: 'index',
+        intersect: false
+      },
+
+      plugins: {
+        legend: {
+          display: false
+        },
+
+        tooltip: {
+          ...tooltip,
+
+          callbacks: {
+            label: c =>
+              c.dataset.label + ': ' +
+              c.parsed.y.toLocaleString('en-US') +
+              ' arrivals'
+          }
+        }
+      },
+
+      scales: {
+        x: {
+          grid: {
+            display: false
+          },
+
+          ticks: {
+            color: text
+          }
+        },
+
+        y: {
+          beginAtZero: true,
+
+          title: {
+            display: true,
+            text: 'Visitor arrivals'
+          },
+
+          ticks: {
+            callback: v => v / 1e6 + 'M'
+          },
+
+          grid: {
+            color: grid
+          }
+        }
+      }
+    }
+  });
+
+  // Regional percentage change bar chart.
+  new Chart(document.getElementById('regionsChart'), {
+    type: 'bar',
+
+    data: {
+      labels: regionLabels,
+
+      datasets: [
+        {
+          label: 'Change',
+          data: regionChanges,
+
+          backgroundColor: regionChanges.map(
+            v => v >= 0 ? '#fdae6b' : '#9ecae1'
+          ),
+
+          borderRadius: 3,
+          barPercentage: .8,
+          categoryPercentage: .85
+        }
+      ]
+    },
+
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+
+      plugins: {
+        legend: {
+          display: false
+        },
+
+        tooltip: {
+          ...tooltip,
+
+          callbacks: {
+            label: c => signed(c.parsed.x)
+          }
+        }
+      },
+
+      scales: {
+        x: {
+          suggestedMin: -15,
+          suggestedMax: 15,
+
+          title: {
+            display: true,
+            text: 'Change in arrivals (%)'
+          },
+
+          ticks: {
+            callback: v => v + '%'
+          },
+
+          grid: {
+            color: c =>
+              c.tick.value === 0 ? muted : grid,
+
+            lineWidth: c =>
+              c.tick.value === 0 ? 1.8 : 1
+          }
+        },
+
+        y: {
+          ticks: {
+            color: text,
+            autoSkip: false,
+
+            font: {
+              size: 11
+            }
+          },
+
+          grid: {
+            display: false
+          }
+        }
+      }
+    }
+  });
+
+})();
+</script>
+
 </body>
 </html>
