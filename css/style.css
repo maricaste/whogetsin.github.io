@@ -114,7 +114,7 @@ ol.rq li::marker{font-family:var(--mono);color:var(--lime);font-weight:700}
 }
 
 /* ---------- Access + Stories: cards ---------- */
-.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.cases{display:grid;grid-template-columns: 1fr;gap: 2rem}
 .case{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
       box-shadow:inset 3px 0 0 var(--red)}
 .case h3{margin:0 0 .3rem}
