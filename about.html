@@ -3,11 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About | Who Gets In? · UCLA DH 101 Team C5</title>
+<title>About and Methodology | Who Gets In? | UCLA DH 101 Team C5</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<style>
+/* Dropdowns for the annotated bibliography */
+.bib{display:grid;gap:.6rem;margin:1rem 0 2rem}
+.bib details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem}
+.bib details[open]{background:var(--surface-2)}
+.bib summary{cursor:pointer;list-style:none;padding-left:1.4rem;position:relative}
+.bib summary::-webkit-details-marker{display:none}
+.bib summary::before{content:"+";position:absolute;left:0;top:0;color:var(--lime);font-weight:700}
+.bib details[open] summary::before{content:"\2212"}
+.bib summary:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+.bib details p{margin:.7rem 0 0 1.4rem;color:var(--muted)}
+</style>
 </head>
 <body>
 <nav aria-label="Main">
@@ -22,48 +34,230 @@
 <header class="hero small">
   <div>
     <h1>About</h1>
-    <p>Where the data comes from, what it can’t tell us, and who made this site.</p>
+    <p>How we built this project, where the data comes from, what it can’t tell us, and who made this site.</p>
   </div>
 </header>
 
 <main>
-  <section id="critique">
-    <h2>Data critique</h2>
-    <h3>What the dataset includes</h3>
-    <p>Temporary international visitor arrivals to the U.S. from 2000 to 2026, drawn from I-94 admission records and organized by country of residence and month, with air-only categories for Mexico and Canada and a separate sheet of year-over-year percentage change.</p>
-    <h3>What it cannot reveal</h3>
-    <p>Why people traveled, where they went in the U.S., and how many came for the tournament. It also leaves out travel to the other two host countries and some Mexican visitors within the frontier zone.</p>
-    <h3>Origins and ontology</h3>
-    <p>The NTTO, part of the Department of Commerce’s International Trade Administration, compiled the data from CBP I-94 records, Statistics Canada’s International Travel Survey, and Mexican agencies (INEGI and Banco de México). Funding for this specific dataset is not publicly disclosed. Sorting travelers by country of residence and month gives a U.S. government view of travel, and reduces fans to counts.</p>
-    <p><a href="data/arrivals.csv">Download the arrivals data we used</a></p>
+  <section id="about-intro">
+    <p>This page explains how we built <em>Who Gets In?</em> and why we made the choices we did. We follow Miriam Posner’s description of a digital humanities project as three layers: the <strong>sources</strong> we started from, the <strong>processing</strong> that turned them into usable data, and the <strong>presentation</strong> that puts them in front of readers. After the methodology you will find our data critique, the team, our use of generative AI, and our acknowledgments.</p>
+    <p>On this page:</p>
+    <ul>
+      <li><a href="#sources">Sources</a></li>
+      <li><a href="#processing">Processing</a></li>
+      <li><a href="#presentation">Presentation</a></li>
+      <li><a href="#critique">Data critique</a></li>
+      <li><a href="#team">The team</a></li>
+      <li><a href="#genai">Generative AI disclosure</a></li>
+      <li><a href="#acknowledgments">Acknowledgments</a></li>
+      <li><a href="#bibliography">Annotated bibliography</a></li>
+      <li><a href="#works-cited">Class readings cited</a></li>
+    </ul>
   </section>
 
   <section id="sources">
-    <h2>Sources</h2>
-    <ul>
-      <li>Beissel, Adam, et al. “ICE Age: FIFA, Human Rights and the 2026 World Cup in Trump’s America.” <em>International Journal of Sport Policy and Politics</em>, Sept. 2026, pp. 1–36, <a href="https://doi.org/10.1080/19406940.2026.2727450">doi.org/10.1080/19406940.2026.2727450</a>.</li>
-      <li>Bar-On, Tamir, and Danyel Reiche. “FIFA’s North American World Cup in 2026 - an Introduction.” <em>Soccer and Society</em>, vol. 27, nos. 4–5, July 2026, pp. 791–807, <a href="https://doi.org/10.1080/14660970.2026.2640683">doi.org/10.1080/14660970.2026.2640683</a>.</li>
-      <li>Crafton, Adam. “U.S. Government’s Travel Bans Mean Many Haitian Fans Will Not Be Able to Go to World Cup.” <em>The New York Times</em>, 19 Nov. 2025, <a href="https://www.nytimes.com/athletic/6820839/2025/11/19/world-cup-news-u-s-travel-ban-haiti/">nytimes.com/athletic/6820839/2025/11/19/world-cup-news-u-s-travel-ban-haiti/</a>.</li>
-      <li>Crafton, Adam, and David Ornstein. “Senegal’s Kalidou Koulibaly Questions World Cup Travel Ban for Fans: ‘Africans Can’t Have Their People.’” <em>The New York Times</em>, 16 June 2026, updated 25 June 2026, <a href="https://www.nytimes.com/athletic/7367880/2026/06/16/world-cup-fans-travel-ban-senegal/">nytimes.com/athletic/7367880/2026/06/16/world-cup-fans-travel-ban-senegal/</a>.</li>
-      <li>Huraimi, Nadia. “‘A World Cup for Them Not Us’: Fans’ Anger at US Travel Bans and Visa Restrictions.” <em>BBC News</em>, 7 June 2026, <a href="https://www.bbc.com/news/articles/cx212p8r28eo">bbc.com/news/articles/cx212p8r28eo</a>.</li>
-      <li>“Pricing the World Cup: The Political Economy of Access in FIFA World Cup 2026.” <em>Managing Sport and Leisure</em>, June 2026, <a href="https://doi.org/10.1080/23750472.2026.2684001">doi.org/10.1080/23750472.2026.2684001</a>.</li>
-      <li>Wilson, Jill H. “Expanded ‘Travel Ban’ to Take Effect January 1, 2026.” Congressional Research Service, 1 Dec. 2025.</li>
-      <li>Wilson, Tabby, and Sean Seddon. “Iran Says Staff Blocked from Entering US after Players Given World Cup Visas.” <em>BBC News</em>, 6 June 2026, <a href="https://www.bbc.com/news/articles/cy8286nqz87o">bbc.com/news/articles/cy8286nqz87o</a>.</li>
-      <li class="empty">Add the remaining entries from the team bibliography here, each with a one-line note on how it shaped the argument (the model site does this).</li>
-    </ul>
+    <h2>1. Sources</h2>
+    <p>We combined quantitative datasets, peer-reviewed research, government publications, and news reporting to study international fans’ experiences of the 2026 FIFA World Cup in the United States. Using several kinds of sources let us look at the tournament from three angles: international tourism, access, and inequality.</p>
+    <p>The foundation of the project is the National Travel and Tourism Office’s (NTTO) International Visitor Arrivals dataset. Built mainly from U.S. Customs and Border Protection I-94 admission records, it counts monthly international visitor arrivals to the United States from January 2000 through August 2026. We chose it because 26 years of consistent monthly data let us compare travel before, during, and after the tournament, and set 2026 against ordinary years. Research on mega-events and tourism measures impact the same way, through arrival counts (Fourie and Santana-Gallego; Vierhaus). To connect arrivals with immigration policy, we added a Congressional Research Service report and the presidential proclamations that set out U.S. travel restrictions.</p>
+    <p>For the Tickets section, we used historical World Cup ticket prices, the Consumer Price Index from the U.S. Bureau of Labor Statistics, gross national income (GNI) per capita from the World Bank, and reporting from Reuters. Comparing ticket prices across tournaments showed that the 2026 final was the most expensive World Cup final ever. We then compared that cost with income levels in participating countries.</p>
+    <p>We treated none of these sources as neutral. As Lisa Gitelman argues, “raw data” is an oxymoron: every dataset was produced by someone, for a purpose. The arrivals data comes from a border-control system, so it records travelers the way the state sees them. Johanna Drucker calls information like this <em>capta</em>, something “taken” rather than simply given.</p>
+    <p>For that reason, our Stories section draws on news reporting and personal accounts to show the human experiences behind the numbers. We followed Michel-Rolph Trouillot’s point that “the production of traces is always also the creation of silences” (29). Arrival statistics show who entered the United States. They cannot show travelers who were denied entry, could not afford the trip, or decided not to come. Catherine D’Ignazio and Lauren Klein make a similar argument: what gets counted shapes what counts. The stories help us address what the dataset leaves out.</p>
   </section>
 
-  <section id="about">
-    <h2>About us</h2>
-    <ul class="people">
-      <li><strong>Mariana Castellanos</strong><br><span class="empty">Role</span></li>
-      <li><strong>Zegeng Cheng</strong><br><span class="empty">Role</span></li>
-      <li><strong>Krishiv Haranath</strong><br><span class="empty">Role</span></li>
-      <li><strong>Haruka Johnson</strong><br><span class="empty">Role</span></li>
-      <li><strong>Hazel Park</strong><br><span class="empty">Role</span></li>
+  <section id="processing">
+    <h2>2. Processing</h2>
+    <h3>Arrivals data</h3>
+    <p>NTTO publishes its data as a wide spreadsheet with one sheet per year. We reshaped it into a long table with one row per country of residence per month, which our mapping and charting tools require. We separated individual countries from NTTO’s regional subtotals so no arrivals were counted twice, and kept NTTO’s own regional groups. We then added three columns of our own:</p>
+    <ul>
+      <li>whether each country’s team qualified for the 2026 World Cup</li>
+      <li>whether the month fell in the June–July tournament window</li>
+      <li>the year-over-year percentage change, comparing each month with the same month in 2025</li>
     </ul>
-    <h3>AI statement</h3>
-    <p class="todo">Update this before submitting. The data critique reports no AI use; if AI helped build or edit this site, say what it was used for.</p>
+    <p>Comparing the same month across years matters because travel to the United States always rises in summer. A raw July count would mix that seasonal rise with any World Cup effect. Comparing July 2026 with July 2025 separates the two. We looked at arrivals at the national, regional, and country levels, because totals alone can hide large economic and cultural differences between countries.</p>
+    <p>To study the link between immigration policy and mobility, we grouped countries by whether they faced a full or partial suspension of entry under the June 2025 and January 2026 proclamations. We then tracked monthly arrivals from selected restricted countries.</p>
+    <p>Every one of these steps is an interpretation. Miriam Posner calls humanities data “a necessary contradiction”: making evidence countable always loses something. Following Katie Rawson and Trevor Muñoz’s “Against Cleaning,” we kept the data’s irregularities visible rather than smoothing them away. We left missing months blank rather than filling them with zeros. We also kept NTTO’s label marking the most recent months as preliminary.</p>
+    <h3>Ticket prices</h3>
+    <p>We adjusted historical ticket prices for inflation using the July Consumer Price Index for each tournament year, and expressed all prices in U.S. dollars. We also calculated each ticket price as a percentage of 2025 GNI per capita in each participating country. A price on its own says little about who can pay it. Comparing price with typical income shows how much harder attending was for fans from lower-income countries.</p>
+    <h3>Stories</h3>
+    <p>We selected and summarized news reports on fans and team members from Iran, Haiti, Senegal, and Côte d’Ivoire. We compared each account with the arrivals figures for that country to see where the numbers and the individual experiences agreed, and where the data missed what people went through.</p>
+  </section>
+
+  <section id="presentation">
+    <h2>3. Presentation</h2>
+    <p>The project is a public static website hosted on GitHub Pages. We wrote the site’s HTML and CSS ourselves rather than using a drag-and-drop builder. This gave us control over structure, navigation, and accessibility, and gives the project a stable public address. The site is organized into four connected research sections: Arrivals, Access, Tickets, and Stories. Each one looks at a different side of our central question, who could attend the tournament, and each team member led one section.</p>
+    <p>We chose each visualization format to fit the data and the question it answers:</p>
+    <ul>
+      <li><strong>Home:</strong> an interactive timeline of average attendance per match at every World Cup since 1930, built with D3.js. It places the expanded 2026 tournament in historical context.</li>
+      <li><strong>Arrivals:</strong> an interactive map of the percentage change in visitor arrivals by country, first prototyped in Tableau and rebuilt in Leaflet, with a slider to move month by month. Line graphs show change over time, and regional comparisons show differences that national totals would hide.</li>
+      <li><strong>Access:</strong> a color-coded map separating countries under full and partial travel suspensions.</li>
+      <li><strong>Tickets:</strong> a line graph of historical ticket prices and an interactive bar chart comparing ticket costs with national income. Its controls let readers change the price benchmark and the country grouping.</li>
+      <li><strong>Stories:</strong> written accounts of fans and team members affected by travel restrictions.</li>
+    </ul>
+    <p>Drucker warns that standard charts make interpreted information look like plain fact. We tried not to hide that interpretation. Captions say that the data counts admissions by country of residence, not World Cup fans, and our text does not claim the tournament <em>caused</em> a change the data cannot prove. Mark Monmonier shows in <em>How to Lie with Maps</em> how color and classification can change a map’s message. In the Arrivals map, we used a diverging color scale centered on zero, so increases and decreases are equally visible.</p>
+    <p>Not every research question can be answered with charts. D’Ignazio and Klein argue that data work should make room for lived experience, and the Stories section does that, giving human context to the patterns shown elsewhere on the site.</p>
+    <p>We built accessibility in from the start. The site uses descriptive headings, meaningful link text, alt text and captions for images and visualizations, readable contrast, and keyboard-operable interactive controls. Every visualization and image credits its source.</p>
+  </section>
+
+  <section id="critique">
+    <h2>Data critique</h2>
+    <h3>NTTO I-94 international visitor arrivals</h3>
+    <p><strong>What it contains.</strong> Monthly counts of international visitor arrivals to the United States from January 2000 through August 2026, organized by country of residence and world region. NTTO compiles the data mainly from U.S. Customs and Border Protection I-94 records, adding Statistics Canada’s International Travel Survey for Canadian visitors and Mexican government sources (INEGI and Banco de México) for Mexican visitors. The most recent months are marked preliminary and may be revised.</p>
+    <p><strong>What it can reveal.</strong> The dataset shows how international travel to the United States changed during the World Cup compared with the same months in 2025 and earlier years. It also shows differences in arrivals between countries and regions, including between countries that qualified for the tournament, those that did not, and those under travel restrictions.</p>
+    <p><strong>What it cannot reveal.</strong> The dataset does not record why people traveled. Air arrivals from the other two host countries, Canada and Mexico, rose in June and July 2026 compared with 2025. But those trips could have been for leisure, business, family, or the tournament, so the data alone cannot show that the World Cup caused the increase. It reports months, not days, while the tournament ran June 11 to July 19, 2026. It does not show where in the United States visitors went, or how much their trips cost. It does not cover travel to the other two host countries, Canada and Mexico.</p>
+    <p><strong>Limitations.</strong> The dataset counts visitors by country of residence, not nationality, while U.S. travel restrictions apply by nationality. A Haitian citizen living in France, for example, is counted as French. The dataset counts admissions, not individual people, so someone who enters twice in one month is counted twice. Most importantly, it records only successful entries. People denied visas, turned away at the border, or discouraged from traveling are not in the data at all.</p>
+    <p><strong>Ontology.</strong> The dataset organizes international travel around two categories: country of residence and month of entry. This is the U.S. government’s point of view, describing travelers as the border sees them rather than how fans of a three-country tournament experienced it. It reduces each traveler to a single count and leaves out their reasons, destinations, and identities. A dataset of successful admissions also presents mobility as something that happens, not something that is allowed or refused. If this dataset were our only source, the tournament would look like a story about how many people came, not about who was kept out. That is why we placed it alongside policy documents, ticket prices, and personal accounts.</p>
+
+    <h3>U.S. travel restrictions</h3>
+    <p><strong>Sources.</strong> Congressional Research Service, “Expanded ‘Travel Ban’ to Take Effect January 1, 2026” (Insight IN12631), and the presidential proclamations it summarizes.</p>
+    <p><strong>What it can reveal.</strong> These documents identify which countries’ nationals faced a full or partial suspension of entry, which visa categories each suspension covered, and when each took effect. This let us group countries by restriction status and compare their arrivals before and after the June 2025 and January 2026 proclamations.</p>
+    <p><strong>What it cannot reveal.</strong> The documents describe the rules, not how they were applied. They do not tell us how many people were refused visas or entry, how exceptions were granted in practice, or how many fans decided not to apply. They also cannot show the uncertainty and cost of applying under changing rules.</p>
+    <p><strong>Limitations.</strong> The restrictions apply by nationality, while the arrivals data counts by residence, so the two sources do not match exactly. Policies changed during our study period, so a country’s status depends on the month. Policy documents also present restrictions as security measures. Our Stories section shows how the same rules looked to the people they affected.</p>
+  </section>
+
+  <section id="team">
+    <h2>The team</h2>
+    <p>We are five UCLA students in Digital Humanities 101, Discussion 1C. Each of us led one part of the site, and we wrote the narrative and methodology together.</p>
+
+    <h3>Mariana Castellanos</h3>
+    <p>I’m a fourth-year Statistics and Data Science student. For this project, I built the website’s structure and worked on the <a href="arrivals.html">Arrivals</a> section. I especially enjoyed making the arrivals map and analyzing the I-94 dataset.</p>
+    <p><a href="https://www.linkedin.com/in/mariana-castellanos-pulido-50254a271/">Mariana Castellanos on LinkedIn</a></p>
+
+    <h3>Zegeng (Ryan) Cheng</h3>
+    <p>I’m a fourth-year Global Studies student. For this project, I wrote the About page and created the <a href="index.html#attendance">World Cup attendance visualization</a> on the home page.</p>
+    <p><a href="https://www.linkedin.com/in/zegengrcheng">Zegeng (Ryan) Cheng on LinkedIn</a></p>
+
+    <h3>Krishiv Haranath</h3>
+    <p>I’m a fourth-year Statistics and Data Science student. For this project, I worked on the <a href="access.html">Access</a> section, identifying which countries’ fans faced U.S. entry restrictions and how that affected World Cup teams specifically.</p>
+    <p><a href="https://www.linkedin.com/in/krishivharanath/">Krishiv Haranath on LinkedIn</a></p>
+
+    <h3>Haruka Johnson</h3>
+    <p>I’m a fourth-year Electrical Engineering student. For this project, I worked on the <a href="tickets.html">Tickets</a> section, analyzing ticket affordability and creating visualizations about access to the 2026 World Cup.</p>
+    <p><a href="https://www.linkedin.com/in/haruka-johnson">Haruka Johnson on LinkedIn</a></p>
+
+    <h3>Hazel Park</h3>
+    <p>I’m a third-year Statistics and Data Science student. For this project, I worked on the <a href="stories.html">Stories</a> section, about fans and team staff from Iran, Haiti, Senegal, and Côte d’Ivoire who faced travel restrictions related to the 2026 World Cup.</p>
+    <p><a href="https://www.linkedin.com/in/hazel-park-418710329/">Hazel Park on LinkedIn</a></p>
+  </section>
+
+  <section id="genai">
+    <h2>Generative AI disclosure</h2>
+    <!-- TEAM: confirm this matches what each of you actually did, and add any other tools used. -->
+    <p>We used Claude (Anthropic) during this project. We used it to:</p>
+    <ul>
+      <li>draft and edit text for this methodology page</li>
+      <li>adapt the home page attendance visualization so it fits the site and meets accessibility guidelines</li>
+      <li>suggest ways to structure and clean the arrivals data</li>
+    </ul>
+    <p>We did not use it to produce our findings. Every number on the site comes from our own processing of the sources listed above. We checked AI-assisted text against our sources and class readings, rewrote it in our own words, and corrected anything that was inaccurate. We tested AI-assisted code in a browser and checked its output against the original data.</p>
+  </section>
+
+  <section id="acknowledgments">
+    <h2>Acknowledgments</h2>
+    <!-- TEAM: fill in the names below. -->
+    <p>We thank [instructor name] and our teaching assistant [TA name] for their guidance and feedback throughout the quarter, and our classmates in Discussion 1C for their comments on our drafts. We also thank the UCLA Library for access to the research behind this project, and the National Travel and Tourism Office for making its arrivals data public.</p>
+  </section>
+
+  <section id="bibliography">
+    <h2>Annotated bibliography</h2>
+    <p>These are the sources our site draws on. Select a source to read our note on what it argues and how we used it.</p>
+
+    <h3>Scholarship</h3>
+    <div class="bib">
+      <details>
+        <summary>Bar-On, Tamir, and Danyel Reiche. “FIFA’s North American World Cup in 2026 – an Introduction.” <em>Soccer &amp; Society</em>, vol. 27, nos. 4–5, 2026, pp. 791–807, <a href="https://doi.org/10.1080/14660970.2026.2640683">doi.org/10.1080/14660970.2026.2640683</a>.</summary>
+        <p>Bar-On and Reiche present the 2026 World Cup as a celebration of cultural diversity across Canada, Mexico, and the United States, but argue it may deepen social inequality. Most of the profit goes to FIFA, while host cities carry rising infrastructure costs that risk displacing marginalized communities. They also show how regional political tensions, strict border controls, and travel bans undercut the tournament’s promise to unite people through sport. We use their introduction to frame the 2026 tournament as both a showcase of soft power and a test of human rights and access.</p>
+      </details>
+      <details>
+        <summary>Baumann, Robert, and Victor Matheson. “Mega-Events and Tourism: The Case of Brazil.” <em>Contemporary Economic Policy</em>, vol. 36, no. 2, 2018, pp. 292–301, <a href="https://doi.org/10.1111/coep.12270">doi.org/10.1111/coep.12270</a>.</summary>
+        <p>Baumann and Matheson argue that the tourism benefits of hosting the World Cup are often exaggerated, noting that past research finds at most modest effects. More visitors do not always mean more spending, since many fans choose cheap options over hotels. Earlier tournaments, such as France 1998, showed no clear effect on hotel stays or tourism income. We use this study to question the large tourism gains that organizers promise from mega-events.</p>
+      </details>
+      <details>
+        <summary>Beissel, Adam S., and Leon Davis. “Pricing the World Cup: The Political Economy of Access in FIFA World Cup 2026.” <em>Managing Sport and Leisure</em>, 2026, pp. 1–7, <a href="https://doi.org/10.1080/23750472.2026.2684001">doi.org/10.1080/23750472.2026.2684001</a>.</summary>
+        <p>Beissel and Davis argue that FIFA’s high ticket prices for 2026 kept many fans out of the stadiums, leaving attendance to those who could afford it. They draw on the 18-page complaint that Football Supporters Europe and Euroconsumers filed against FIFA’s pricing. The article shows that adding more matches did not make the tournament more accessible. It supports our Tickets section’s analysis of price as a barrier to attending.</p>
+      </details>
+      <details>
+        <summary>Beissel, Adam, et al. “ICE Age: FIFA, Human Rights and the 2026 World Cup in Trump’s America.” <em>International Journal of Sport Policy and Politics</em>, 2026, pp. 1–36, <a href="https://doi.org/10.1080/19406940.2026.2727450">doi.org/10.1080/19406940.2026.2727450</a>.</summary>
+        <p>Beissel and colleagues argue that U.S. immigration policy kept some fans from attending, and that FIFA’s efforts were not enough to overcome it. They compare the administration’s immigration measures with FIFA’s own human rights commitments. The article shows that FIFA’s promises of an open tournament were not kept. We use it to explain why restricted countries may not have seen the rise in arrivals that hosting usually brings.</p>
+      </details>
+      <details>
+        <summary>Drapkin, Igor, et al. “Revisiting the Effect of Hosting Large-Scale Sport Events on International Tourist Inflows.” <em>Journal of Sports Economics</em>, vol. 25, no. 1, 2024, pp. 98–125, <a href="https://doi.org/10.1177/15270025231206393">doi.org/10.1177/15270025231206393</a>.</summary>
+        <p>Drapkin and colleagues study how the World Cup and the Olympic Games affected international tourist arrivals between 1995 and 2019. They find that hosting does not necessarily raise tourism, because of a “crowding-out effect”: regular tourists stay away during the event to avoid high costs. Some events, such as the 2010 World Cup in South Africa, still had positive effects. We use this study to explain why the 2026 arrivals figures may show smaller gains than expected.</p>
+      </details>
+      <details>
+        <summary>Fourie, Johan, and María Santana-Gallego. “The Impact of Mega-Sport Events on Tourist Arrivals.” <em>Tourism Management</em>, vol. 32, no. 6, 2011, pp. 1364–70, <a href="https://doi.org/10.1016/j.tourman.2011.01.011">doi.org/10.1016/j.tourman.2011.01.011</a>.</summary>
+        <p>Fourie and Santana-Gallego examine how hosting major sporting events affects international tourist arrivals. Using a gravity model of 200 countries from 1995 to 2006, covering 18 events, they find an average 8.1% increase in arrivals in the event year, but no lasting growth in the following three years. Their findings give us a historical benchmark for the change we might expect in 2026.</p>
+      </details>
+      <details>
+        <summary>Neumayer, Eric. “Visa Restrictions and Bilateral Travel.” <em>The Professional Geographer</em>, vol. 62, no. 2, 2010, pp. 171–81, <a href="https://doi.org/10.1080/00330121003600835">doi.org/10.1080/00330121003600835</a>.</summary>
+        <p>Neumayer argues that visa restrictions sharply reduce international travel, by an estimated 52–63%. He uses travel data between pairs of countries from 1995 to 2005 and shows the effect differs by country and region. This study supports our comparison of arrivals from countries with different U.S. entry requirements, and our argument that immigration policy created unequal chances to attend.</p>
+      </details>
+      <details>
+        <summary>Preuss, Holger. “A Method for Calculating the Crowding-Out Effect in Sport Mega-Event Impact Studies: The 2010 FIFA World Cup.” <em>Development Southern Africa</em>, vol. 28, no. 3, 2011, pp. 367–85, <a href="https://doi.org/10.1080/0376835X.2011.595995">doi.org/10.1080/0376835X.2011.595995</a>.</summary>
+        <p>Preuss argues that the crowding-out effect at the 2010 World Cup was not measured properly and proposes a new method. Instead of relying only on arrival counts, he uses overnight-stay statistics and surveys to estimate how many tourists were displaced. Estimates of the tournament’s effect on South Africa’s GDP ranged from 0.1% to 1.5%, which shows why better measurement matters. His work helps us interpret drops in arrivals, which could reflect crowding out or travelers shifting when they visit.</p>
+      </details>
+      <details>
+        <summary>Rosselló, Jaume, and María Santana-Gallego. “The Effect of Visa Types on International Tourism.” <em>Economic Modelling</em>, vol. 137, 2024, article 106757, <a href="https://doi.org/10.1016/j.econmod.2024.106757">doi.org/10.1016/j.econmod.2024.106757</a>.</summary>
+        <p>Rosselló and Santana-Gallego show that the effect of visa requirements on travel depends on the type of visa: traditional visas reduce travel more than flexible options such as eTAs, e-visas, or visa on arrival. They use a gravity model of tourism flows from 194 origin countries to 163 destinations from 2016 to 2021, with data on visa types and fees. Earlier work treated visas as simply required or not, so this study adds detail. We use it to explain lower arrivals from countries that faced stricter U.S. entry requirements in 2026.</p>
+      </details>
+      <details>
+        <summary>Vierhaus, Christopher. “The International Tourism Effect of Hosting the Olympic Games and the FIFA World Cup.” <em>Tourism Economics</em>, vol. 25, no. 7, 2019, pp. 1009–28, <a href="https://doi.org/10.1177/1354816618814329">doi.org/10.1177/1354816618814329</a>.</summary>
+        <p>Vierhaus finds that Olympic hosts saw higher international tourism for years after the event, while World Cup hosts saw an increase only in the event year, followed by declines over the next four years. He uses a gravity model of arrivals between 156 destination and 169 origin countries from 1982 to 2014, comparing hosts with similar countries that did not host. His main model finds 12.7% more tourists in a World Cup host’s event year. This supports our expectation that any rise in arrivals would be concentrated in June and July 2026.</p>
+      </details>
+    </div>
+
+    <h3>Data, government, and news sources</h3>
+    <div class="bib">
+      <details>
+        <summary>Crafton, Adam. “U.S. Government’s Travel Bans Mean Many Haitian Fans Will Not Be Able to Go to World Cup.” <em>The New York Times</em>, 19 Nov. 2025, <a href="https://www.nytimes.com/athletic/6820839/2025/11/19/world-cup-news-u-s-travel-ban-haiti/">nytimes.com</a>.</summary>
+        <p>Reports that Haiti’s players, coaches, and their families were exempt from the travel ban, but fans holding tickets were not, and that a World Cup ticket does not by itself qualify someone for a visa. We use it in the Stories section to show the gap between letting a team play and letting its supporters attend.</p>
+      </details>
+      <details>
+        <summary>Crafton, Adam, and David Ornstein. “Senegal’s Kalidou Koulibaly Questions World Cup Travel Ban for Fans: ‘Africans Can’t Have Their People.’” <em>The New York Times</em>, 16 June 2026, <a href="https://www.nytimes.com/athletic/7367880/2026/06/16/world-cup-fans-travel-ban-senegal/">nytimes.com</a>.</summary>
+        <p>Reports on Senegalese fans who could not travel to the U.S., and on captain Kalidou Koulibaly’s criticism of a policy that exempted players but not supporters. We use it in the Stories section alongside Senegal’s arrivals figures.</p>
+      </details>
+      <details>
+        <summary>Huraimi, Nadia. “‘A World Cup for Them Not Us’: Fans’ Anger at US Travel Bans and Visa Restrictions.” <em>BBC News</em>, 7 June 2026, <a href="https://www.bbc.com/news/articles/cx212p8r28eo">bbc.com</a>.</summary>
+        <p>Reports on fans, including the Ivory Coast supporters’ association, who canceled organized trips because of U.S. visa restrictions. We use it in the Stories section to show how restrictions discouraged travel before anyone applied.</p>
+      </details>
+      <details>
+        <summary>National Travel and Tourism Office. <em>I-94 Arrivals Program</em>. U.S. Department of Commerce, International Trade Administration, <a href="https://www.trade.gov/i-94-arrivals-program">trade.gov/i-94-arrivals-program</a>.</summary>
+        <p>Our main dataset: monthly international visitor arrivals to the U.S. by country of residence, 2000–2026. It is the basis for the Arrivals, Access, and Stories sections. See the data critique above for what it can and cannot show.</p>
+      </details>
+      <details>
+        <summary>Reuters. “FIFA to Use Dynamic Pricing for World Cup Ticket Sales, with Seats Starting at $60.” 3 Sept. 2025, <a href="https://www.reuters.com/sports/soccer/fifa-use-dynamic-pricing-world-cup-ticket-sales-with-seats-starting-60-2025-09-03/">reuters.com</a>.</summary>
+        <p>Reports FIFA’s plan to use dynamic pricing for 2026 tickets. We use it in the Tickets section for 2026 price levels.</p>
+      </details>
+      <details>
+        <summary>U.S. Bureau of Labor Statistics. “Consumer Price Index for All Urban Consumers: All Items (CPIAUCNS).” Retrieved from FRED, Federal Reserve Bank of St. Louis, <a href="https://fred.stlouisfed.org/series/CPIAUCNS">fred.stlouisfed.org/series/CPIAUCNS</a>.</summary>
+        <p>Monthly consumer price index. We used July values for each tournament year to adjust historical ticket prices for inflation.</p>
+      </details>
+      <details>
+        <summary>Wilson, Jill H. “Expanded ‘Travel Ban’ to Take Effect January 1, 2026.” Congressional Research Service, Insight IN12631, 1 Dec. 2025, <a href="https://www.congress.gov/crs-product/IN12631">congress.gov/crs-product/IN12631</a>.</summary>
+        <p>Summarizes which countries’ nationals face full or partial suspension of entry under the U.S. travel ban, and when each took effect. We used it to group countries by restriction status in the Access section.</p>
+      </details>
+      <details>
+        <summary>Wilson, Tabby, and Sean Seddon. “Iran Says Staff Blocked from Entering US after Players Given World Cup Visas.” <em>BBC News</em>, 6 June 2026, <a href="https://www.bbc.com/news/articles/cy8286nqz87o">bbc.com</a>.</summary>
+        <p>Reports that Iran’s players received U.S. visas but many administrative and technical staff did not. We use it in the Stories section to show that visa limits affected team staff as well as fans.</p>
+      </details>
+      <details>
+        <summary>World Bank. “GNI per Capita, Atlas Method (Current US$).” World Development Indicators, <a href="https://data.worldbank.org/indicator/NY.GNP.PCAP.CD">data.worldbank.org/indicator/NY.GNP.PCAP.CD</a>.</summary>
+        <p>National income per person. We used 2025 values to express ticket prices as a share of typical income in each participating country.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="works-cited">
+    <h2>Class readings cited</h2>
+    <ul class="works-cited">
+      <li>D’Ignazio, Catherine, and Lauren F. Klein. <em>Data Feminism</em>. MIT Press, 2020.</li>
+      <li>Drucker, Johanna. “Humanities Approaches to Graphical Display.” <em>Digital Humanities Quarterly</em>, vol. 5, no. 1, 2011.</li>
+      <li>Gitelman, Lisa, editor. <em>“Raw Data” Is an Oxymoron</em>. MIT Press, 2013.</li>
+      <li>Monmonier, Mark. <em>How to Lie with Maps</em>. 3rd ed., U of Chicago P, 2018.</li>
+      <li>Posner, Miriam. “How Did They Make That?” <em>Miriam Posner’s Blog</em>, 29 Aug. 2013.</li>
+      <li>Posner, Miriam. “Humanities Data: A Necessary Contradiction.” <em>Miriam Posner’s Blog</em>, 25 June 2015.</li>
+      <li>Rawson, Katie, and Trevor Muñoz. “Against Cleaning.” <em>Debates in the Digital Humanities 2019</em>, edited by Matthew K. Gold and Lauren F. Klein, U of Minnesota P, 2019.</li>
+      <li>Trouillot, Michel-Rolph. <em>Silencing the Past: Power and the Production of History</em>. Beacon Press, 1995.</li>
+    </ul>
   </section>
 </main>
 
