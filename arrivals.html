@@ -12,6 +12,30 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 
 <style>
+  /* Reduce spacing between Arrivals page sections */
+main > section {
+  padding-top: 1.5rem;
+  padding-bottom: .5rem;
+}
+
+main > section:first-child {
+  padding-top: 2rem;
+}
+
+main > section > :last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  main > section {
+    padding-top: 1rem;
+    padding-bottom: .5rem;
+  }
+
+  main > section:first-child {
+    padding-top: 1.5rem;
+  }
+}
   .arrivals-chart {
     position: relative;
     width: 100%;
@@ -21,6 +45,12 @@
 
   .arrivals-chart.regional {
     height: 420px;
+  }
+
+  .source-credit {
+    color: var(--muted);
+    font-size: .85rem;
+    margin-top: .5rem;
   }
 
   .chart-key {
@@ -114,6 +144,7 @@
 <main>
 
   <section id="map-section">
+
     <h2>Arrivals by country, month by month</h2>
 
     <p>Each country is shaded by the change in arrivals compared with the same month in 2025. Move the slider to step through the months.</p>
@@ -128,9 +159,14 @@
 
     <p id="mapStatus" class="empty"></p>
 
+    <p class="source-credit">
+      Source: National Travel and Tourism Office (NTTO), I-94 arrivals.
+    </p>
+
     <p>I-94 counts record entry, not purpose or destination. A rise in June or July does not by itself mean those travelers came for the tournament, and monthly totals can’t separate match days from the weeks between them.</p>
 
     <details class="panel">
+
       <summary><strong>How were the percentages calculated?</strong></summary>
 
       <p>Each country’s color is its arrivals in a given 2026 month compared with the same month in 2025: (2026 − 2025) ÷ 2025. Comparing like months removes ordinary seasonal swings, such as summer always being busier than February. The counts come from the National Travel and Tourism Office’s I-94 program and cover visitors staying at least one night. We first built this map in Tableau, then rebuilt it with Leaflet so it could sit directly on this page with the month slider.</p>
@@ -141,7 +177,9 @@
 AFG,Afghanistan,2025-01,347
 AFG,Afghanistan,2025-02,303
 AFG,Afghanistan,2025-03,366</code></pre>
+
     </details>
+
   </section>
 
 
@@ -154,6 +192,7 @@ AFG,Afghanistan,2025-03,366</code></pre>
     <figure class="panel">
 
       <div class="chart-key" aria-hidden="true">
+
         <span>
           <i style="background:#d6b66b"></i>
           2025
@@ -168,13 +207,16 @@ AFG,Afghanistan,2025-03,366</code></pre>
           <i style="background:rgba(177,215,122,.13);border:1px solid #b1d77a"></i>
           World Cup months
         </span>
+
       </div>
 
       <div class="arrivals-chart">
+
         <canvas id="totalsChart"
                 role="img"
-                aria-label="Monthly visitor arrivals in 2025 and 2026 from January to July, with June and July highlighted. Exact values are in the data table below.">
+                aria-label="Monthly visitor arrivals in 2025 and 2026 from January to July, with June and July highlighted. The vertical axis ranges from four to seven million visitors. Exact values are in the data table below.">
         </canvas>
+
       </div>
 
       <figcaption>
@@ -183,9 +225,11 @@ AFG,Afghanistan,2025-03,366</code></pre>
       </figcaption>
 
       <details class="chart-data">
+
         <summary>View chart data</summary>
 
         <table>
+
           <thead>
             <tr>
               <th scope="col">Month</th>
@@ -195,6 +239,7 @@ AFG,Afghanistan,2025-03,366</code></pre>
           </thead>
 
           <tbody>
+
             <tr>
               <th scope="row">January</th>
               <td>5,606,123</td>
@@ -236,8 +281,11 @@ AFG,Afghanistan,2025-03,366</code></pre>
               <td>6,252,054</td>
               <td>6,248,242</td>
             </tr>
+
           </tbody>
+
         </table>
+
       </details>
 
     </figure>
@@ -258,6 +306,7 @@ AFG,Afghanistan,2025-03,366</code></pre>
     <figure class="panel">
 
       <div class="chart-key" aria-hidden="true">
+
         <span>
           <i style="background:#fdae6b"></i>
           Increase
@@ -267,13 +316,16 @@ AFG,Afghanistan,2025-03,366</code></pre>
           <i style="background:#9ecae1"></i>
           Decrease
         </span>
+
       </div>
 
       <div class="arrivals-chart regional">
+
         <canvas id="regionsChart"
                 role="img"
                 aria-label="Percentage change in visitor arrivals by region from June–July 2025 to June–July 2026. Exact values are in the data table below.">
         </canvas>
+
       </div>
 
       <figcaption>
@@ -282,9 +334,11 @@ AFG,Afghanistan,2025-03,366</code></pre>
       </figcaption>
 
       <details class="chart-data">
+
         <summary>View chart data</summary>
 
         <table>
+
           <thead>
             <tr>
               <th scope="col">Region</th>
@@ -293,6 +347,7 @@ AFG,Afghanistan,2025-03,366</code></pre>
           </thead>
 
           <tbody>
+
             <tr>
               <th scope="row">Middle East</th>
               <td>+9.86%</td>
@@ -342,8 +397,11 @@ AFG,Afghanistan,2025-03,366</code></pre>
               <th scope="row">Africa</th>
               <td>−12.96%</td>
             </tr>
+
           </tbody>
+
         </table>
+
       </details>
 
     </figure>
@@ -368,6 +426,7 @@ AFG,Afghanistan,2025-03,366</code></pre>
 
   // Display accessible data tables if Chart.js fails to load.
   if (typeof Chart === 'undefined') {
+
     document.querySelectorAll('.arrivals-chart').forEach(el => {
       el.hidden = true;
       el.style.display = 'none';
@@ -395,7 +454,7 @@ AFG,Afghanistan,2025-03,366</code></pre>
   Chart.defaults.font.family = theme('--sans', 'Arial, sans-serif');
   Chart.defaults.color = muted;
 
-  // Monthly arrival totals calculated from arrivals.csv.
+  // Monthly arrival totals.
   const total2025 = [
     5606123,
     4645699,
@@ -416,7 +475,7 @@ AFG,Afghanistan,2025-03,366</code></pre>
     6248242
   ];
 
-  // Regional percentage changes calculated from June–July totals.
+  // Regional percentage changes.
   const regionLabels = [
     'Middle East',
     'North America',
@@ -455,11 +514,13 @@ AFG,Afghanistan,2025-03,366</code></pre>
     padding: 10
   };
 
-  // Highlight June and July.
+  // Highlight the World Cup months.
   const tournamentBand = {
+
     id: 'tournamentBand',
 
     beforeDatasetsDraw(chart) {
+
       const { ctx, chartArea, scales } = chart;
 
       if (!chartArea) return;
@@ -485,11 +546,13 @@ AFG,Afghanistan,2025-03,366</code></pre>
 
   // Monthly arrivals line chart.
   new Chart(document.getElementById('totalsChart'), {
+
     type: 'line',
 
     plugins: [tournamentBand],
 
     data: {
+
       labels: [
         'Jan',
         'Feb',
@@ -501,6 +564,7 @@ AFG,Afghanistan,2025-03,366</code></pre>
       ],
 
       datasets: [
+
         {
           label: '2025',
           data: total2025,
@@ -522,10 +586,12 @@ AFG,Afghanistan,2025-03,366</code></pre>
           borderWidth: 2.5,
           tension: 0
         }
+
       ]
     },
 
     options: {
+
       responsive: true,
       maintainAspectRatio: false,
 
@@ -535,6 +601,7 @@ AFG,Afghanistan,2025-03,366</code></pre>
       },
 
       plugins: {
+
         legend: {
           display: false
         },
@@ -552,7 +619,9 @@ AFG,Afghanistan,2025-03,366</code></pre>
       },
 
       scales: {
+
         x: {
+
           grid: {
             display: false
           },
@@ -563,7 +632,9 @@ AFG,Afghanistan,2025-03,366</code></pre>
         },
 
         y: {
-          beginAtZero: true,
+
+          min: 4000000,
+          max: 7000000,
 
           title: {
             display: true,
@@ -571,6 +642,7 @@ AFG,Afghanistan,2025-03,366</code></pre>
           },
 
           ticks: {
+            stepSize: 500000,
             callback: v => v / 1e6 + 'M'
           },
 
@@ -584,12 +656,15 @@ AFG,Afghanistan,2025-03,366</code></pre>
 
   // Regional percentage change bar chart.
   new Chart(document.getElementById('regionsChart'), {
+
     type: 'bar',
 
     data: {
+
       labels: regionLabels,
 
       datasets: [
+
         {
           label: 'Change',
           data: regionChanges,
@@ -602,15 +677,18 @@ AFG,Afghanistan,2025-03,366</code></pre>
           barPercentage: .8,
           categoryPercentage: .85
         }
+
       ]
     },
 
     options: {
+
       indexAxis: 'y',
       responsive: true,
       maintainAspectRatio: false,
 
       plugins: {
+
         legend: {
           display: false
         },
@@ -625,7 +703,9 @@ AFG,Afghanistan,2025-03,366</code></pre>
       },
 
       scales: {
+
         x: {
+
           suggestedMin: -15,
           suggestedMax: 15,
 
@@ -639,6 +719,7 @@ AFG,Afghanistan,2025-03,366</code></pre>
           },
 
           grid: {
+
             color: c =>
               c.tick.value === 0 ? muted : grid,
 
@@ -648,6 +729,7 @@ AFG,Afghanistan,2025-03,366</code></pre>
         },
 
         y: {
+
           ticks: {
             color: text,
             autoSkip: false,
