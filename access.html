@@ -29,24 +29,32 @@
 <main>
   <section id="restrictions">
     <h2>Restricted vs. visa-free countries</h2>
-    <p>Not every qualified nation’s fans faced the same border. This section compares participating countries under U.S. travel restrictions with those whose citizens could travel visa-free.</p>
+    <p>Not every qualified nation’s fans faced the same border. This section looks at the participating countries affected by U.S. travel restrictions.</p>
+
     <figure style="margin:1.5rem 0; padding:1rem; border:1px solid #2e352e; border-radius:16px;">
       <img src="images/travel_ban_map.png"
-          alt="World map of countries under the U.S. travel ban effective January 1, 2026. Full suspension: 19 countries. Partial suspension: 20 countries. Iran, Haiti, Senegal and Côte d'Ivoire, which qualified for the 2026 World Cup, are outlined."
-          style="max-width:100%; height:auto;">
-      <figcaption>
-        Countries under the U.S. travel ban since Jan 1st, 2026. Countries that are outlined in white have teams that qualified for the World Cup.
+           alt="World map of countries under the U.S. travel ban effective January 1, 2026. Iran, Haiti, Senegal and Côte d'Ivoire are labeled."
+           style="width:100%; height:auto; display:block; border-radius:8px;">
+      <figcaption style="margin-top:.75rem; font-size:.85rem; opacity:.7;">
+        Countries under the U.S. travel ban since January 1, 2026. White outlines mark teams that qualified for the World Cup.
         Source: <a href="https://www.congress.gov/crs-product/IN12631">CRS Insight IN12631</a>.
       </figcaption>
-    </figure>  
-</section>
-  
+    </figure>
 
-  <section id="cases">
-    <h2>Documented cases of denied entry</h2>
-    <p>Each card is one case, linked to the reporting it comes from. We only list cases we can trace to a named, checkable source.</p>
-    <div class="cases" id="caseList"></div>
-    <div class="todo" style="margin-top:1rem">To fill this in: edit <code>data/cases.json</code>. Each entry needs <code>who</code>, <code>country</code>, <code>date</code>, <code>what_happened</code>, <code>source_title</code>, <code>source_url</code>. Cross-check each case in at least two outlets before publishing.</div>
+    <p>
+      Since January 1st, 2026, the U.S. has suspended entry into the country for 39 countries. Four teams that qualified for the World Cup are directly affected by these suspensions. Countries like Iran and Haiti are fully suspended, and Senegal and the Ivory Coast have partial entry suspensions. Fans from these countries who didn't already have a U.S. visa were therefore prevented from traveling and watching their teams compete in the 2026 FIFA World Cup.
+    </p>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; margin-top:1.25rem;">
+      <div style="padding:1rem 1.25rem; border:1px solid #2e352e; border-left:4px solid #d6453d; border-radius:12px;">
+        <h3 style="margin:0 0 .5rem;">Full suspension</h3>
+        <p style="margin:0;">Immigrants and nonimmigrants (tourists, students, and business travelers) are suspended from entering the US</p>
+      </div>
+      <div style="padding:1rem 1.25rem; border:1px solid #2e352e; border-left:4px solid #f4a259; border-radius:12px;">
+        <h3 style="margin:0 0 .5rem;">Partial suspension</h3>
+        <p style="margin:0;">Immigrant entry and certain nonimmigrant visas are suspended.</p>
+      </div>
+    </div>
   </section>
 </main>
 
