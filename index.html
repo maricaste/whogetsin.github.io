@@ -1,15 +1,196 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Who Gets In? The 2026 World Cup at the U.S. Border | UCLA DH 101 Team C5</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+
+<style>
+
+  /* Attendance graphic */
+
+  .wc-attendance {
+    max-width: none;
+    padding-top: 1.5rem;
+    padding-bottom: 1rem;
+  }
+
+  .wc-attendance h2.wc-title {
+    margin: 0 0 .8rem;
+    line-height: 1.2;
+  }
+
+  .wc-attendance .wc-subtitle {
+    max-width: none;
+    color: var(--muted, #a9b3a6);
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  /* Interactive year selection */
+
+  .wc-attendance .wc-timeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(65px, 1fr));
+    gap: 8px;
+    margin: 1.25rem 0;
+    padding: 0;
+  }
+
+  .wc-attendance .wc-year {
+    font: inherit;
+    font-size: .85rem;
+    font-weight: 700;
+    border: 1px solid var(--line, #353d35);
+    background: #202620;
+    color: var(--text, #e1e7df);
+    border-radius: 6px;
+    padding: .6rem .5rem;
+    cursor: pointer;
+    transition: background .2s, color .2s, border-color .2s;
+  }
+
+  .wc-attendance .wc-year:hover {
+    background: #303a2c;
+    border-color: var(--lime, #b1d77a);
+    color: var(--lime, #b1d77a);
+  }
+
+  .wc-attendance .wc-year:focus-visible {
+    outline: 2px solid var(--lime, #b1d77a);
+    outline-offset: 3px;
+  }
+
+  .wc-attendance .wc-year[aria-pressed="true"] {
+    background: var(--lime, #b1d77a);
+    border-color: var(--lime, #b1d77a);
+    color: #161916;
+  }
+
+  /* Attendance information card */
+
+  .wc-attendance .wc-snapshot {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    background: var(--panel, #1c211c);
+    border: 1px solid var(--line, #353d35);
+    border-radius: 12px;
+    padding: 1.5rem;
+  }
+
+  .wc-attendance .wc-snapshot h3 {
+    font-size: 1.4rem;
+    margin: 0 0 .4rem;
+  }
+
+  .wc-attendance .wc-host {
+    color: var(--muted, #a9b3a6);
+    font-size: .9rem;
+    line-height: 1.5;
+    margin-bottom: 1.25rem;
+  }
+
+  .wc-attendance .wc-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem 1rem;
+    font-size: .95rem;
+    margin-bottom: .7rem;
+  }
+
+  .wc-attendance .wc-label strong {
+    font-family: "Bricolage Grotesque", sans-serif;
+    color: var(--lime, #b1d77a);
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Attendance bar */
+
+  .wc-attendance .wc-bar-bg {
+    height: 12px;
+    background: #353d35;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .wc-attendance .wc-bar-fill {
+    height: 100%;
+    background: var(--lime, #b1d77a);
+    border-radius: 6px;
+    transition: width .35s ease;
+  }
+
+  /* Notes and source credits */
+
+  .wc-attendance .wc-note,
+  .wc-attendance .wc-source {
+    color: var(--muted, #a9b3a6);
+    font-size: .85rem;
+    line-height: 1.5;
+    margin: .6rem 0 0;
+  }
+
+  .wc-attendance .wc-source a {
+    color: var(--lime, #b1d77a);
+    text-underline-offset: 3px;
+  }
+
+  /* Mobile layout */
+
+  @media (max-width: 600px) {
+
+    .wc-attendance .wc-timeline {
+      grid-template-columns: repeat(auto-fit, minmax(54px, 1fr));
+      gap: 6px;
+    }
+
+    .wc-attendance .wc-year {
+      font-size: .8rem;
+      padding: .6rem .3rem;
+    }
+
+    .wc-attendance .wc-snapshot {
+      padding: 1rem;
+    }
+
+    .wc-attendance .wc-label strong {
+      font-size: 1.6rem;
+    }
+
+    .wc-attendance .wc-note,
+    .wc-attendance .wc-source {
+      font-size: .8rem;
+    }
+
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+
+    .wc-attendance .wc-year,
+    .wc-attendance .wc-bar-fill {
+      transition: none;
+    }
+
+  }
+
+</style>
 </head>
+
 <body>
+
 <nav aria-label="Main">
   <a href="index.html" aria-current="page">Home</a>
   <a href="arrivals.html">Arrivals</a>
@@ -20,127 +201,297 @@
 </nav>
 
 <header class="hero" id="home">
+
   <div>
+
     <span class="stamp">ADMITTED?</span>
+
     <h1>Who gets in?</h1>
+
     <p>The 2026 World Cup was played in three countries, but the border most fans had to cross belonged to one. We read the arrivals data alongside ticket prices and the stories of the people turned away.</p>
+
     <p class="credit">Background: fireworks over a packed Estadio Azteca during the opening ceremony, Mexico City, June 11, 2026. Photo: Omar David Sandoval Sida, <a href="[link to the photo's Wikimedia Commons page]">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+
   </div>
+
 </header>
 
-  
 <main>
+
   <section id="overview">
-  <h2>Who was the World Cup open to?</h2>
-  <p>Millions of international visitors were expected to travel to the United States for the 2026 FIFA World Cup, but not everyone had the same chance to attend. The tournament expanded from 32 to 48 teams, yet more teams did not automatically mean more fans could come. Visa requirements, travel restrictions, and ticket prices made the trip harder, or impossible, for visitors facing financial barriers or entry restrictions.</p>
-  <p>Our main dataset is the National Travel and Tourism Office’s (NTTO) record of international visitor arrivals, built from I-94 admission records and covering January 2000 through August 2026. It counts visitors to the United States who stayed at least one night, organized by country of residence and month. We use it to compare arrivals in 2025 and 2026 country by country, and to ask whether the tournament drew visitors from countries that had sent fewer travelers before. Alongside the arrivals data, we draw on scholarly research and news reporting about how U.S. travel policy shaped who could come, and on ticket price data to ask how affordable attending was for fans from different countries.</p>
 
-  <h2>What scholars have found</h2>
-  <p>Research on mega-events and tourism agrees that hosting can raise arrivals, but mostly in the event year rather than over the long term. Fourie and Santana-Gallego (2011) find an average increase of 8.1% in the event year with no sustained growth afterward. Vierhaus (2018) finds that World Cup hosts saw about 12.7% more tourists in the event year, followed by declines. Scholars disagree about how large the benefit really is. Drapkin et al. and Preuss describe a “crowding-out effect,” in which regular tourists avoid the host country because of high costs, and Baumann and Matheson argue that organizations that profit from these events, such as FIFA, often exaggerate their benefits.</p>
-  <p>A second body of work shows that entry rules matter. Neumayer (2010) estimates that visa requirements substantially reduce travel between pairs of countries, and Rosselló and Santana-Gallego (2024) show that the type of visa, not just whether one is required, changes travel patterns. Recent research on 2026 focuses on inequality: Beissel and Davis examine how ticket pricing limited who could attend, while Beissel et al. and Bar-On and Reiche look at immigration enforcement, human rights, and FIFA’s promises. Most studies measure arrivals as totals. Few compare countries with different entry restrictions during the same tournament, or set the numbers beside travelers’ own accounts. That is the gap this project works in.</p>
+    <h2>Who was the World Cup open to?</h2>
 
-  <h2>Why it matters</h2>
-  <p>The World Cup is one of the world’s biggest sporting events, and its organizers promise one world united by football. We look beyond the sporting and economic outcomes to ask how accessible and affordable the tournament was for international fans. Expanding to 48 teams broadened its reach, but not all fans had an equal opportunity to attend in person. By combining visitor arrivals, travel restrictions, and ticket prices, we examine how economic and political barriers shaped participation. The World Cup has also funded grassroots initiatives, such as community soccer facilities and youth programs, that may lower barriers to playing the sport itself. Ultimately, we want to help others understand the relationship between the globalization of sports and social inequality, and whether making a sporting event more international necessarily makes it more accessible and inclusive.</p>
+    <p>Millions of international visitors were expected to travel to the United States for the 2026 FIFA World Cup, but not everyone had the same chance to attend. The tournament expanded from 32 to 48 teams, yet more teams did not automatically mean more fans could come. Visa requirements, travel restrictions, and ticket prices made the trip harder, or impossible, for visitors facing financial barriers or entry restrictions.</p>
 
-  <p class="lede">UCLA Digital Humanities 101, Team C5: Mariana Castellanos, Zegeng Cheng, Krishiv Haranath, Haruka Johnson, Hazel Park.</p>
-</section>
+    <p>Our main dataset is the National Travel and Tourism Office’s (NTTO) record of international visitor arrivals, built from I-94 admission records and covering January 2000 through August 2026. It counts visitors to the United States who stayed at least one night, organized by country of residence and month. We use it to compare arrivals in 2025 and 2026 country by country, and to ask whether the tournament drew visitors from countries that had sent fewer travelers before. Alongside the arrivals data, we draw on scholarly research and news reporting about how U.S. travel policy shaped who could come, and on ticket price data to ask how affordable attending was for fans from different countries.</p>
 
-  <section id="attendance" class="wc-attendance" aria-labelledby="wc-title">
-  <style>
-  .wc-attendance { max-width: 760px; }
-  .wc-attendance h2.wc-title { font-size: 1.6rem; line-height: 1.2; margin: 0 0 .6rem; }
-  .wc-attendance .wc-subtitle { max-width: 690px; color: #555; font-size: 15px; line-height: 1.5; margin: 0; }
-  .wc-attendance .wc-timeline { display: flex; flex-wrap: wrap; gap: 7px; margin: 24px 0; padding: 0; }
-  .wc-attendance .wc-year { font: inherit; font-size: 12px; font-weight: 700; border: none; background: #e5e5e5; color: #333; border-radius: 3px; padding: 7px 9px; cursor: pointer; transition: background .2s, color .2s; }
-  .wc-attendance .wc-year:hover { background: #767676; color: #fff; }
-  .wc-attendance .wc-year:focus-visible { outline: 2px solid #087f6b; outline-offset: 2px; }
-  .wc-attendance .wc-year[aria-pressed="true"] { background: #087f6b; color: #fff; }
-  .wc-attendance .wc-snapshot { max-width: 560px; border: 1px solid #ddd; border-radius: 4px; padding: 24px; }
-  .wc-attendance .wc-snapshot h3 { font-size: 1.3rem; margin: 0 0 4px; }
-  .wc-attendance .wc-host { color: #595959; font-size: 14px; margin-bottom: 20px; }
-  .wc-attendance .wc-label { display: flex; justify-content: space-between; gap: 16px; font-size: 14px; margin-bottom: 6px; }
-  .wc-attendance .wc-bar-bg { height: 10px; background: #eee; border-radius: 2px; overflow: hidden; }
-  .wc-attendance .wc-bar-fill { height: 100%; background: #087f6b; border-radius: 2px; transition: width .35s ease; }
-  .wc-attendance .wc-note, .wc-attendance .wc-source { color: #595959; font-size: 13px; line-height: 1.5; margin: 12px 0 0; }
-  </style>
-  <h2 class="wc-title" id="wc-title">A century of the World Cup by attendance</h2>
-  <p class="wc-subtitle">Average attendance per match at every FIFA World Cup since 1930. The 2026 tournament expanded from 32 to 48 teams and from 64 to 104 matches. Choose a year to see its figure.</p>
-  <div class="wc-timeline" role="group" aria-label="Choose a World Cup year"></div>
-  <div class="wc-snapshot" aria-live="polite"></div>
-  <p class="wc-note">Bar length is relative to the highest average on record (1994, United States).</p>
-  <p class="wc-source">Source: FIFA. Interactive by Zegeng (Ryan) Cheng.</p>
-  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-  <script>
-  (function () {
-    var root = d3.select(".wc-attendance");
-    var fmt = function (d) { return Number.isFinite(d) ? Math.round(d).toLocaleString("en-US") : "N/A"; };
-    d3.csv("data/worldcup_summary.csv", d3.autoType).then(function (data) {
-      data = data.filter(function (d) { return Number.isFinite(d.Year); }).sort(function (a, b) { return a.Year - b.Year; });
-      if (!data.length) return;
-      var scale = d3.scaleLinear().domain([0, d3.max(data, function (d) { return d.attendance_per_match; }) || 1]).range([0, 100]);
-      var timeline = root.select(".wc-timeline");
-      var latest = data[data.length - 1];
-      data.forEach(function (row) {
-        timeline.append("button").attr("type", "button").attr("class", "wc-year")
-          .attr("aria-pressed", row === latest ? "true" : "false").text(row.Year)
-          .on("click", function () {
-            timeline.selectAll(".wc-year").attr("aria-pressed", "false");
-            d3.select(this).attr("aria-pressed", "true");
-            show(row);
-          });
-      });
-      function show(row) {
-        var v = row.attendance_per_match;
-        var s = root.select(".wc-snapshot").html("");
-        s.append("h3").text(row.Year + " FIFA World Cup");
-        s.append("div").attr("class", "wc-host").text("Host: " + row.Host + " \u00B7 " + row.matches + " matches");
-        var label = s.append("div").attr("class", "wc-label");
-        label.append("span").text("Average attendance per match");
-        label.append("strong").text(fmt(v));
-        s.append("div").attr("class", "wc-bar-bg").attr("aria-hidden", "true")
-          .append("div").attr("class", "wc-bar-fill").style("width", (Number.isFinite(v) ? scale(v) : 0) + "%");
-      }
-      show(latest);
-    }).catch(function () {
-      root.select(".wc-snapshot").html('<p class="wc-note">The attendance data could not be loaded.</p>');
-    });
-  })();
-  </script>
+    <h2>What scholars have found</h2>
+
+    <p>Research on mega-events and tourism agrees that hosting can raise arrivals, but mostly in the event year rather than over the long term. Fourie and Santana-Gallego (2011) find an average increase of 8.1% in the event year with no sustained growth afterward. Vierhaus (2018) finds that World Cup hosts saw about 12.7% more tourists in the event year, followed by declines. Scholars disagree about how large the benefit really is. Drapkin et al. and Preuss describe a “crowding-out effect,” in which regular tourists avoid the host country because of high costs, and Baumann and Matheson argue that organizations that profit from these events, such as FIFA, often exaggerate their benefits.</p>
+
+    <p>A second body of work shows that entry rules matter. Neumayer (2010) estimates that visa requirements substantially reduce travel between pairs of countries, and Rosselló and Santana-Gallego (2024) show that the type of visa, not just whether one is required, changes travel patterns. Recent research on 2026 focuses on inequality: Beissel and Davis examine how ticket pricing limited who could attend, while Beissel et al. and Bar-On and Reiche look at immigration enforcement, human rights, and FIFA’s promises. Most studies measure arrivals as totals. Few compare countries with different entry restrictions during the same tournament, or set the numbers beside travelers’ own accounts. That is the gap this project works in.</p>
+
+    <h2>Why it matters</h2>
+
+    <p>The World Cup is one of the world’s biggest sporting events, and its organizers promise one world united by football. We look beyond the sporting and economic outcomes to ask how accessible and affordable the tournament was for international fans. Expanding to 48 teams broadened its reach, but not all fans had an equal opportunity to attend in person. By combining visitor arrivals, travel restrictions, and ticket prices, we examine how economic and political barriers shaped participation. The World Cup has also funded grassroots initiatives, such as community soccer facilities and youth programs, that may lower barriers to playing the sport itself. Ultimately, we want to help others understand the relationship between the globalization of sports and social inequality, and whether making a sporting event more international necessarily makes it more accessible and inclusive.</p>
+
+    <p class="lede">UCLA Digital Humanities 101, Team C5: Mariana Castellanos, Zegeng Cheng, Krishiv Haranath, Haruka Johnson, Hazel Park.</p>
+
   </section>
+
+
+  <section id="attendance"
+           class="wc-attendance"
+           aria-labelledby="wc-title">
+
+    <h2 class="wc-title" id="wc-title">
+      A century of the World Cup by attendance
+    </h2>
+
+    <p class="wc-subtitle">Average attendance per match at every FIFA World Cup since 1930. The 2026 tournament expanded from 32 to 48 teams and from 64 to 104 matches. Choose a year to see its figure.</p>
+
+    <div class="wc-timeline"
+         role="group"
+         aria-label="Choose a World Cup year">
+    </div>
+
+    <div class="wc-snapshot" aria-live="polite"></div>
+
+    <p class="wc-note">
+      Bar length is relative to the highest average on record (1994, United States).
+    </p>
+
+    <p class="wc-source">
+      Sources:
+      <a href="data/worldcup_summary.csv">Historical World Cup attendance dataset</a>
+      and
+      <a href="https://inside.fifa.com/en/tournament-organisation/fifa-world-cup-2026-by-the-numbers/fan-experience"
+         target="_blank"
+         rel="noopener noreferrer">FIFA (2026)</a>.
+    </p>
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+
+    <script>
+
+    (function () {
+
+      var root = d3.select(".wc-attendance");
+
+      var fmt = function (d) {
+        return Number.isFinite(d)
+          ? Math.round(d).toLocaleString("en-US")
+          : "N/A";
+      };
+
+      d3.csv("data/worldcup_summary.csv", d3.autoType)
+
+        .then(function (data) {
+
+          data = data.filter(function (d) {
+            return Number.isFinite(d.Year);
+          }).sort(function (a, b) {
+            return a.Year - b.Year;
+          });
+
+          if (!data.length) {
+            root.select(".wc-snapshot")
+              .html('<p class="wc-note">No attendance data is available.</p>');
+            return;
+          }
+
+          var scale = d3.scaleLinear()
+            .domain([
+              0,
+              d3.max(data, function (d) {
+                return d.attendance_per_match;
+              }) || 1
+            ])
+            .range([0, 100]);
+
+          var timeline = root.select(".wc-timeline");
+
+          var latest = data[data.length - 1];
+
+          data.forEach(function (row) {
+
+            timeline.append("button")
+
+              .attr("type", "button")
+
+              .attr("class", "wc-year")
+
+              .attr(
+                "aria-pressed",
+                row === latest ? "true" : "false"
+              )
+
+              .text(row.Year)
+
+              .on("click", function () {
+
+                timeline.selectAll(".wc-year")
+                  .attr("aria-pressed", "false");
+
+                d3.select(this)
+                  .attr("aria-pressed", "true");
+
+                show(row);
+
+              });
+
+          });
+
+          function show(row) {
+
+            var v = row.attendance_per_match;
+
+            var s = root.select(".wc-snapshot").html("");
+
+            s.append("h3")
+              .text(row.Year + " FIFA World Cup");
+
+            s.append("div")
+              .attr("class", "wc-host")
+              .text(
+                "Host: " + row.Host +
+                " \u00B7 " + row.matches + " matches"
+              );
+
+            var label = s.append("div")
+              .attr("class", "wc-label");
+
+            label.append("span")
+              .text("Average attendance per match");
+
+            label.append("strong")
+              .text(fmt(v));
+
+            s.append("div")
+
+              .attr("class", "wc-bar-bg")
+
+              .attr("aria-hidden", "true")
+
+              .append("div")
+
+              .attr("class", "wc-bar-fill")
+
+              .style(
+                "width",
+                (Number.isFinite(v) ? scale(v) : 0) + "%"
+              );
+
+          }
+
+          show(latest);
+
+        })
+
+        .catch(function () {
+
+          root.select(".wc-snapshot")
+            .html(
+              '<p class="wc-note">The attendance data could not be loaded.</p>'
+            );
+
+        });
+
+    })();
+
+    </script>
+
+  </section>
+
 
   <section id="explore">
+
     <h2>Explore the project</h2>
+
     <ul class="explore">
-      <li><a href="arrivals.html"><strong>Arrivals</strong><span>Month-by-month change in U.S. visitor arrivals, 2026 vs. 2025</span></a></li>
-      <li><a href="access.html"><strong>Access</strong><span>Travel restrictions and documented cases of denied entry</span></a></li>
-      <li><a href="tickets.html"><strong>Tickets</strong><span>Historical ticket prices and financial accessibility across countries</span></a></li>
-      <li><a href="stories.html"><strong>Stories</strong><span>News and personal accounts from fans and teams</span></a></li>
-      <li><a href="about.html"><strong>About</strong><span>Data critique, sources and the team</span></a></li>
+
+      <li>
+        <a href="arrivals.html">
+          <strong>Arrivals</strong>
+          <span>Month-by-month change in U.S. visitor arrivals, 2026 vs. 2025</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="access.html">
+          <strong>Access</strong>
+          <span>Travel restrictions and documented cases of denied entry</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="tickets.html">
+          <strong>Tickets</strong>
+          <span>Historical ticket prices and financial accessibility across countries</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="stories.html">
+          <strong>Stories</strong>
+          <span>News and personal accounts from fans and teams</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="about.html">
+          <strong>About</strong>
+          <span>Data critique, sources and the team</span>
+        </a>
+      </li>
+
     </ul>
+
   </section>
 
+
   <section id="questions">
+
     <h2>Research questions</h2>
+
     <p class="group">Arrivals and participation</p>
+
     <ol class="rq">
+
       <li>How did the 2026 World Cup change who traveled to the United States, and how did those changes differ by country and continent?</li>
+
     </ol>
+
     <p class="group">Access and restrictions</p>
+
     <ol class="rq" start="2">
+
       <li>How did U.S. travel bans, visa rules, and travel costs shape which fans could attend the 2026 World Cup, and what do arrivals from restricted countries before and after the June 2025 and January 2026 bans reveal about the link between global events and U.S. immigration policy?</li>
+
     </ol>
-<p class="group">Ticket prices and financial accessibility</p>
-<ol class="rq" start="3">
-  <li>Who could afford to be in the stadium? How did 2026 World Cup ticket prices compare to those of previous World Cups?</li>
-</ol>
+
+    <p class="group">Ticket prices and financial accessibility</p>
+
+    <ol class="rq" start="3">
+
+      <li>Who could afford to be in the stadium? How did 2026 World Cup ticket prices compare to those of previous World Cups?</li>
+
+    </ol>
+
     <p class="group">Stories and the data</p>
+
     <ol class="rq" start="4">
+
       <li>What do news reports and personal accounts of fans, players, and travelers entering the U.S. for the World Cup reveal that the arrivals numbers alone cannot, and where do the stories and the data agree or contradict each other?</li>
+
     </ol>
+
   </section>
-  
+
 </main>
 
 <footer>© 2026 UCLA Digital Humanities 101 · Team C5</footer>
+
 </body>
 </html>
