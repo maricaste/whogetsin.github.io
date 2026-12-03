@@ -12,30 +12,22 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 
 <style>
-  /* Reduce spacing between Arrivals page sections */
-main > section {
-  padding-top: 1.5rem;
-  padding-bottom: .5rem;
-}
 
-main > section:first-child {
-  padding-top: 2rem;
-}
-
-main > section > :last-child {
-  margin-bottom: 0;
-}
-
-@media (max-width: 600px) {
+  /* Section spacing */
   main > section {
-    padding-top: 1rem;
+    padding-top: 1.5rem;
     padding-bottom: .5rem;
   }
 
   main > section:first-child {
-    padding-top: 1.5rem;
+    padding-top: 2rem;
   }
-}
+
+  main > section > :last-child {
+    margin-bottom: 0;
+  }
+
+  /* Chart containers */
   .arrivals-chart {
     position: relative;
     width: 100%;
@@ -47,12 +39,28 @@ main > section > :last-child {
     height: 420px;
   }
 
-  .source-credit {
-    color: var(--muted);
+  /* Source credits */
+  main .source-credit {
+    color: var(--muted, #a9b3a6);
     font-size: .85rem;
+    line-height: 1.5;
     margin-top: .5rem;
+    margin-bottom: 1rem;
   }
 
+  figure.panel figcaption {
+    margin-top: .75rem;
+    margin-bottom: .35rem;
+    font-size: .95rem;
+    line-height: 1.5;
+  }
+
+  figure.panel .source-credit {
+    margin-top: 0;
+    margin-bottom: .8rem;
+  }
+
+  /* Chart legends */
   .chart-key {
     display: flex;
     flex-wrap: wrap;
@@ -76,6 +84,7 @@ main > section > :last-child {
     border-radius: 3px;
   }
 
+  /* Expandable data tables */
   .chart-data {
     margin-top: .8rem;
     color: var(--muted);
@@ -106,7 +115,18 @@ main > section > :last-child {
     text-align: left;
   }
 
+  /* Mobile layout */
   @media (max-width: 600px) {
+
+    main > section {
+      padding-top: 1rem;
+      padding-bottom: .5rem;
+    }
+
+    main > section:first-child {
+      padding-top: 1.5rem;
+    }
+
     .arrivals-chart {
       height: 320px;
     }
@@ -119,7 +139,17 @@ main > section > :last-child {
     .chart-data td {
       padding: .3rem .15rem;
     }
+
+    figure.panel figcaption {
+      font-size: .9rem;
+    }
+
+    main .source-credit {
+      font-size: .8rem;
+    }
+
   }
+
 </style>
 </head>
 
@@ -221,8 +251,11 @@ AFG,Afghanistan,2025-03,366</code></pre>
 
       <figcaption>
         Total international visitor arrivals to the U.S., January–July 2025 and 2026.
-        Source: National Travel and Tourism Office (NTTO), I-94 arrivals.
       </figcaption>
+
+      <p class="source-credit">
+        Source: National Travel and Tourism Office (NTTO), I-94 arrivals.
+      </p>
 
       <details class="chart-data">
 
@@ -330,8 +363,11 @@ AFG,Afghanistan,2025-03,366</code></pre>
 
       <figcaption>
         Percentage change in U.S. visitor arrivals by region, June–July 2025 vs. 2026.
-        Source: National Travel and Tourism Office (NTTO), I-94 arrivals.
       </figcaption>
+
+      <p class="source-credit">
+        Source: National Travel and Tourism Office (NTTO), I-94 arrivals.
+      </p>
 
       <details class="chart-data">
 
