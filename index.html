@@ -45,6 +45,69 @@
   <p class="lede">UCLA Digital Humanities 101, Team C5: Mariana Castellanos, Zegeng Cheng, Krishiv Haranath, Haruka Johnson, Hazel Park.</p>
 </section>
 
+  <section id="attendance" class="wc-attendance" aria-labelledby="wc-title">
+  <style>
+  .wc-attendance { max-width: 760px; }
+  .wc-attendance h2.wc-title { font-size: 1.6rem; line-height: 1.2; margin: 0 0 .6rem; }
+  .wc-attendance .wc-subtitle { max-width: 690px; color: #555; font-size: 15px; line-height: 1.5; margin: 0; }
+  .wc-attendance .wc-timeline { display: flex; flex-wrap: wrap; gap: 7px; margin: 24px 0; padding: 0; }
+  .wc-attendance .wc-year { font: inherit; font-size: 12px; font-weight: 700; border: none; background: #e5e5e5; color: #333; border-radius: 3px; padding: 7px 9px; cursor: pointer; transition: background .2s, color .2s; }
+  .wc-attendance .wc-year:hover { background: #767676; color: #fff; }
+  .wc-attendance .wc-year:focus-visible { outline: 2px solid #087f6b; outline-offset: 2px; }
+  .wc-attendance .wc-year[aria-pressed="true"] { background: #087f6b; color: #fff; }
+  .wc-attendance .wc-snapshot { max-width: 560px; border: 1px solid #ddd; border-radius: 4px; padding: 24px; }
+  .wc-attendance .wc-snapshot h3 { font-size: 1.3rem; margin: 0 0 4px; }
+  .wc-attendance .wc-host { color: #595959; font-size: 14px; margin-bottom: 20px; }
+  .wc-attendance .wc-label { display: flex; justify-content: space-between; gap: 16px; font-size: 14px; margin-bottom: 6px; }
+  .wc-attendance .wc-bar-bg { height: 10px; background: #eee; border-radius: 2px; overflow: hidden; }
+  .wc-attendance .wc-bar-fill { height: 100%; background: #087f6b; border-radius: 2px; transition: width .35s ease; }
+  .wc-attendance .wc-note, .wc-attendance .wc-source { color: #595959; font-size: 13px; line-height: 1.5; margin: 12px 0 0; }
+  </style>
+  <h2 class="wc-title" id="wc-title">A century of the World Cup by attendance</h2>
+  <p class="wc-subtitle">Average attendance per match at every FIFA World Cup since 1930. The 2026 tournament expanded from 32 to 48 teams and from 64 to 104 matches. Choose a year to see its figure.</p>
+  <div class="wc-timeline" role="group" aria-label="Choose a World Cup year"></div>
+  <div class="wc-snapshot" aria-live="polite"></div>
+  <p class="wc-note">Bar length is relative to the highest average on record (1994, United States).</p>
+  <p class="wc-source">Source: FIFA. Interactive by Zegeng (Ryan) Cheng.</p>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script>
+  (function () {
+    var root = d3.select(".wc-attendance");
+    var fmt = function (d) { return Number.isFinite(d) ? Math.round(d).toLocaleString("en-US") : "N/A"; };
+    d3.csv("data/worldcup_summary.csv", d3.autoType).then(function (data) {
+      data = data.filter(function (d) { return Number.isFinite(d.Year); }).sort(function (a, b) { return a.Year - b.Year; });
+      if (!data.length) return;
+      var scale = d3.scaleLinear().domain([0, d3.max(data, function (d) { return d.attendance_per_match; }) || 1]).range([0, 100]);
+      var timeline = root.select(".wc-timeline");
+      var latest = data[data.length - 1];
+      data.forEach(function (row) {
+        timeline.append("button").attr("type", "button").attr("class", "wc-year")
+          .attr("aria-pressed", row === latest ? "true" : "false").text(row.Year)
+          .on("click", function () {
+            timeline.selectAll(".wc-year").attr("aria-pressed", "false");
+            d3.select(this).attr("aria-pressed", "true");
+            show(row);
+          });
+      });
+      function show(row) {
+        var v = row.attendance_per_match;
+        var s = root.select(".wc-snapshot").html("");
+        s.append("h3").text(row.Year + " FIFA World Cup");
+        s.append("div").attr("class", "wc-host").text("Host: " + row.Host + " \u00B7 " + row.matches + " matches");
+        var label = s.append("div").attr("class", "wc-label");
+        label.append("span").text("Average attendance per match");
+        label.append("strong").text(fmt(v));
+        s.append("div").attr("class", "wc-bar-bg").attr("aria-hidden", "true")
+          .append("div").attr("class", "wc-bar-fill").style("width", (Number.isFinite(v) ? scale(v) : 0) + "%");
+      }
+      show(latest);
+    }).catch(function () {
+      root.select(".wc-snapshot").html('<p class="wc-note">The attendance data could not be loaded.</p>');
+    });
+  })();
+  </script>
+  </section>
+
   <section id="explore">
     <h2>Explore the project</h2>
     <ul class="explore">
