@@ -170,3 +170,42 @@ nav a[aria-current="page"]{
 #home h1{text-shadow:0 2px 12px rgba(0,0,0,.6)}
 #home p{color:#e6ece8;text-shadow:0 1px 8px rgba(0,0,0,.7)}
 #home .credit{font-size:.8rem;margin-top:2rem;opacity:.85}
+
+/* Tickets page hero background */
+
+.hero.tickets-hero {
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.75)
+    ),
+    url("../images/world-cup-flags.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 340px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.tickets-hero h1 {
+  color: #ffffff;
+}
+
+.tickets-hero p {
+  color: #eeeeee;
+}
+
+.tickets-hero .hero-credit {
+  font-size: 0.8rem;
+  line-height: 1.5;
+  margin: 1.5rem auto 0;
+  max-width: 650px;
+}
