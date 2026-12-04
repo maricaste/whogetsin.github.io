@@ -171,41 +171,37 @@ nav a[aria-current="page"]{
 #home p{color:#e6ece8;text-shadow:0 1px 8px rgba(0,0,0,.7)}
 #home .credit{font-size:.8rem;margin-top:2rem;opacity:.85}
 
-/* Tickets page hero background */
+/* ---------- Tickets banner photo ---------- */
 
-.hero.tickets-hero {
+#tickets-hero{
   background:
-    linear-gradient(
-      rgba(0, 0, 0, 0.55),
-      rgba(0, 0, 0, 0.75)
-    ),
-    url("../images/world-cup-flags.jpg");
+    linear-gradient(rgba(10,14,18,.55), rgba(10,14,18,.80)),
+    url("../images/world-cup-flags.jpg") center center / cover no-repeat;
 
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-
-  min-height: 340px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
+  min-height:340px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
 }
 
-.tickets-hero h1 {
-  color: #ffffff;
+#tickets-hero > div{
+  max-width:760px;
+  margin:0 auto;
 }
 
-.tickets-hero p {
-  color: #eeeeee;
+#tickets-hero h1{
+  text-shadow:0 2px 12px rgba(0,0,0,.6);
 }
 
-.tickets-hero .hero-credit {
-  font-size: 0.8rem;
-  line-height: 1.5;
-  margin: 1.5rem auto 0;
-  max-width: 650px;
+#tickets-hero p{
+  color:#e6ece8;
+  margin:0 auto;
+  text-shadow:0 1px 8px rgba(0,0,0,.7);
+}
+
+#tickets-hero .credit{
+  font-size:.8rem;
+  margin:1.5rem auto 0;
+  opacity:.85;
 }
