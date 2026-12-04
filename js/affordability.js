@@ -2,7 +2,6 @@
 
 (async function(){
   const canvas = document.getElementById('affordabilityChart');
-  const region = document.getElementById('affordabilityRegion');
   const price = document.getElementById('affordabilityPrice');
   const sort = document.getElementById('affordabilitySort');
   const count = document.getElementById('affordabilityCount');
@@ -50,18 +49,15 @@
 
     const ticketPrice = Number(price.value);
 
-    let filtered = rows
-      .filter(r => region.value === 'all' ||
-        r.confederation === region.value)
-      .map(r => {
-        const gni = Number(r.gni_per_capita_usd);
+    let filtered = rows.map(r => {
+      const gni = Number(r.gni_per_capita_usd);
 
-        return {
-          ...r,
-          gni: gni > 0 ? gni : null,
-          percentage: gni > 0 ? ticketPrice / gni * 100 : null
-        };
-      });
+      return {
+        ...r,
+        gni: gni > 0 ? gni : null,
+        percentage: gni > 0 ? ticketPrice / gni * 100 : null
+      };
+    });
 
     filtered.sort((a, b) => {
       if(a.percentage === null && b.percentage === null) return 0;
@@ -225,7 +221,7 @@
     });
   }
 
-  [region, price, sort, count].forEach(control =>
+  [price, sort, count].forEach(control =>
     control.addEventListener('change', render)
   );
 
