@@ -436,3 +436,17 @@ nav a[aria-current="page"]{
     border-top:1px solid var(--line);
   }
 }
+
+/* ---------- Project Summary section spacing ---------- */
+
+#conclusion{
+  padding-bottom:0;
+}
+
+#conclusion > p:last-child{
+  margin-bottom:0;
+}
+
+#summary-hero + main > #critique{
+  padding-top:1.5rem;
+}
