@@ -310,3 +310,38 @@ nav a[aria-current="page"]{
   margin:1.5rem auto 0;
   opacity:.85;
 }
+
+/* ---------- Project Summary banner photo ---------- */
+
+#summary-hero{
+  background:
+    linear-gradient(rgba(10,14,18,.50), rgba(10,14,18,.75)),
+    url("../images/world-cup-summary.jpg") center 65% / cover no-repeat;
+
+  min-height:340px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+#summary-hero > div{
+  max-width:760px;
+  margin:0 auto;
+}
+
+#summary-hero h1{
+  text-shadow:0 2px 12px rgba(0,0,0,.6);
+}
+
+#summary-hero p{
+  color:#e6ece8;
+  margin:0 auto;
+  text-shadow:0 1px 8px rgba(0,0,0,.7);
+}
+
+#summary-hero .credit{
+  font-size:.8rem;
+  margin:1.5rem auto 0;
+  opacity:.85;
+}
