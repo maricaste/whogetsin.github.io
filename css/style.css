@@ -391,3 +391,48 @@ nav a[aria-current="page"]{
   margin:1.5rem auto 0;
   opacity:.85;
 }
+/* ---------- Explore project navigation ---------- */
+
+.explore{
+  grid-template-columns:repeat(6, minmax(0, 1fr));
+}
+
+.explore a{
+  padding:1rem;
+}
+
+.explore strong{
+  font-size:1rem;
+}
+
+.explore span{
+  font-size:.85rem;
+  line-height:1.6;
+}
+
+/* Tablet layout */
+@media (max-width:900px){
+  .explore{
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+  }
+
+  .explore li:nth-child(4){
+    border-left:0;
+  }
+
+  .explore li:nth-child(n+4){
+    border-top:1px solid var(--line);
+  }
+}
+
+/* Mobile layout */
+@media (max-width:640px){
+  .explore{
+    grid-template-columns:1fr;
+  }
+
+  .explore li+li{
+    border-left:0;
+    border-top:1px solid var(--line);
+  }
+}
