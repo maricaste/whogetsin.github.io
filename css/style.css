@@ -431,7 +431,7 @@ nav a[aria-current="page"]{
 /* ---------- Project Summary spacing ---------- */
 
 #summary-hero + main > #conclusion{
-  padding-top:2rem;
+  padding-top:2.5rem;
   padding-bottom:0;
 }
 
@@ -445,5 +445,5 @@ nav a[aria-current="page"]{
 }
 
 #summary-hero + main > #critique{
-  padding-top:2rem;
+  padding-top:2.5rem;
 }
