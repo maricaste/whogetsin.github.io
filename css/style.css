@@ -316,7 +316,8 @@ nav a[aria-current="page"]{
 #summary-hero{
   background:
     linear-gradient(rgba(10,14,18,.50), rgba(10,14,18,.75)),
-    url("../images/world-cup-summary.jpg") center 65% / cover no-repeat;
+    url("../images/Spain_World_Cup_Winners_Argentina_v_Spain_19_July_2026-1.jpg") center 65% / cover no-repeat;
+
 
   min-height:340px;
   display:flex;
