@@ -447,3 +447,21 @@ nav a[aria-current="page"]{
 #summary-hero + main > #critique{
   padding-top:2.5rem;
 }
+
+/* ---------- Arrivals page spacing ---------- */
+
+#arrivals-hero + main > section:first-of-type{
+  padding-top:3rem;
+}
+
+#arrivals-hero + main > section{
+  padding-bottom:0;
+}
+
+#arrivals-hero + main > section + section{
+  padding-top:3rem;
+}
+
+#arrivals-hero + main > section > :last-child{
+  margin-bottom:0;
+}
