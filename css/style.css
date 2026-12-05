@@ -345,3 +345,14 @@ nav a[aria-current="page"]{
   margin:1.5rem auto 0;
   opacity:.85;
 }
+
+/* ---------- Project Summary spacing ---------- */
+
+#summary-hero + main > #conclusion{
+  padding-top:1.5rem;
+}
+
+#conclusion .page-toc{
+  margin-top:0;
+  margin-bottom:1rem;
+}
